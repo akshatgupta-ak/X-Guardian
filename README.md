@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # X-Guardian — AI Security Surveillance System
 
 **Stack:** Python · FastAPI · YOLOv8 · OpenCV LBPH · SQLite3 · WebSocket · Vanilla JS
@@ -128,3 +129,7 @@ X-Guardian/
 │   └── style.css
 └── yolov8n.pt                  ← YOLOv8 nano model weights
 ```
+=======
+# X-Guardian
+AI-powered security surveillance system designed to enhance monitoring and threat detection. It uses YOLOv8 object detection, face recognition, real-time video analysis, and instant alerts to identify suspicious activities. Built with FastAPI, OpenCV, SQLite, and WebSockets, it provides a smart, scalable, and efficient security management solution.
+>>>>>>> 1207a6d48650bd3074323975fc5347c5933d79a0
