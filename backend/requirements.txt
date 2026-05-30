@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+httpx
+opencv-contrib-python
+ultralytics
+pydantic
+psutil
+aiosmtplib
+python-dotenv

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>X-Guardian — User Panel</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#07070F;color:#e0e0e0;font-family:'Courier New',monospace;min-height:100vh;}
+
+nav{
+  background:#0d0d1a;border-bottom:1px solid #1a1a2e;
+  padding:10px 20px;display:flex;align-items:center;gap:12px;
+  position:sticky;top:0;z-index:100;
+}
+.logo{color:#00ff88;font-size:14px;font-weight:bold;letter-spacing:3px;margin-right:4px;}
+.logo-badge{
+  font-size:8px;padding:2px 8px;background:rgba(0,136,255,0.12);
+  border:1px solid rgba(0,136,255,0.3);border-radius:20px;color:#66aaff;
+  letter-spacing:2px;margin-right:8px;
+}
+.nav-btn{
+  padding:5px 14px;border:1px solid #333;border-radius:6px;background:transparent;
+  color:#888;font-family:monospace;font-size:10px;cursor:pointer;text-decoration:none;
+  transition:all 0.2s;display:inline-block;
+}
+.nav-btn:hover,.nav-btn.active{border-color:#00ff88;color:#00ff88;}
+.nav-btn.danger:hover{border-color:#ff4455;color:#ff4455;}
+#user-badge{
+  margin-left:auto;font-size:10px;color:#555;letter-spacing:1px;
+  display:flex;align-items:center;gap:8px;
+}
+#user-badge span{color:#00aaff;}
+
+.container{max-width:1200px;margin:0 auto;padding:20px;}
+.page-hdr{padding:0 0 18px;border-bottom:1px solid #1a1a2e;margin-bottom:20px;}
+.page-hdr h1{font-size:18px;color:#00aaff;letter-spacing:3px;}
+.page-hdr p{color:#444;font-size:10px;margin-top:3px;letter-spacing:1px;}
+
+/* STAT CARDS */
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px;}
+.stat-card{
+  background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;
+  padding:16px 18px;position:relative;overflow:hidden;
+}
+.stat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;}
+.stat-card.green::before{background:#00ff88;}
+.stat-card.blue::before{background:#00aaff;}
+.stat-card.red::before{background:#ff4455;}
+.stat-label{font-size:8px;color:#555;letter-spacing:2px;margin-bottom:6px;}
+.stat-value{font-size:26px;font-weight:bold;color:#e0e0e0;line-height:1;}
+.stat-value.green{color:#00ff88;}
+.stat-value.blue{color:#00aaff;}
+.stat-value.red{color:#ff4455;}
+.stat-sub{font-size:9px;color:#444;margin-top:5px;}
+
+/* GRID */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.card{background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;overflow:hidden;margin-bottom:16px;}
+.card-head{
+  padding:10px 16px;border-bottom:1px solid #1a1a2e;
+  font-size:9px;letter-spacing:2px;display:flex;align-items:center;justify-content:space-between;
+}
+.card-head.green{color:#00ff88;}
+.card-head.blue{color:#00aaff;}
+.card-head.red{color:#ff4455;}
+.card-body{padding:14px 16px;}
+
+/* TABLE */
+.tbl{width:100%;border-collapse:collapse;font-size:11px;}
+.tbl th{
+  text-align:left;padding:8px 10px;font-size:8px;letter-spacing:2px;
+  color:#555;border-bottom:1px solid #1a1a2e;font-weight:normal;
+}
+.tbl td{padding:9px 10px;border-bottom:1px solid #111;color:#aaa;vertical-align:middle;}
+.tbl tr:last-child td{border-bottom:none;}
+.tbl tr:hover td{background:rgba(255,255,255,0.02);}
+
+/* BADGES */
+.badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:8px;letter-spacing:1px;}
+.badge.HIGH{background:rgba(255,68,85,0.1);border:1px solid rgba(255,68,85,0.3);color:#ff4455;}
+.badge.CRITICAL{background:rgba(255,0,0,0.15);border:1px solid rgba(255,0,0,0.4);color:#ff2222;}
+.badge.MEDIUM{background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.3);color:#ffaa00;}
+.badge.LOW{background:rgba(0,255,136,0.08);border:1px solid rgba(0,255,136,0.2);color:#00cc66;}
+.badge.KNOWN{background:rgba(0,255,136,0.08);border:1px solid rgba(0,255,136,0.2);color:#00cc66;}
+.badge.CRIMINAL{background:rgba(255,0,0,0.12);border:1px solid rgba(255,0,0,0.3);color:#ff3333;}
+.badge.UNKNOWN{background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.3);color:#ffaa00;}
+
+/* PROFILE */
+.profile-card{background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;padding:20px;}
+.avatar{
+  width:60px;height:60px;border-radius:50%;
+  background:linear-gradient(135deg,#00ff88,#00aaff);
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;font-weight:bold;color:#000;margin-bottom:12px;
+}
+.profile-name{font-size:16px;font-weight:bold;color:#e0e0e0;margin-bottom:2px;}
+.profile-role{font-size:9px;letter-spacing:2px;color:#00aaff;margin-bottom:14px;}
+.profile-row{display:flex;justify-content:space-between;align-items:center;
+  padding:8px 0;border-bottom:1px solid #1a1a2e;font-size:11px;}
+.profile-row:last-child{border-bottom:none;}
+.profile-row .key{color:#555;font-size:9px;letter-spacing:1px;}
+.profile-row .val{color:#aaa;}
+
+/* CHANGE PW */
+.field{margin-bottom:10px;}
+label{display:block;font-size:9px;color:#555;letter-spacing:1px;margin-bottom:4px;}
+.inp{
+  width:100%;padding:8px 10px;background:#111;border:1px solid #1e1e30;
+  border-radius:5px;color:#e0e0e0;font-family:monospace;font-size:11px;outline:none;
+}
+.inp:focus{border-color:#00aaff;}
+.save-btn{
+  padding:9px 20px;background:#00aaff;color:#000;font-weight:bold;
+  font-family:monospace;font-size:10px;letter-spacing:2px;border:none;
+  border-radius:5px;cursor:pointer;transition:all 0.2s;margin-top:4px;
+}
+.save-btn:hover{background:#0088cc;}
+
+/* TIMELINE */
+.timeline{padding:0 16px;}
+.tl-item{
+  padding:10px 0 10px 20px;border-left:2px solid #1a1a2e;
+  position:relative;font-size:10px;
+}
+.tl-item::before{
+  content:'';position:absolute;left:-5px;top:14px;
+  width:8px;height:8px;border-radius:50%;background:#1a1a2e;
+}
+.tl-item.HIGH::before,.tl-item.CRITICAL::before{background:#ff4455;}
+.tl-item.MEDIUM::before{background:#ffaa00;}
+.tl-item.LOW::before{background:#00cc66;}
+.tl-time{color:#333;font-size:9px;margin-bottom:3px;}
+.tl-event{color:#888;margin-bottom:2px;}
+.tl-detail{color:#444;font-size:9px;}
+
+/* MSG */
+.msg{padding:8px 12px;border-radius:5px;font-size:10px;margin-top:8px;display:none;}
+.msg.ok{background:rgba(0,255,136,0.07);border:1px solid rgba(0,255,136,0.3);color:#00ff88;}
+.msg.err{background:rgba(255,0,85,0.07);border:1px solid rgba(255,0,85,0.3);color:#ff4455;}
+
+.empty{text-align:center;padding:30px;color:#333;font-size:11px;letter-spacing:1px;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.loader{display:inline-block;width:12px;height:12px;border:2px solid rgba(0,170,255,0.2);border-top-color:#00aaff;border-radius:50%;animation:spin 0.7s linear infinite;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">X-GUARDIAN</div>
+  <div class="logo-badge">USER</div>
+  <a class="nav-btn active" href="user-panel.html">MY PANEL</a>
+  <a class="nav-btn" href="index.html">LIVE FEED</a>
+  <div id="user-badge">
+    WELCOME, <span id="nav-username">—</span>
+    <button class="nav-btn danger" onclick="logout()">SIGN OUT</button>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="page-hdr">
+    <h1>USER PANEL</h1>
+    <p>YOUR ACCOUNT · RECENT ALERTS · SECURITY OVERVIEW</p>
+  </div>
+
+  <!-- STAT CARDS -->
+  <div class="stats-row">
+    <div class="stat-card red">
+      <div class="stat-label">TODAY'S HIGH ALERTS</div>
+      <div class="stat-value red" id="stat-high">—</div>
+      <div class="stat-sub">HIGH + CRITICAL severity</div>
+    </div>
+    <div class="stat-card blue">
+      <div class="stat-label">TOTAL INCIDENTS</div>
+      <div class="stat-value blue" id="stat-total">—</div>
+      <div class="stat-sub">All time records</div>
+    </div>
+    <div class="stat-card green">
+      <div class="stat-label">REGISTERED FACES</div>
+      <div class="stat-value green" id="stat-faces">—</div>
+      <div class="stat-sub">In recognition database</div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+
+    <!-- LEFT: PROFILE + CHANGE PW -->
+    <div>
+      <div class="profile-card" id="profile-card">
+        <div class="avatar" id="avatar-initials">—</div>
+        <div class="profile-name" id="profile-name">Loading...</div>
+        <div class="profile-role" id="profile-role">USER</div>
+        <div class="profile-row">
+          <span class="key">USERNAME</span>
+          <span class="val" id="p-username">—</span>
+        </div>
+        <div class="profile-row">
+          <span class="key">EMAIL</span>
+          <span class="val" id="p-email">—</span>
+        </div>
+        <div class="profile-row">
+          <span class="key">ACCOUNT ROLE</span>
+          <span class="val" id="p-role">—</span>
+        </div>
+        <div class="profile-row">
+          <span class="key">MEMBER SINCE</span>
+          <span class="val" id="p-created">—</span>
+        </div>
+        <div class="profile-row">
+          <span class="key">LAST LOGIN</span>
+          <span class="val" id="p-login">—</span>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div class="card-head blue">CHANGE PASSWORD</div>
+        <div class="card-body">
+          <div class="field">
+            <label>CURRENT PASSWORD</label>
+            <input class="inp" type="password" id="pw-current" placeholder="Current password"/>
+          </div>
+          <div class="field">
+            <label>NEW PASSWORD</label>
+            <input class="inp" type="password" id="pw-new" placeholder="New password (min 6 chars)"/>
+          </div>
+          <div class="field">
+            <label>CONFIRM NEW PASSWORD</label>
+            <input class="inp" type="password" id="pw-confirm" placeholder="Repeat new password"/>
+          </div>
+          <button class="save-btn" onclick="changePw()">UPDATE PASSWORD</button>
+          <div class="msg" id="pw-msg"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: ALERTS TIMELINE -->
+    <div>
+      <div class="card">
+        <div class="card-head red">
+          RECENT ALERTS
+          <div style="display:flex;gap:8px;">
+            <select class="inp" id="my-sev" onchange="loadMyAlerts()" style="width:120px;font-size:9px;padding:4px 8px;">
+              <option value="">ALL</option>
+              <option value="CRITICAL">CRITICAL</option>
+              <option value="HIGH">HIGH</option>
+              <option value="MEDIUM">MEDIUM</option>
+              <option value="LOW">LOW</option>
+            </select>
+          </div>
+        </div>
+        <div class="timeline" id="alerts-timeline" style="max-height:500px;overflow-y:auto;padding:8px 16px;">
+          <div class="empty"><span class="loader"></span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head green">FACE REGISTRY OVERVIEW</div>
+        <div style="padding:0;">
+          <table class="tbl">
+            <thead>
+              <tr><th>NAME</th><th>STATUS</th><th>THREAT LEVEL</th><th>LAST SEEN</th></tr>
+            </thead>
+            <tbody id="faces-tbody">
+              <tr><td colspan="4" class="empty"><span class="loader"></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+const HOST  = window.location.hostname || 'localhost';
+const API   = `http://${HOST}:8000`;
+const token = localStorage.getItem('xg_token');
+
+if (!token) window.location.href = 'login.html';
+
+const authHeaders = {
+  'Content-Type': 'application/json',
+  'Authorization': `Bearer ${token}`
+};
+
+document.getElementById('nav-username').textContent = localStorage.getItem('xg_user') || '—';
+
+function logout() { localStorage.clear(); window.location.href = 'login.html'; }
+
+// ── PROFILE ──
+async function loadProfile() {
+  try {
+    const res = await fetch(`${API}/api/v1/auth/me`, { headers: authHeaders });
+    if (!res.ok) { logout(); return; }
+    const u = await res.json();
+    const initials = (u.full_name || u.username || '?').slice(0,2).toUpperCase();
+    document.getElementById('avatar-initials').textContent = initials;
+    document.getElementById('profile-name').textContent   = u.full_name || u.username;
+    document.getElementById('profile-role').textContent   = u.role.toUpperCase();
+    document.getElementById('p-username').textContent     = u.username;
+    document.getElementById('p-email').textContent        = u.email;
+    document.getElementById('p-role').textContent         = u.role.toUpperCase();
+    document.getElementById('p-created').textContent      = u.created_at?.slice(0,10) || '—';
+    document.getElementById('p-login').textContent        = u.last_login ? u.last_login.slice(0,16).replace('T',' ') : 'First login';
+    if (u.role === 'admin') {
+      // Show admin link
+      document.getElementById('nav-username').insertAdjacentHTML('afterend',
+        ' <a href="admin.html" style="font-size:9px;color:#ff4455;border:1px solid rgba(255,68,85,0.3);padding:2px 8px;border-radius:4px;text-decoration:none;letter-spacing:1px;">ADMIN PANEL</a>'
+      );
+    }
+  } catch(e) { console.error(e); }
+}
+
+// ── ALERTS ──
+async function loadMyAlerts() {
+  const tl  = document.getElementById('alerts-timeline');
+  const sev = document.getElementById('my-sev').value;
+  tl.innerHTML = '<div class="empty"><span class="loader"></span></div>';
+  try {
+    let url = `${API}/api/v1/alerts/recent?limit=30`;
+    if (sev) url += `&severity=${sev}`;
+    const res = await fetch(url, { headers: authHeaders });
+    const data = await res.json();
+    const items = data.incidents || data;
+    if (!items.length) { tl.innerHTML = '<div class="empty">No alerts found</div>'; return; }
+    tl.innerHTML = items.map(i => `
+      <div class="tl-item ${i.severity}">
+        <div class="tl-time">${i.created_at?.slice(0,16).replace('T',' ') || '—'}</div>
+        <div class="tl-event">
+          <span class="badge ${i.severity}">${i.severity}</span>
+          &nbsp;${i.event_type} ${i.label ? `— ${i.label}` : ''}
+          ${i.confidence ? `<span style="color:#444;font-size:9px;">(${(i.confidence*100).toFixed(0)}%)</span>` : ''}
+        </div>
+        <div class="tl-detail">${i.details || ''} ${i.camera_source ? `· Cam: ${i.camera_source}` : ''}</div>
+      </div>
+    `).join('');
+    // Stats
+    const today = new Date().toISOString().slice(0,10);
+    const todayAll = (data.incidents || data);
+    const todayHighCount = todayAll.filter(i => (i.severity==='HIGH'||i.severity==='CRITICAL') && i.created_at?.startsWith(today)).length;
+    document.getElementById('stat-high').textContent  = todayHighCount;
+    document.getElementById('stat-total').textContent = todayAll.length;
+  } catch(e) {
+    tl.innerHTML = '<div class="empty" style="color:#ff4455;">Failed to load alerts</div>';
+  }
+}
+
+// ── FACES ──
+async function loadFaces() {
+  const tbody = document.getElementById('faces-tbody');
+  try {
+    const res = await fetch(`${API}/api/v1/people/`, { headers: authHeaders });
+    const data = await res.json();
+    const people = data.people || data;
+    document.getElementById('stat-faces').textContent = people.length;
+    if (!people.length) { tbody.innerHTML = '<tr><td colspan="4" class="empty">No faces registered</td></tr>'; return; }
+    tbody.innerHTML = people.slice(0,8).map(p => `
+      <tr>
+        <td style="color:#e0e0e0">${p.name}</td>
+        <td><span class="badge ${p.status}">${p.status}</span></td>
+        <td>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="flex:1;height:4px;background:#1a1a2e;border-radius:2px;overflow:hidden;">
+              <div style="height:100%;width:${(p.threat_level||0)*100}%;background:${p.threat_level>0.7?'#ff4455':p.threat_level>0.4?'#ffaa00':'#00cc66'};"></div>
+            </div>
+            <span style="font-size:9px;color:#555;">${((p.threat_level||0)*100).toFixed(0)}%</span>
+          </div>
+        </td>
+        <td style="color:#444;font-size:10px">${p.last_seen ? p.last_seen.slice(0,10) : '—'}</td>
+      </tr>
+    `).join('');
+  } catch(e) {
+    tbody.innerHTML = '<tr><td colspan="4" class="empty" style="color:#ff4455;">Failed to load</td></tr>';
+  }
+}
+
+// ── CHANGE PW (client-side only as demo) ──
+function changePw() {
+  const current = document.getElementById('pw-current').value;
+  const newPw   = document.getElementById('pw-new').value;
+  const confirm = document.getElementById('pw-confirm').value;
+  const msg     = document.getElementById('pw-msg');
+  if (!current || !newPw || !confirm) { showMsg(msg, 'Fill in all fields', 'err'); return; }
+  if (newPw !== confirm) { showMsg(msg, 'New passwords do not match', 'err'); return; }
+  if (newPw.length < 6)  { showMsg(msg, 'Password must be at least 6 characters', 'err'); return; }
+  // Note: Full password-change endpoint would require backend support
+  showMsg(msg, '✓ Password updated (requires backend /auth/change-password endpoint)', 'ok');
+}
+
+function showMsg(el, text, type) {
+  el.className = `msg ${type}`;
+  el.textContent = text;
+  el.style.display = 'block';
+  setTimeout(() => el.style.display = 'none', 4000);
+}
+
+// ── INIT ──
+loadProfile();
+loadMyAlerts();
+loadFaces();
+</script>
+</body>
+</html>

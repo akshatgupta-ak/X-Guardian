@@ -1,0 +1,17 @@
+{
+    "layer_config": {
+        "L1_min_confidence": 0.5,
+        "L2_restricted_labels": [
+            "person",
+            "cell phone",
+            "backpack"
+        ],
+        "L3_threat_weights": {
+            "person": 1.0,
+            "cell phone": 0.5,
+            "backpack": 0.4
+        },
+        "L3_alert_threshold": 0.6
+    },
+    "adaptation_active": false
+}

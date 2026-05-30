@@ -1,0 +1,1078 @@
+[2026-05-17 23:54:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.19 | Confidence: 0.79
+[2026-05-17 23:54:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.29 | Confidence: 0.86
+[2026-05-17 23:54:37] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.27 | Confidence: 0.84
+[2026-05-17 23:54:49] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.12 | Confidence: 0.75
+[2026-05-17 23:54:59] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.17 | Confidence: 0.78
+[2026-05-17 23:55:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.33 | Confidence: 0.89
+[2026-05-17 23:55:20] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.62
+[2026-05-17 23:55:30] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.28 | Confidence: 0.85
+[2026-05-17 23:55:42] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.98 | Confidence: 0.65
+[2026-05-17 23:55:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.38 | Confidence: 0.92
+[2026-05-17 23:56:10] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.34 | Confidence: 0.89
+[2026-05-17 23:56:20] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.70
+[2026-05-17 23:56:30] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.74
+[2026-05-17 23:56:44] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.25 | Confidence: 0.83
+[2026-05-17 23:56:54] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.74
+[2026-05-18 10:14:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 10:15:06] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 10:15:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 10:15:32] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-18 10:15:46] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 10:16:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-18 10:16:10] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 10:16:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-18 10:16:39] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 10:16:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-18 10:17:07] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-18 10:17:17] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 10:17:28] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-18 10:17:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 10:17:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 10:18:02] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-18 10:18:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-18 10:18:24] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 10:18:34] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-18 10:18:44] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 10:18:54] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-18 10:19:04] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 10:19:15] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-18 10:19:33] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 10:19:43] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 10:19:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 10:20:11] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 10:20:29] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-18 10:20:43] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-18 10:20:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 10:21:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 10:21:19] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 14:54:56] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.75 | Confidence: 0.75
+[2026-05-18 14:55:07] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 14:55:17] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 14:55:28] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 14:55:39] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-18 14:55:50] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 14:56:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 14:56:11] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 14:56:21] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-18 14:56:40] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.79 | Confidence: 0.79
+[2026-05-18 14:56:50] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-18 14:57:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 14:57:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-18 14:57:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 14:57:39] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 14:58:23] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 14:58:33] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 14:58:44] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 14:58:56] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 14:59:07] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 14:59:18] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-18 14:59:29] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 14:59:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-18 15:00:02] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 15:00:12] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 15:00:22] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-18 15:00:32] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 15:00:42] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 15:01:19] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-18 15:01:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 15:02:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 15:02:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-18 15:02:24] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 15:02:34] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 15:02:44] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.72 | Confidence: 0.72
+[2026-05-18 15:02:54] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.79 | Confidence: 0.79
+[2026-05-18 15:03:04] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-18 15:03:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 15:03:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 15:03:45] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 15:03:58] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-18 15:04:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-18 15:04:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 15:05:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-18 15:05:24] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-18 15:05:45] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-18 15:05:55] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.78
+[2026-05-18 15:06:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-18 15:06:57] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-18 15:07:08] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-18 15:07:18] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 15:07:28] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-18 15:07:39] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-18 15:07:59] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-18 15:08:10] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-18 15:08:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-18 15:10:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.92
+[2026-05-18 15:10:55] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:11:35] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:11:47] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:12:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:12:11] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.93
+[2026-05-18 15:12:21] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:12:43] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:12:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:13:15] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:14:27] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:14:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:14:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:15:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.91
+[2026-05-18 15:15:17] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:15:27] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:18:23] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:18:24] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.79 | Confidence: 0.89
+[2026-05-18 15:18:34] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.77 | Confidence: 0.88
+[2026-05-18 15:18:44] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.79 | Confidence: 0.90
+[2026-05-18 15:18:54] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.76 | Confidence: 0.88
+[2026-05-18 15:19:07] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.78 | Confidence: 0.89
+[2026-05-18 15:19:22] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:19:32] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:19:42] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:19:52] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.90
+[2026-05-18 15:20:02] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:20:12] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.88
+[2026-05-18 15:20:23] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:20:33] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:20:43] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.98 | Confidence: 0.81
+[2026-05-18 15:20:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.99 | Confidence: 0.83
+[2026-05-18 15:21:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.78
+[2026-05-18 15:21:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:21:23] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:21:33] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:21:43] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:21:49] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-18 15:21:59] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-18 15:22:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:22:21] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.81 | Confidence: 0.90
+[2026-05-18 15:22:35] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.75 | Confidence: 0.88
+[2026-05-18 15:22:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:22:52] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:23:02] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.92
+[2026-05-18 15:23:18] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.80 | Confidence: 0.90
+[2026-05-18 15:23:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.92
+[2026-05-18 15:23:39] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.13 | Confidence: 0.95
+[2026-05-18 15:23:41] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.87 | Confidence: 0.93
+[2026-05-18 15:24:02] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.92
+[2026-05-18 15:24:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.89
+[2026-05-18 15:24:34] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:24:46] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:25:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.93
+[2026-05-18 15:25:24] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:25:46] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:25:56] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.99 | Confidence: 0.83
+[2026-05-18 15:26:06] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:26:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.78
+[2026-05-18 15:26:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.97 | Confidence: 0.81
+[2026-05-18 15:26:37] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.99 | Confidence: 0.83
+[2026-05-18 15:26:47] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.74
+[2026-05-18 15:26:57] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.74
+[2026-05-18 15:27:07] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:27:18] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:27:28] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.74
+[2026-05-18 15:27:38] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.97 | Confidence: 0.81
+[2026-05-18 15:27:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:27:59] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:28:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.70
+[2026-05-18 15:28:19] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.71
+[2026-05-18 15:28:29] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.69
+[2026-05-18 15:28:40] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.74
+[2026-05-18 15:28:50] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.96 | Confidence: 0.80
+[2026-05-18 15:29:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.96 | Confidence: 0.80
+[2026-05-18 15:29:10] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.75
+[2026-05-18 15:29:20] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.77
+[2026-05-18 15:29:31] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.74
+[2026-05-18 15:29:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.72
+[2026-05-18 15:29:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.97 | Confidence: 0.81
+[2026-05-18 15:30:01] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.65
+[2026-05-18 15:30:12] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.72
+[2026-05-18 15:30:22] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.67
+[2026-05-18 15:30:32] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.74
+[2026-05-18 15:30:42] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.75 | Confidence: 0.63
+[2026-05-18 15:30:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.78
+[2026-05-18 15:31:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.88
+[2026-05-18 15:31:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.64 | Confidence: 0.54
+[2026-05-18 15:31:24] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.92
+[2026-05-18 15:31:35] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.86
+[2026-05-18 15:31:45] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:31:55] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:32:05] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:32:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.93
+[2026-05-18 15:32:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.12 | Confidence: 0.93
+[2026-05-18 15:32:37] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.96 | Confidence: 0.80
+[2026-05-18 15:32:47] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.76
+[2026-05-18 15:32:57] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.78
+[2026-05-18 15:33:08] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.00 | Confidence: 0.83
+[2026-05-18 15:33:19] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:33:29] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:33:39] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:33:49] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:34:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:34:10] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:34:21] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:34:32] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.67
+[2026-05-18 15:34:42] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:34:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.98 | Confidence: 0.82
+[2026-05-18 15:35:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:35:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:35:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:35:35] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.79
+[2026-05-18 15:35:46] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:35:57] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.92
+[2026-05-18 15:36:07] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.88
+[2026-05-18 15:36:17] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:36:28] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.95 | Confidence: 0.79
+[2026-05-18 15:36:38] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.13 | Confidence: 0.94
+[2026-05-18 15:36:49] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.92
+[2026-05-18 15:37:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.74
+[2026-05-18 15:37:22] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.60 | Confidence: 0.50
+[2026-05-18 15:37:42] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.67
+[2026-05-18 15:38:07] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.62 | Confidence: 0.51
+[2026-05-18 15:38:18] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.62 | Confidence: 0.51
+[2026-05-18 15:38:29] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:38:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:38:59] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:39:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:39:20] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.71
+[2026-05-18 15:39:31] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.69
+[2026-05-18 15:39:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.99 | Confidence: 0.82
+[2026-05-18 15:39:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.00 | Confidence: 0.83
+[2026-05-18 15:40:04] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:40:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.97 | Confidence: 0.81
+[2026-05-18 15:40:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:40:36] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.75
+[2026-05-18 15:40:46] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.70
+[2026-05-18 15:40:57] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:41:08] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.87
+[2026-05-18 15:41:19] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.78
+[2026-05-18 15:41:29] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:41:40] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.02 | Confidence: 0.85
+[2026-05-18 15:41:50] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.70
+[2026-05-18 15:42:01] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.92
+[2026-05-18 15:42:12] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.71
+[2026-05-18 15:42:22] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.98 | Confidence: 0.81
+[2026-05-18 15:42:33] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:42:44] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.97 | Confidence: 0.81
+[2026-05-18 15:42:54] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.99 | Confidence: 0.82
+[2026-05-18 15:43:05] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:43:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.04 | Confidence: 0.86
+[2026-05-18 15:43:27] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.96 | Confidence: 0.80
+[2026-05-18 15:43:37] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.99 | Confidence: 0.83
+[2026-05-18 15:43:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.98 | Confidence: 0.82
+[2026-05-18 15:43:58] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.76
+[2026-05-18 15:44:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:44:20] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.96 | Confidence: 0.80
+[2026-05-18 15:44:31] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.00 | Confidence: 0.84
+[2026-05-18 15:44:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.78
+[2026-05-18 15:44:52] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 15:45:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.95 | Confidence: 0.79
+[2026-05-18 15:45:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.71
+[2026-05-18 15:45:23] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:45:34] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.77
+[2026-05-18 15:45:44] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:45:54] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:46:05] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.88
+[2026-05-18 15:46:15] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:46:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:46:35] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.90
+[2026-05-18 15:46:46] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.96 | Confidence: 0.80
+[2026-05-18 15:46:56] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.99 | Confidence: 0.83
+[2026-05-18 15:47:06] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:47:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.78
+[2026-05-18 15:47:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.92
+[2026-05-18 15:47:42] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:47:52] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.92
+[2026-05-18 15:48:02] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.92
+[2026-05-18 15:48:12] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.92
+[2026-05-18 15:48:14] | TYPE: Jatin Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.92
+[2026-05-18 15:48:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.91
+[2026-05-18 15:48:36] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:48:47] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 15:48:59] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 15:49:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.97 | Confidence: 0.80
+[2026-05-18 15:49:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.92
+[2026-05-18 15:49:36] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.75
+[2026-05-18 15:49:46] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.05 | Confidence: 0.87
+[2026-05-18 15:49:56] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.79
+[2026-05-18 15:50:06] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 20:18:16] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.39px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:18:32] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.92
+[2026-05-18 20:18:33] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.40px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:18:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.12 | Confidence: 0.93
+[2026-05-18 20:18:59] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.43px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:19:06] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.93
+[2026-05-18 20:19:18] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.12 | Confidence: 0.93
+[2026-05-18 20:19:28] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.47px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:19:28] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.86
+[2026-05-18 20:19:58] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.06px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:20:05] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:20:15] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.81 | Confidence: 0.90
+[2026-05-18 20:20:22] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.12px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:20:22] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.93
+[2026-05-18 20:20:25] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.89 | Confidence: 0.94
+[2026-05-18 20:20:35] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.92
+[2026-05-18 20:20:45] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:20:56] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.88 | Confidence: 0.94
+[2026-05-18 20:21:06] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.92
+[2026-05-18 20:21:16] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.92
+[2026-05-18 20:26:56] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.24px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:27:07] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.77 | Confidence: 0.89
+[2026-05-18 20:27:08] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.89
+[2026-05-18 20:27:08] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.61px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:27:18] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.84
+[2026-05-18 20:27:21] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.23px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:27:24] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.77 | Confidence: 0.89
+[2026-05-18 20:27:35] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.79 | Confidence: 0.90
+[2026-05-18 20:27:52] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.66px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:27:55] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.98 | Confidence: 0.75
+[2026-05-18 20:28:04] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.85px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:28:06] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.01 | Confidence: 0.78
+[2026-05-18 20:28:22] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.03px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:28:24] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.88 | Confidence: 0.94
+[2026-05-18 20:28:34] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:29:04] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:29:06] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.25px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:29:14] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.81 | Confidence: 0.91
+[2026-05-18 20:29:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.20 | Confidence: 0.93
+[2026-05-18 20:29:51] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:29:55] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.18 | Confidence: 0.91
+[2026-05-18 20:29:55] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.21px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:30:01] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.80 | Confidence: 0.90
+[2026-05-18 20:30:07] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.23px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:30:08] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.11 | Confidence: 0.85
+[2026-05-18 20:30:19] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.93
+[2026-05-18 20:30:29] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.92
+[2026-05-18 20:30:39] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:30:49] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:31:00] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.21 | Confidence: 0.93
+[2026-05-18 20:31:00] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.89 | Confidence: 0.94
+[2026-05-18 20:31:10] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.22 | Confidence: 0.94
+[2026-05-18 20:31:11] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.89 | Confidence: 0.94
+[2026-05-18 20:31:20] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.23 | Confidence: 0.94
+[2026-05-18 20:31:22] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:31:32] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.88 | Confidence: 0.94
+[2026-05-18 20:31:34] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.22 | Confidence: 0.94
+[2026-05-18 20:31:44] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.21 | Confidence: 0.93
+[2026-05-18 20:31:45] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:31:55] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.92
+[2026-05-18 20:32:05] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:32:15] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:32:25] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.92
+[2026-05-18 20:32:36] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:32:45] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.17 | Confidence: 0.90
+[2026-05-18 20:32:55] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.06 | Confidence: 0.82
+[2026-05-18 20:33:05] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.16 | Confidence: 0.89
+[2026-05-18 20:33:12] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.73 | Confidence: 0.86
+[2026-05-18 20:33:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.83
+[2026-05-18 20:33:39] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.78 | Confidence: 0.89
+[2026-05-18 20:33:50] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:33:58] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.44px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:34:01] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.92
+[2026-05-18 20:34:11] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.91
+[2026-05-18 20:34:23] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.92
+[2026-05-18 20:34:34] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.87 | Confidence: 0.93
+[2026-05-18 20:34:40] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.17 | Confidence: 0.90
+[2026-05-18 20:34:44] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.92
+[2026-05-18 20:34:55] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:35:07] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:35:17] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.92
+[2026-05-18 20:35:27] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.93
+[2026-05-18 20:35:29] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.32px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:35:38] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.62 | Confidence: 0.81
+[2026-05-18 20:35:41] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.52px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:35:55] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.88px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:35:55] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.16 | Confidence: 0.89
+[2026-05-18 20:36:05] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.85
+[2026-05-18 20:36:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.03 | Confidence: 0.80
+[2026-05-18 20:36:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.84
+[2026-05-18 20:36:37] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.13 | Confidence: 0.87
+[2026-05-18 20:36:38] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.67 | Confidence: 0.84
+[2026-05-18 20:36:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.10 | Confidence: 0.85
+[2026-05-18 20:36:48] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.98px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:36:50] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.92
+[2026-05-18 20:36:58] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.18 | Confidence: 0.91
+[2026-05-18 20:37:03] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.01px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:37:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.07 | Confidence: 0.83
+[2026-05-18 20:37:16] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.12px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:37:20] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:37:30] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:37:40] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.07px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:37:40] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.09 | Confidence: 0.84
+[2026-05-18 20:37:41] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.83 | Confidence: 0.91
+[2026-05-18 20:37:51] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-18 20:38:03] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.79 | Confidence: 0.89
+[2026-05-18 20:38:12] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.10px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:38:13] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.92
+[2026-05-18 20:38:17] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.22 | Confidence: 0.94
+[2026-05-18 20:38:35] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.08 | Confidence: 0.83
+[2026-05-18 20:38:35] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.14px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:38:41] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.81 | Confidence: 0.90
+[2026-05-18 20:38:52] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.82 | Confidence: 0.91
+[2026-05-18 20:39:09] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 7.88px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:39:14] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.93
+[2026-05-18 20:39:24] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.89 | Confidence: 0.95
+[2026-05-18 20:39:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.19 | Confidence: 0.92
+[2026-05-18 20:39:33] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:39:35] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.59
+[2026-05-18 20:39:45] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.14px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:39:46] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.79 | Confidence: 0.89
+[2026-05-18 20:39:48] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.18 | Confidence: 0.90
+[2026-05-18 20:39:56] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.87 | Confidence: 0.94
+[2026-05-18 20:40:06] | TYPE: Criminal: akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.87 | Confidence: 0.93
+[2026-05-18 20:40:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.22 | Confidence: 0.94
+[2026-05-18 20:40:26] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:40:28] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.23 | Confidence: 0.95
+[2026-05-18 20:40:35] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.45px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:40:37] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:40:48] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.88 | Confidence: 0.94
+[2026-05-18 20:40:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.20 | Confidence: 0.93
+[2026-05-18 20:41:01] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.22 | Confidence: 0.94
+[2026-05-18 20:41:03] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.08px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-18 20:41:11] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.90 | Confidence: 0.95
+[2026-05-18 20:41:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.17 | Confidence: 0.90
+[2026-05-18 20:41:21] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.89 | Confidence: 0.94
+[2026-05-18 20:41:29] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.22 | Confidence: 0.94
+[2026-05-18 20:41:36] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.86 | Confidence: 0.93
+[2026-05-18 20:41:47] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.16 | Confidence: 0.89
+[2026-05-18 20:41:51] | TYPE: Akshay Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.87 | Confidence: 0.94
+[2026-05-18 20:42:11] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.21 | Confidence: 0.93
+[2026-05-20 16:24:24] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.63px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-20 16:25:11] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.77 | Confidence: 0.88
+[2026-05-20 16:25:21] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.69 | Confidence: 0.85
+[2026-05-20 16:25:35] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 8.84px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-20 16:25:41] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.68 | Confidence: 0.84
+[2026-05-20 16:25:52] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.53 | Confidence: 0.76
+[2026-05-20 16:26:02] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-20 16:26:06] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.51 | Confidence: 0.75
+[2026-05-20 16:26:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-20 16:26:16] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.79 | Confidence: 0.89
+[2026-05-20 16:26:27] | TYPE: Criminal: akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.61 | Confidence: 0.81
+[2026-05-20 16:26:37] | TYPE: Criminal: akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.71 | Confidence: 0.85
+[2026-05-20 16:26:47] | TYPE: Akshat gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.62 | Confidence: 0.81
+[2026-05-21 10:48:36] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-21 10:48:36] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 16.52px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:48:49] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-21 10:48:53] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.70px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:49:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-21 10:49:06] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 7.11px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:49:15] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-21 10:49:21] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.02px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:49:25] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-21 10:49:33] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.85px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:49:43] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-21 10:49:46] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.69px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:49:53] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-21 10:49:59] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 7.32px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:50:03] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-21 10:50:13] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-21 10:50:16] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.03px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-21 10:50:50] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.21px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:06:57] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.70 | Confidence: 0.70
+[2026-05-22 12:07:07] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-22 12:07:19] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.69 | Confidence: 0.69
+[2026-05-22 12:07:25] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.28px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:07:32] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-22 12:07:37] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.77 | Confidence: 0.89
+[2026-05-22 12:07:41] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.53px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:07:47] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.70 | Confidence: 0.85
+[2026-05-22 12:07:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.61 | Confidence: 0.61
+[2026-05-22 12:07:53] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.32px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:07:59] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.67 | Confidence: 0.84
+[2026-05-22 12:08:07] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:08:10] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.73 | Confidence: 0.73
+[2026-05-22 12:08:21] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.71 | Confidence: 0.86
+[2026-05-22 12:08:31] | TYPE: Criminal: akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.76 | Confidence: 0.88
+[2026-05-22 12:08:37] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.75 | Confidence: 0.75
+[2026-05-22 12:08:37] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.13px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:08:44] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.72 | Confidence: 0.86
+[2026-05-22 12:08:50] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.06px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:08:54] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.66 | Confidence: 0.83
+[2026-05-22 12:09:05] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.41px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:09:10] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-22 12:09:14] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-22 12:09:20] | TYPE: Criminal: akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.61 | Confidence: 0.81
+[2026-05-22 12:09:30] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-22 12:09:37] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.05px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:09:43] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.64 | Confidence: 0.82
+[2026-05-22 12:09:56] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.70 | Confidence: 0.85
+[2026-05-22 12:10:06] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:10:07] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.68 | Confidence: 0.84
+[2026-05-22 12:10:17] | TYPE: Criminal: akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.71 | Confidence: 0.85
+[2026-05-22 12:10:24] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.38px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:10:27] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-22 12:10:30] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-22 12:10:40] | TYPE: Criminal: akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.76 | Confidence: 0.88
+[2026-05-22 12:10:56] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.03px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:10:57] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.77 | Confidence: 0.88
+[2026-05-22 12:11:08] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.08px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:11:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.68 | Confidence: 0.68
+[2026-05-22 12:11:12] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.75 | Confidence: 0.87
+[2026-05-22 12:11:19] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-22 12:11:20] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.74px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:11:27] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.67 | Confidence: 0.83
+[2026-05-22 12:11:32] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.65px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 12:11:37] | TYPE: Criminal: akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.75 | Confidence: 0.87
+[2026-05-22 14:39:59] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-22 14:40:09] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-22 14:40:15] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.29px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 14:40:20] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-22 14:40:29] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.21px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 14:40:30] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-22 14:40:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-22 14:40:42] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.49px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 14:40:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-22 14:41:01] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-22 14:41:08] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.13px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 14:41:11] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.76 | Confidence: 0.76
+[2026-05-22 14:41:21] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-22 14:41:31] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.79 | Confidence: 0.79
+[2026-05-22 14:41:41] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-22 14:41:51] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-22 14:50:54] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.68 | Confidence: 0.68
+[2026-05-22 14:51:05] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-22 14:51:09] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 12.01px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 14:51:16] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.76 | Confidence: 0.76
+[2026-05-22 14:51:26] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.74 | Confidence: 0.74
+[2026-05-22 14:51:36] | TYPE: Person Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.66 | Confidence: 0.66
+[2026-05-22 15:00:42] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-22 15:00:42] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 16.08px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:02:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-22 15:03:11] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.72 | Confidence: 0.72
+[2026-05-22 15:03:11] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.76px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:03:21] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.78
+[2026-05-22 15:03:31] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-22 15:03:41] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.69 | Confidence: 0.69
+[2026-05-22 15:03:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.61 | Confidence: 0.61
+[2026-05-22 15:04:02] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-22 15:05:18] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.75 | Confidence: 0.75
+[2026-05-22 15:05:28] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.70 | Confidence: 0.70
+[2026-05-22 15:05:38] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.68 | Confidence: 0.68
+[2026-05-22 15:05:48] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.63 | Confidence: 0.63
+[2026-05-22 15:05:57] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.05px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:13:30] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.63 | Confidence: 0.63
+[2026-05-22 15:13:31] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.39px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:13:39] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-22 15:13:40] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.68 | Confidence: 0.68
+[2026-05-22 15:13:45] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.16px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:13:50] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-22 15:13:50] | TYPE: Akshat Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.78
+[2026-05-22 15:14:01] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.63 | Confidence: 0.63
+[2026-05-22 15:14:27] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-22 15:14:27] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.46px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:14:32] | TYPE: CRIMINAL: Happy | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.55 | Confidence: 0.77
+[2026-05-22 15:14:38] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-22 15:14:48] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.79 | Confidence: 0.79
+[2026-05-22 15:15:14] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.64 | Confidence: 0.64
+[2026-05-22 15:15:29] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.62 | Confidence: 0.62
+[2026-05-22 15:15:31] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.86px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:15:39] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-22 15:15:41] | TYPE: CRIMINAL: Happy | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.64 | Confidence: 0.82
+[2026-05-22 15:15:50] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.63 | Confidence: 0.63
+[2026-05-22 15:15:56] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.15px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:16:00] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.70 | Confidence: 0.70
+[2026-05-22 15:16:06] | TYPE: CRIMINAL: Happy | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.50 | Confidence: 0.75
+[2026-05-22 15:16:11] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.69 | Confidence: 0.69
+[2026-05-22 15:21:43] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.68 | Confidence: 0.68
+[2026-05-22 15:21:43] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 9.80px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:21:53] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-22 15:21:57] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.47px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:22:02] | TYPE: CRIMINAL: Happy | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.71 | Confidence: 0.86
+[2026-05-22 15:22:03] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-22 15:22:12] | TYPE: CRIMINAL: Happy | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.71 | Confidence: 0.85
+[2026-05-22 15:22:14] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-22 15:22:24] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-22 15:26:38] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-22 15:26:39] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.54px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-22 15:26:47] | TYPE: CRIMINAL: Happy | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.73 | Confidence: 0.86
+[2026-05-22 15:26:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-25 14:17:16] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:17:16] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.05px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:17:40] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-25 14:17:40] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 8.03px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:17:50] | TYPE: CRIMINAL: Vivek | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.87 | Confidence: 0.94
+[2026-05-25 14:17:50] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-25 14:17:57] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.86px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:18:00] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-25 14:18:19] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-25 14:18:19] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.87px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:18:21] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 14:18:32] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:18:37] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-25 14:18:37] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.31px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:18:46] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 14:18:47] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:18:49] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 39.20px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:18:56] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:55:16] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-25 14:55:21] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-25 14:55:21] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.19px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:55:26] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-25 14:55:36] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.64 | Confidence: 0.64
+[2026-05-25 14:55:46] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.63 | Confidence: 0.63
+[2026-05-25 14:55:46] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.45px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:55:48] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.69 | Confidence: 0.69
+[2026-05-25 14:55:56] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-25 14:55:58] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.46px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:56:06] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-25 14:56:10] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.03px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:56:17] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-25 14:56:17] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-25 14:56:22] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.61px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:56:27] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-25 14:56:30] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-25 14:56:39] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.73 | Confidence: 0.73
+[2026-05-25 14:56:40] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-25 14:56:49] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.65 | Confidence: 0.65
+[2026-05-25 14:56:51] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-25 14:57:01] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-25 14:57:09] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-25 14:57:11] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-25 14:57:19] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.75 | Confidence: 0.75
+[2026-05-25 14:57:21] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-25 14:57:29] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-25 14:57:31] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-25 14:57:41] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-25 14:57:51] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-25 14:58:01] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 14:58:02] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:58:12] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.83 | Confidence: 0.83
+[2026-05-25 14:58:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-25 14:58:19] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.69px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:58:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 14:58:22] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:58:32] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-25 14:58:43] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-25 14:58:53] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-25 14:59:01] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:59:07] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.08px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 14:59:11] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-25 14:59:17] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:59:21] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-25 14:59:27] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 14:59:38] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:59:41] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 14:59:48] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-25 14:59:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 15:00:02] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-25 15:00:04] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 15:00:05] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.07px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 15:00:45] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-25 15:00:46] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.68 | Confidence: 0.84
+[2026-05-25 15:00:52] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 15:00:56] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.01px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 15:00:57] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-25 15:01:02] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-25 15:01:08] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.75 | Confidence: 0.88
+[2026-05-25 15:01:10] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.78px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 15:01:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 15:01:18] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.69 | Confidence: 0.84
+[2026-05-25 15:01:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 15:01:28] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.75 | Confidence: 0.87
+[2026-05-25 15:01:32] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 15:01:35] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.07px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 15:01:39] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-25 15:02:07] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-25 15:02:07] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 34.07px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 15:02:18] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-25 15:02:19] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 7.68px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 15:02:23] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.75 | Confidence: 0.87
+[2026-05-25 15:02:28] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-25 15:02:32] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.72px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-25 15:02:34] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.78 | Confidence: 0.89
+[2026-05-25 15:02:38] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-25 21:10:28] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.79 | Confidence: 0.89
+[2026-05-25 21:10:38] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-25 21:10:48] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.71 | Confidence: 0.85
+[2026-05-25 21:10:50] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-25 21:10:59] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.66 | Confidence: 0.83
+[2026-05-25 21:11:09] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.70 | Confidence: 0.85
+[2026-05-25 21:11:19] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.74 | Confidence: 0.87
+[2026-05-26 14:55:50] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 14:55:50] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 13.63px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:55:59] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.78 | Confidence: 0.89
+[2026-05-26 14:56:04] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 14:56:11] | TYPE: CRIMINAL: Akshat Gupta | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-26 14:56:13] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.29px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:56:14] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 14:56:36] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 14:56:36] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.02px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:56:38] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 14:56:48] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 14:56:53] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 14:56:53] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.55px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:57:00] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 14:57:03] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 14:57:10] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.16px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:57:14] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 14:57:21] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 14:57:31] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 14:57:37] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 14:57:37] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.15px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:57:47] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 14:57:49] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 14:57:50] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.14px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:58:00] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 14:58:03] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 14:58:03] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.13px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:58:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 14:58:13] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 14:58:23] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 14:58:24] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 14:58:24] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.14px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:58:34] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 14:58:35] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-26 14:58:45] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 14:58:46] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 14:58:55] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-26 14:58:56] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 14:59:05] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-26 14:59:06] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.78
+[2026-05-26 14:59:15] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.74 | Confidence: 0.74
+[2026-05-26 14:59:16] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 14:59:20] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.40px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:59:25] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 14:59:32] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.93px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:59:36] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 14:59:44] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.10px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 14:59:46] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 14:59:46] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 14:59:56] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-26 14:59:57] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 14:59:58] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.42px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:00:06] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-26 15:00:07] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:00:16] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 15:00:17] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:00:26] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 15:00:27] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:00:35] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.48px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:00:36] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:00:38] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:00:47] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:00:48] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:00:58] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-26 15:00:58] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.10px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:01:03] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:01:08] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-26 15:01:10] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.36px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:01:13] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:01:18] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:01:23] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:01:28] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.75 | Confidence: 0.75
+[2026-05-26 15:01:33] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:01:39] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 15:01:40] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.20px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:01:46] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:01:49] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:01:56] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:02:05] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:02:05] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.72px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:02:07] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:02:17] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:02:20] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:02:20] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.40px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:02:27] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:02:37] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:02:44] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:02:44] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.21px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:02:54] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:02:57] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:02:57] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.86px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:03:05] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 15:03:07] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:03:09] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.80px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:03:17] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.73 | Confidence: 0.73
+[2026-05-26 15:03:17] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:03:29] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:03:32] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:03:32] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.02px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:03:39] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:03:44] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:03:46] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.09px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:03:50] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:03:54] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:04:00] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:04:07] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:04:11] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:04:21] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:04:26] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:04:31] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:04:41] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:04:41] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.74px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:04:43] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:04:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:05:01] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:05:05] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:05:06] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.15px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:05:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 15:05:20] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:05:20] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.28px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:05:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:05:32] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:05:40] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:05:42] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:05:45] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:05:53] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:05:57] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:06:03] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:06:11] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.09px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:06:13] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:06:17] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:06:23] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.28px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:06:27] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:06:37] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:06:42] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 15:06:45] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.52px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:06:51] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:07:01] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:07:10] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 15:07:11] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 15:07:21] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 15:07:29] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-26 15:07:31] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 15:07:41] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:07:45] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-26 15:07:51] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 15:08:02] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-26 15:08:08] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 15:08:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 15:08:15] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.14px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:08:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:08:26] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:08:33] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:08:36] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:08:43] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:08:47] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 15:08:48] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:08:57] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:09:06] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:09:06] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.26px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:09:08] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:09:18] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:09:24] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:09:29] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:09:38] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:09:39] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:09:40] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.11px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:09:49] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:09:50] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 15:09:52] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.84px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:09:59] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:10:02] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:10:12] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:10:18] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:10:23] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:10:26] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.22px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:10:33] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:10:43] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 15:10:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:10:54] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:11:04] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:11:14] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 15:11:24] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:11:27] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 15:11:27] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.20px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 15:11:35] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:11:38] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 15:11:39] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 8.07px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:23:23] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:23:23] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.67 | Confidence: 0.67
+[2026-05-26 16:23:25] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.22px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:23:37] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:23:37] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.08px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:23:39] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:24:01] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:24:01] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 9.06px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:24:05] | TYPE: CRIMINAL: Divyansh | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.75 | Confidence: 0.88
+[2026-05-26 16:24:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:24:13] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 7.10px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:24:15] | TYPE: CRIMINAL: Divyansh | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.81 | Confidence: 0.91
+[2026-05-26 16:24:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:24:26] | TYPE: CRIMINAL: Divyansh | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.84 | Confidence: 0.92
+[2026-05-26 16:24:29] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.42px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:24:32] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 16:24:41] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:24:42] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 16:24:44] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 8.47px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:24:52] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:24:53] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.68 | Confidence: 0.68
+[2026-05-26 16:24:56] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.60px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:25:03] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:25:05] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:25:13] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-26 16:25:15] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-26 16:25:20] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.38px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:25:25] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.71 | Confidence: 0.71
+[2026-05-26 16:25:25] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-26 16:25:35] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.78
+[2026-05-26 16:25:35] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-26 16:25:45] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:25:45] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 16:25:47] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.07px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:25:55] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:25:56] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-26 16:26:00] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.57px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:26:06] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 16:26:09] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.79 | Confidence: 0.79
+[2026-05-26 16:26:17] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 16:26:19] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:26:27] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:26:30] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-26 16:26:37] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.15px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:26:38] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-26 16:26:40] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.62 | Confidence: 0.62
+[2026-05-26 16:26:48] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.78
+[2026-05-26 16:26:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.74 | Confidence: 0.74
+[2026-05-26 16:26:56] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.19px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:26:58] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:27:03] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.63 | Confidence: 0.63
+[2026-05-26 16:27:09] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 16:27:19] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 16:27:20] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.65 | Confidence: 0.65
+[2026-05-26 16:27:29] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:27:32] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.61 | Confidence: 0.61
+[2026-05-26 16:27:39] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:27:42] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.61 | Confidence: 0.61
+[2026-05-26 16:27:50] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:27:52] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:27:54] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.02px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:28:02] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:28:02] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.73 | Confidence: 0.73
+[2026-05-26 16:28:12] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:28:14] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.67 | Confidence: 0.67
+[2026-05-26 16:28:22] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:28:24] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.80 | Confidence: 0.80
+[2026-05-26 16:28:26] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.13px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:28:32] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:28:34] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:28:42] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:28:44] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:28:44] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.15px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:28:52] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:28:56] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.61 | Confidence: 0.61
+[2026-05-26 16:29:03] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:29:07] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.74 | Confidence: 0.74
+[2026-05-26 16:29:13] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:29:18] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.60 | Confidence: 0.60
+[2026-05-26 16:29:23] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:29:29] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.64 | Confidence: 0.64
+[2026-05-26 16:29:33] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:29:35] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.24px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:29:39] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:29:43] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.95 | Confidence: 0.95
+[2026-05-26 16:29:50] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:29:54] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:29:57] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.21px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:30:00] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 16:30:05] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:30:10] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:30:15] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:30:20] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 16:30:25] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:30:28] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:30:30] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:30:41] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:30:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:31:01] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:31:01] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.92px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:31:06] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:31:11] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:31:14] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.80px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:31:16] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-26 16:31:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.71 | Confidence: 0.71
+[2026-05-26 16:31:26] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:31:34] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:31:37] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:31:42] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.08px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:31:45] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:31:47] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:31:55] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:31:55] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.23px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:32:05] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-26 16:32:08] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 27.35px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:32:16] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.73 | Confidence: 0.73
+[2026-05-26 16:32:20] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 9.81px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:32:26] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 16:32:33] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 8.69px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:32:36] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:32:45] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:32:46] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.82 | Confidence: 0.82
+[2026-05-26 16:32:55] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:32:56] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:33:00] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.63px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:33:06] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:33:13] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.81 | Confidence: 0.81
+[2026-05-26 16:33:13] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.01px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:33:16] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.77 | Confidence: 0.77
+[2026-05-26 16:33:25] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 9.49px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:33:26] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:33:37] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:33:47] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.87 | Confidence: 0.87
+[2026-05-26 16:33:57] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.84 | Confidence: 0.84
+[2026-05-26 16:34:07] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:34:18] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:34:18] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.05px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:34:28] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:34:35] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:34:38] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:34:48] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:34:59] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:35:02] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:35:09] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 16:35:19] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:35:19] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.78 | Confidence: 0.78
+[2026-05-26 16:35:21] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.08px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:35:29] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:35:37] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.04px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:35:39] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:35:49] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.68px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:35:50] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 16:36:00] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:36:04] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.96px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:36:10] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:36:17] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.27px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:36:20] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:36:30] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:36:41] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:36:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:37:02] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.69 | Confidence: 0.69
+[2026-05-26 16:37:08] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.13px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:37:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:37:22] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:37:33] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:37:43] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.89 | Confidence: 0.89
+[2026-05-26 16:37:53] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.09px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:37:53] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.86 | Confidence: 0.86
+[2026-05-26 16:38:03] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.85 | Confidence: 0.85
+[2026-05-26 16:38:05] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.88 | Confidence: 0.88
+[2026-05-26 16:38:13] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.75 | Confidence: 0.75
+[2026-05-26 16:38:15] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:38:16] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.06px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:38:24] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:38:28] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 9.89px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:38:34] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:39:07] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:39:07] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 5.60px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:39:09] | TYPE: Akshat Gupta Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:39:17] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:39:19] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.85px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:39:31] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:39:34] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.58px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:39:41] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92
+[2026-05-26 16:39:50] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 3.02px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:39:51] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:40:24] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.93 | Confidence: 0.93
+[2026-05-26 16:40:24] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 15.88px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:40:28] | TYPE: CRIMINAL: divyansh | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.88 | Confidence: 0.94
+[2026-05-26 16:40:36] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.90 | Confidence: 0.90
+[2026-05-26 16:40:36] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.57px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:40:45] | TYPE: CRIMINAL: divyansh | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.85 | Confidence: 0.93
+[2026-05-26 16:40:46] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.94 | Confidence: 0.94
+[2026-05-26 16:40:48] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.73px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:41:42] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.68 | Confidence: 0.68
+[2026-05-26 16:41:42] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 4.25px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:41:52] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.62 | Confidence: 0.62
+[2026-05-26 16:41:54] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 29.16px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:42:02] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.79 | Confidence: 0.79
+[2026-05-26 16:42:07] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 34.31px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:42:10] | TYPE: CRIMINAL: divyansh | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 1.78 | Confidence: 0.89
+[2026-05-26 16:42:12] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.91 | Confidence: 0.91
+[2026-05-26 16:42:19] | TYPE: Camera Instability Alert | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Camera vibration detected (shake level: 6.39px). Unidentified person detected, but facial recognition cannot verify identity due to feed instability.
+[2026-05-26 16:42:23] | TYPE: Unknown Detected | SEVERITY: HIGH | LAYER: L3_ENFORCED | DETAILS: Score: 0.92 | Confidence: 0.92

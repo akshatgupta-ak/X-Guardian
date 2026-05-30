@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Guardian | AI Security System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* ── CAMERA TAB PANEL ── */
+        #cam-panel{
+            display:none;position:absolute;top:70px;right:16px;z-index:999;
+            background:#0d0d1a;border:1px solid #00ff88;border-radius:10px;
+            padding:16px;width:300px;font-family:monospace;color:#e0e0e0;font-size:12px;
+            box-shadow:0 8px 32px rgba(0,0,0,0.6);
+        }
+        #cam-panel.open{display:block;}
+        #cam-panel h4{color:#00ff88;font-size:11px;letter-spacing:2px;margin-bottom:10px;}
+        #cam-panel .cur{font-size:11px;color:#666;margin-bottom:10px;}
+        #cam-panel .cur span{color:#00ff88;}
+        .preset-grid{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;}
+        .preset-btn{
+            padding:5px 10px;border:1px solid #00ff88;color:#00ff88;
+            background:transparent;border-radius:5px;cursor:pointer;
+            font-family:monospace;font-size:10px;transition:background 0.2s;
+        }
+        .preset-btn:hover{background:rgba(0,255,136,0.15);}
+        #cam-url{
+            width:100%;padding:7px 10px;background:#111;border:1px solid #333;
+            border-radius:5px;color:#00ff88;font-family:monospace;font-size:11px;
+            margin-bottom:8px;outline:none;
+        }
+        #cam-url:focus{border-color:#00ff88;}
+        #cam-switch-btn{
+            width:100%;padding:7px;border:1px solid #00ff88;color:#00ff88;
+            background:transparent;border-radius:5px;cursor:pointer;
+            font-family:monospace;font-size:11px;letter-spacing:1px;
+        }
+        #cam-switch-btn:hover{background:rgba(0,255,136,0.1);}
+        #cam-status-msg{margin-top:8px;font-size:10px;color:#666;}
+        .phone-tip{
+            margin-top:10px;font-size:9.5px;color:#444;line-height:1.6;
+            border:1px dashed #222;border-radius:5px;padding:8px;
+        }
+        .phone-tip b{color:#555;}
+
+        /* ── CANVAS FEED (no flicker) ── */
+        #feed-canvas{
+            width:100%;height:100%;object-fit:cover;display:block;
+            image-rendering:optimizeSpeed;
+        }
+
+        /* nav button style */
+        .nav-tab{
+            color:#888;text-decoration:none;font-size:11px;font-family:monospace;
+            border:1px solid #333;padding:5px 14px;border-radius:6px;
+            letter-spacing:1px;transition:all 0.2s;cursor:pointer;background:transparent;
+            display:inline-flex;align-items:center;gap:6px;
+        }
+        .nav-tab:hover,.nav-tab.active{color:#00ff88;border-color:#00ff88;}
+    </style>
+</head>
+<body>
+<div class="container" style="position:relative;">
+    <header>
+        <div class="logo">⚡ X-GUARDIAN</div>
+        <div class="status-indicator">
+            <div class="dot"></div>
+            <span>SYSTEM ACTIVE</span>
+        </div>
+        <div class="badge">Adaptive Layer: V1.0</div>
+
+        <!-- NAV TABS -->
+        <div style="display:flex;gap:8px;margin-left:auto;">
+            <a href="register.html" class="nav-tab">👤 FACE REGISTRY</a>
+            <a href="database.html" class="nav-tab">📊 DATABASE</a>
+            <button class="nav-tab" id="cam-tab-btn" onclick="toggleCamPanel()">
+                📷 CAMERA <span id="cam-source-label" style="color:#00ff88;font-size:9px;">CAM:0</span>
+            </button>
+        </div>
+
+        <div id="system-metrics" style="font-size:0.7rem;opacity:0.7;margin-left:12px;display:flex;gap:15px;">
+            <span>CPU: <span id="metric-cpu">0</span>%</span>
+            <span>RAM: <span id="metric-ram">0</span>%</span>
+            <span>AI: <span id="metric-ai">0</span>ms</span>
+        </div>
+    </header>
+
+    <!-- CAMERA SWITCHER PANEL (dropdown from nav) -->
+    <div id="cam-panel">
+        <h4>📷 CAMERA SOURCE</h4>
+        <div class="cur">Current: <span id="cur-cam-src">0</span></div>
+
+        <div class="preset-grid">
+            <button class="preset-btn" onclick="switchCam('0')">🖥 PC Webcam (0)</button>
+            <button class="preset-btn" onclick="switchCam('1')">🔌 USB Cam (1)</button>
+            <button class="preset-btn" onclick="switchCam('2')">📷 Cam 2</button>
+        </div>
+
+        <div style="font-size:10px;color:#555;margin-bottom:5px;">Custom / IP / Phone (DroidCam / IP Webcam):</div>
+        <input id="cam-url" type="text" placeholder="e.g. http://192.168.1.5:4747/video"/>
+        <button id="cam-switch-btn" onclick="switchCamFromInput()">⟳ Switch Camera</button>
+        <div id="cam-status-msg"></div>
+
+        <div class="phone-tip">
+            📱 <b>Use your phone as camera:</b><br>
+            1. Install <b>DroidCam</b> (Android/iOS)<br>
+            2. Connect phone &amp; PC to same Wi-Fi<br>
+            3. Enter the URL shown in the app above<br>
+            <i>Or use <b>IP Webcam</b> app → /video endpoint</i>
+        </div>
+    </div>
+
+    <main class="dashboard-grid">
+        <section class="stream-container">
+            <div class="overlay">
+                <p id="system-time">LIVE FEED</p>
+                <p id="active-detections" style="font-size:0.8rem;color:var(--primary);">Scanning...</p>
+                <p id="stability-status" style="font-size:0.7rem;font-family:monospace;color:#00ff88;margin-top:4px;">STABILITY: STABLE (0.00px)</p>
+
+                <div id="hud-crosshair" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border:1px solid rgba(0,255,136,0.3);border-radius:50%;pointer-events:none;transition:all 0.3s;">
+                    <div style="position:absolute;top:50%;left:-5px;width:10px;height:1px;background:var(--primary);"></div>
+                    <div style="position:absolute;top:50%;right:-5px;width:10px;height:1px;background:var(--primary);"></div>
+                    <div style="position:absolute;left:50%;top:-5px;width:1px;height:10px;background:var(--primary);"></div>
+                    <div style="position:absolute;left:50%;bottom:-5px;width:1px;height:10px;background:var(--primary);"></div>
+                </div>
+
+                <div id="target-id-panel" style="position:absolute;bottom:20px;right:20px;background:rgba(0,0,0,0.7);padding:5px 10px;border-left:3px solid var(--primary);font-family:monospace;font-size:0.7rem;display:none;">
+                    TARGET ID: <span id="target-label" style="color:var(--primary);">NONE</span>
+                </div>
+            </div>
+
+            <!-- Overlay unstable feed warning center banner -->
+            <div id="unstable-banner" style="position:absolute;top:20px;left:50%;transform:translateX(-50%);background:rgba(255,0,85,0.85);color:white;padding:8px 18px;border-radius:6px;font-family:monospace;font-size:0.75rem;font-weight:bold;letter-spacing:1px;display:none;z-index:10;box-shadow:0 0 20px rgba(255,0,85,0.5);border:1px solid #ff0055;align-items:center;gap:6px;text-transform:uppercase;">
+                ⚠️ UNSTABLE FEED: IDENTIFIER INHIBITED
+            </div>
+
+            <!-- CANVAS replaces <img> — eliminates flickering completely -->
+            <canvas id="feed-canvas"></canvas>
+        </section>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h3>Security Status</h3>
+                <div id="security-level" style="font-size:2rem;font-weight:800;color:#00ff00;">SECURE</div>
+                <p style="opacity:0.6;font-size:0.8rem;margin-top:0.5rem;">No active threats detected.</p>
+            </div>
+
+            <div class="card">
+                <h3>Incident Log</h3>
+                <div id="event-log" class="event-log">
+                    <div class="event-item">System initialized...</div>
+                    <div class="event-item">Camera feed established.</div>
+                </div>
+                <button id="view-history-btn" style="width:100%;margin-top:10px;padding:5px;background:rgba(0,255,136,0.1);border:1px solid var(--primary);color:var(--primary);cursor:pointer;font-size:0.7rem;border-radius:4px;">
+                    📋 VIEW FULL AUDIT TRAIL
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Layer Defense Status</h3>
+                <div class="health-item" style="margin-bottom:10px;">
+                    <div style="display:flex;justify-content:space-between;font-size:0.7rem;margin-bottom:3px;">
+                        <span>L1: PERIMETER</span><span id="stat-l1-val">0.5</span>
+                    </div>
+                    <div style="height:4px;background:rgba(255,255,255,0.1);border-radius:2px;overflow:hidden;">
+                        <div id="bar-l1" style="width:50%;height:100%;background:#00ff88;transition:width 0.3s ease;"></div>
+                    </div>
+                </div>
+                <div class="health-item" style="margin-bottom:10px;">
+                    <div style="display:flex;justify-content:space-between;font-size:0.7rem;margin-bottom:3px;">
+                        <span>L2: CONTEXT</span><span id="stat-mode">STABLE</span>
+                    </div>
+                    <div style="height:4px;background:rgba(255,255,255,0.1);border-radius:2px;overflow:hidden;">
+                        <div id="bar-l2" style="width:100%;height:100%;background:#00ff88;transition:width 0.3s ease;"></div>
+                    </div>
+                </div>
+                <div class="health-item">
+                    <div style="display:flex;justify-content:space-between;font-size:0.7rem;margin-bottom:3px;">
+                        <span>L3: ENFORCEMENT</span><span id="stat-l3-val">0.6</span>
+                    </div>
+                    <div style="height:4px;background:rgba(255,255,255,0.1);border-radius:2px;overflow:hidden;">
+                        <div id="bar-l3" style="width:60%;height:100%;background:#00ff88;transition:width 0.3s ease;"></div>
+                    </div>
+                </div>
+                <div style="margin-top:10px;font-size:0.6rem;opacity:0.5;">Audit Breaches: <span id="stat-breaches">0</span></div>
+            </div>
+
+            <div class="card" style="border:1px solid rgba(255,0,85,0.3);">
+                <h3 style="color:#ff0055;">Demo Controls</h3>
+                <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+                    <button id="btn-breach" style="flex:1;min-width:70px;padding:10px;background:#ff0055;color:white;border:none;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:bold;">● BREACH</button>
+                    <button id="btn-shake" style="flex:1;min-width:70px;padding:10px;background:rgba(255,165,0,0.2);color:orange;border:1px solid orange;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:bold;transition:all 0.2s;">⚡ SHAKE CAM</button>
+                    <button id="btn-eis" style="flex:1;min-width:70px;padding:10px;background:rgba(0,255,136,0.1);color:#00ff88;border:1px solid #00ff88;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:bold;transition:all 0.2s;">🛡️ EIS STABILIZER</button>
+                    <button id="btn-reset" style="flex:1;min-width:70px;padding:10px;background:rgba(255,255,255,0.1);color:white;border:1px solid white;border-radius:4px;cursor:pointer;font-size:0.7rem;">↺ RESET</button>
+                </div>
+            </div>
+        </aside>
+    </main>
+</div>
+
+<script src="app.js"></script>
+
+<script>
+(function(){
+  const t=localStorage.getItem("xg_token"),r=localStorage.getItem("xg_role"),u=localStorage.getItem("xg_user");
+  const nav=document.querySelector("nav") || document.querySelector("header");
+  if(!nav) return;
+  const link=document.createElement("a");
+  link.style.cssText="margin-left:auto;color:#888;text-decoration:none;font-size:10px;font-family:monospace;border:1px solid #333;padding:5px 14px;border-radius:6px;letter-spacing:1px;transition:all 0.2s;cursor:pointer;";
+  if(t){
+    link.textContent="MY PANEL";
+    link.href=r==="admin"?"admin.html":"user-panel.html";
+    const lo=document.createElement("a");
+    lo.textContent="SIGN OUT";
+    lo.href="#";
+    lo.style.cssText="color:#ff4455;text-decoration:none;font-size:10px;font-family:monospace;border:1px solid rgba(255,68,85,0.4);padding:5px 14px;border-radius:6px;letter-spacing:1px;cursor:pointer;";
+    lo.onclick=function(){localStorage.clear();window.location.href="login.html";};
+    nav.appendChild(link);
+    nav.appendChild(lo);
+  } else {
+    link.textContent="SIGN IN";
+    link.href="login.html";
+    link.onmouseover=function(){this.style.color="#00ff88";this.style.borderColor="#00ff88";};
+    link.onmouseout=function(){this.style.color="#888";this.style.borderColor="#333";};
+    nav.appendChild(link);
+  }
+})();
+</script>
+</body>
+</html>

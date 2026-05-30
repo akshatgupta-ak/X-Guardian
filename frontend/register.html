@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>X-Guardian — Face Registry</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#07070F;color:#e0e0e0;font-family:'Courier New',monospace;min-height:100vh;}
+
+nav{background:#0d0d1a;border-bottom:1px solid #1a1a2e;padding:10px 20px;
+    display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:100;}
+.logo{color:#00ff88;font-size:14px;font-weight:bold;letter-spacing:3px;margin-right:8px;}
+.nav-btn{padding:5px 14px;border:1px solid #333;border-radius:6px;background:transparent;
+  color:#888;font-family:monospace;font-size:10px;cursor:pointer;text-decoration:none;
+  transition:all 0.2s;display:inline-block;}
+.nav-btn:hover,.nav-btn.active{border-color:#00ff88;color:#00ff88;}
+#conn-badge{font-size:10px;padding:3px 12px;border-radius:20px;border:1px solid #333;
+  color:#555;margin-left:auto;}
+#conn-badge.ok{border-color:#00ff88;color:#00ff88;}
+#conn-badge.err{border-color:#ff0055;color:#ff0055;}
+
+.page-hdr{text-align:center;padding:14px 0 20px;border-bottom:1px solid #1a1a2e;margin-bottom:16px;}
+.page-hdr h1{font-size:20px;color:#00ff88;letter-spacing:4px;}
+.page-hdr p{color:#555;font-size:11px;margin-top:4px;}
+
+.layout{display:grid;grid-template-columns:380px 1fr;gap:16px;padding:0 16px 20px;}
+
+.card{background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;
+  overflow:hidden;margin-bottom:14px;}
+.card-head{padding:9px 14px;border-bottom:1px solid #1a1a2e;font-size:10px;letter-spacing:2px;}
+.card-head.green{color:#00ff88;}
+.card-head.blue{color:#00aaff;}
+
+label{display:block;font-size:10px;color:#888;margin:10px 14px 3px;}
+.inp{width:calc(100% - 28px);margin:0 14px;padding:8px 10px;background:#111;
+  border:1px solid #2a2a3e;border-radius:5px;color:#e0e0e0;font-family:monospace;font-size:12px;outline:none;}
+.inp:focus{border-color:#00ff88;}
+
+/* CAMERA FRAME */
+.cam-wrap{position:relative;margin:10px 14px;background:#000;
+  border:1px solid #2a2a3e;border-radius:7px;overflow:hidden;aspect-ratio:4/3;}
+#feed-canvas-reg{width:100%;height:100%;display:block;object-fit:cover;}
+#captured-overlay{display:none;position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;}
+.cam-lbl{position:absolute;top:7px;left:9px;font-size:9px;color:#00ff88;
+  background:rgba(0,0,0,0.75);padding:2px 7px;border-radius:3px;letter-spacing:1px;z-index:2;}
+.rec-dot{position:absolute;top:7px;right:9px;font-size:8px;background:rgba(200,0,0,0.7);
+  color:#fff;padding:2px 6px;border-radius:3px;z-index:2;}
+.scanline{position:absolute;top:0;left:0;right:0;height:1.5px;
+  background:linear-gradient(90deg,transparent,#00ff88,transparent);
+  animation:scan 2.5s linear infinite;z-index:1;}
+@keyframes scan{0%{top:0;}100%{top:100%;}}
+
+.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 14px;}
+.btn{padding:8px;border-radius:5px;font-family:monospace;font-size:10.5px;cursor:pointer;text-align:center;transition:all 0.2s;}
+.btn.green{background:transparent;border:1px solid #00ff88;color:#00ff88;}
+.btn.green:hover{background:rgba(0,255,136,0.1);}
+.btn.dashed{background:transparent;border:1px dashed #555;color:#888;}
+.btn.dashed:hover{border-color:#00ff88;color:#00ff88;}
+
+.register-btn{display:block;width:calc(100% - 28px);margin:0 14px 12px;
+  padding:10px;background:#00ff88;color:#000;font-weight:bold;font-family:monospace;
+  font-size:12px;border:none;border-radius:5px;cursor:pointer;letter-spacing:1px;}
+.register-btn:hover{background:#00cc70;}
+
+.status-msg{margin:0 14px 12px;padding:9px;border-radius:5px;font-size:10.5px;
+  text-align:center;display:none;}
+.status-msg.success{background:rgba(0,255,136,0.08);border:1px solid #00ff88;color:#00ff88;}
+.status-msg.error{background:rgba(255,0,85,0.08);border:1px solid #ff0055;color:#ff0055;}
+.status-msg.loading{background:rgba(100,100,200,0.08);border:1px solid #555;color:#aaa;}
+
+/* CAMERA SWITCH INSIDE REGISTER */
+.sw-grid{display:flex;gap:6px;flex-wrap:wrap;margin:10px 14px 8px;}
+.sw-btn{font-size:9px;padding:4px 10px;border:1px solid #00aaff;color:#00aaff;
+  background:transparent;border-radius:4px;cursor:pointer;font-family:monospace;}
+.sw-btn:hover{background:rgba(0,170,255,0.1);}
+.sw-url{width:calc(100% - 28px);margin:0 14px;padding:7px 10px;background:#111;
+  border:1px solid #2a2a3e;border-radius:5px;color:#00aaff;font-family:monospace;
+  font-size:10px;outline:none;margin-bottom:6px;}
+.sw-url:focus{border-color:#00aaff;}
+.sw-go{width:calc(100% - 28px);margin:0 14px 10px;padding:7px;border:1px solid #00aaff;
+  color:#00aaff;background:transparent;border-radius:5px;font-family:monospace;
+  font-size:10px;cursor:pointer;}
+#sw-msg{padding:0 14px 8px;font-size:10px;color:#555;}
+.phone-tip{margin:0 14px 12px;font-size:9px;color:#444;line-height:1.7;
+  border:1px dashed #222;border-radius:5px;padding:9px;}
+
+/* RIGHT PANEL */
+.stats-row{display:flex;gap:10px;margin-bottom:14px;}
+.stat-box{background:#111;border:1px solid #1a1a2e;border-radius:7px;padding:12px;text-align:center;flex:1;}
+.stat-num{font-size:24px;font-weight:bold;}
+.stat-lbl{font-size:8px;color:#555;letter-spacing:2px;margin-top:3px;}
+
+.tbl-wrap{overflow-x:auto;padding:0 14px 14px;}
+table{width:100%;border-collapse:collapse;font-size:11px;}
+th{text-align:left;color:#444;font-size:9px;letter-spacing:1px;padding:7px 10px;border-bottom:1px solid #1a1a2e;}
+td{padding:9px 10px;border-bottom:1px solid #0d0d18;vertical-align:middle;}
+tr:hover td{background:#111;}
+.badge{display:inline-block;padding:2px 7px;border-radius:4px;font-size:9px;font-weight:bold;letter-spacing:1px;}
+.badge.KNOWN{background:rgba(0,255,136,0.1);color:#00ff88;border:1px solid #00ff88;}
+.badge.CRIMINAL{background:rgba(255,0,85,0.1);color:#ff0055;border:1px solid #ff0055;}
+
+/* PHOTO THUMBNAIL — Fixed display */
+.photo-thumb{
+    width:38px;height:38px;border-radius:50%;object-fit:cover;
+    border:2px solid #333;display:block;
+    background:#111;
+}
+.no-photo{width:38px;height:38px;border-radius:50%;background:#1a1a2e;
+  display:inline-flex;align-items:center;justify-content:center;font-size:16px;}
+.del-btn{padding:3px 8px;border-radius:3px;border:1px solid #ff0055;color:#ff0055;
+  background:transparent;font-family:monospace;font-size:9px;cursor:pointer;}
+.del-btn:hover{background:rgba(255,0,85,0.1);}
+
+.empty-state{text-align:center;padding:32px;color:#2a2a3e;}
+.empty-state .icon{font-size:40px;margin-bottom:8px;}
+
+#file-input{display:none;}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="logo">⚡ X-GUARDIAN</span>
+  <a href="index.html"    class="nav-btn">🏠 Dashboard</a>
+  <a href="database.html" class="nav-btn">📊 Database</a>
+  <span class="nav-btn active">👤 Registry</span>
+  <span id="conn-badge">⏳ Connecting…</span>
+</nav>
+
+<div class="page-hdr">
+  <h1>⚡ X-GUARDIAN — FACE REGISTRY</h1>
+  <p>Register known individuals for live face recognition</p>
+</div>
+
+<div class="layout">
+
+  <!-- LEFT -->
+  <div>
+    <div class="card">
+      <div class="card-head green">➕ REGISTER NEW PERSON</div>
+
+      <label>Full Name *</label>
+      <input class="inp" type="text" id="inp-name" placeholder="e.g. Akshat Sharma"
+        onkeydown="if(event.key==='Enter') registerPerson()"/>
+
+      <label>Status</label>
+      <select class="inp" id="inp-status">
+        <option value="KNOWN">KNOWN (Friendly / Authorized)</option>
+        <option value="CRIMINAL">CRIMINAL (Threat / Flagged)</option>
+      </select>
+
+      <label>Live Camera (from backend — no conflict)</label>
+      <div class="cam-wrap">
+        <canvas id="feed-canvas-reg"></canvas>
+        <img id="captured-overlay" alt="captured"/>
+        <span class="cam-lbl" id="cam-lbl">BACKEND LIVE</span>
+        <span class="rec-dot">● REC</span>
+        <div class="scanline" id="scanline"></div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn green" id="capture-btn" onclick="captureFrame()">📷 Capture Frame</button>
+        <button class="btn green" id="retake-btn" style="display:none" onclick="retake()">↩ Retake</button>
+        <button class="btn dashed" onclick="document.getElementById('file-input').click()">📁 Upload Photo</button>
+      </div>
+      <input type="file" id="file-input" accept="image/*" onchange="loadFile(event)"/>
+
+      <button class="register-btn" onclick="registerPerson()">✅ REGISTER PERSON</button>
+      <div class="status-msg" id="status-msg"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head blue">📷 SWITCH LIVE CAMERA</div>
+      <div class="sw-grid">
+        <button class="sw-btn" onclick="switchCam('0')">🖥 PC Webcam (0)</button>
+        <button class="sw-btn" onclick="switchCam('1')">🔌 USB Cam (1)</button>
+        <button class="sw-btn" onclick="switchCam('2')">📷 Cam 2</button>
+      </div>
+      <input class="sw-url" id="sw-url" type="text" placeholder="http://192.168.x.x:4747/video"/>
+      <button class="sw-go" onclick="switchCamFromInput()">⟳ Switch to Custom URL</button>
+      <div id="sw-msg"></div>
+      <div class="phone-tip">
+        📱 <b style="color:#555;">Use your phone as camera:</b><br>
+        1. Install <b style="color:#555;">DroidCam</b> (Android/iOS)<br>
+        2. Phone &amp; PC on same Wi-Fi<br>
+        3. Paste URL shown in app above<br>
+        <i>Or use IP Webcam app → /video endpoint</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div>
+    <div class="stats-row">
+      <div class="stat-box"><div class="stat-num" id="cnt-total" style="color:#00ff88">0</div><div class="stat-lbl">TOTAL</div></div>
+      <div class="stat-box"><div class="stat-num" id="cnt-known"  style="color:#00ff88">0</div><div class="stat-lbl">KNOWN</div></div>
+      <div class="stat-box"><div class="stat-num" id="cnt-crim"   style="color:#ff0055">0</div><div class="stat-lbl">CRIMINAL</div></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head green">👥 REGISTERED PERSONS</div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>PHOTO</th><th>NAME</th><th>STATUS</th><th>ADDED ON</th><th>ACTION</th></tr></thead>
+          <tbody id="persons-tbody">
+            <tr><td colspan="5"><div class="empty-state">
+              <div class="icon">👤</div><div>No persons registered yet</div>
+            </div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const HOST = window.location.hostname || "localhost";
+const API  = `http://${HOST}:8000`;
+
+// ── CANVAS LIVE FEED (same anti-flicker as dashboard) ─────
+const regCanvas = document.getElementById('feed-canvas-reg');
+const regCtx    = regCanvas.getContext('2d');
+const regImg    = new Image();
+let   feedTimer = null;
+let   isCaptured = false;
+let   capturedB64 = null;
+
+regImg.onload = () => {
+    if (regCanvas.width !== regImg.naturalWidth) {
+        regCanvas.width  = regImg.naturalWidth  || 640;
+        regCanvas.height = regImg.naturalHeight || 480;
+    }
+    if (!isCaptured) regCtx.drawImage(regImg, 0, 0, regCanvas.width, regCanvas.height);
+};
+
+function startFeed() {
+    stopFeed();
+    feedTimer = setInterval(async () => {
+        if (isCaptured) return;
+        try {
+            const res = await fetch(`${API}/api/v1/people/capture-frame`);
+            if (!res.ok) return;
+            const b64 = await res.text();          // returns plain base64 text
+            regImg.src = `data:image/jpeg;base64,${b64.replace(/"/g,'')}`;
+        } catch { /* silent */ }
+    }, 200);  // 5fps preview — low load on backend
+}
+function stopFeed() { if (feedTimer) { clearInterval(feedTimer); feedTimer = null; } }
+
+// ── CAPTURE FRAME ─────────────────────────────────────────
+async function captureFrame() {
+    showMsg('📷 Capturing…', 'loading');
+    try {
+        const res = await fetch(`${API}/api/v1/people/capture-frame`);
+        if (!res.ok) { showMsg('❌ Camera offline — check backend', 'error'); return; }
+        const b64 = (await res.text()).replace(/"/g, '');
+        capturedB64  = b64;
+        isCaptured   = true;
+
+        // Draw captured frame permanently on canvas
+        const img = new Image();
+        img.onload = () => regCtx.drawImage(img, 0, 0, regCanvas.width, regCanvas.height);
+        img.src    = `data:image/jpeg;base64,${b64}`;
+
+        document.getElementById('cam-lbl').innerText = 'CAPTURED ✓';
+        document.getElementById('scanline').style.display = 'none';
+        document.getElementById('capture-btn').style.display = 'none';
+        document.getElementById('retake-btn').style.display  = '';
+        showMsg('✅ Frame captured — enter name and register', 'success');
+    } catch(e) {
+        showMsg(`❌ Capture failed: ${e.message}`, 'error');
+    }
+}
+
+function retake() {
+    capturedB64 = null;
+    isCaptured  = false;
+    document.getElementById('cam-lbl').innerText = 'BACKEND LIVE';
+    document.getElementById('scanline').style.display = '';
+    document.getElementById('capture-btn').style.display = '';
+    document.getElementById('retake-btn').style.display  = 'none';
+    document.getElementById('status-msg').style.display  = 'none';
+}
+
+// ── UPLOAD FILE ───────────────────────────────────────────
+function loadFile(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+        capturedB64 = ev.target.result.split(',')[1];
+        isCaptured  = true;
+        const img   = new Image();
+        img.onload  = () => {
+            regCanvas.width  = img.naturalWidth;
+            regCanvas.height = img.naturalHeight;
+            regCtx.drawImage(img, 0, 0);
+        };
+        img.src = ev.target.result;
+        document.getElementById('cam-lbl').innerText = 'UPLOADED ✓';
+        document.getElementById('scanline').style.display = 'none';
+        document.getElementById('capture-btn').style.display = 'none';
+        document.getElementById('retake-btn').style.display  = '';
+        showMsg('✅ Photo uploaded — enter name and register', 'success');
+    };
+    reader.readAsDataURL(file);
+}
+
+// ── REGISTER ──────────────────────────────────────────────
+async function registerPerson() {
+    const name   = document.getElementById('inp-name').value.trim();
+    const status = document.getElementById('inp-status').value;
+    if (!name)        { showMsg('❌ Naam daalo!', 'error');             return; }
+    if (!capturedB64) { showMsg('❌ Pehle frame capture karo!', 'error'); return; }
+    showMsg('⏳ Registering…', 'loading');
+    try {
+        const res  = await fetch(`${API}/api/v1/people/register`, {
+            method:'POST', headers:{'Content-Type':'application/json'},
+            body: JSON.stringify({ name, status, threat_level: status==='CRIMINAL'?1.0:0.1, photo_base64: capturedB64 })
+        });
+        const data = await res.json();
+        if (res.ok) {
+            showMsg(`✅ "${name}" registered! Total: ${data.total_registered} log`, 'success');
+            document.getElementById('inp-name').value = '';
+            retake();
+            loadPersons();
+        } else {
+            showMsg(`❌ ${data.detail || JSON.stringify(data)}`, 'error');
+        }
+    } catch(e) { showMsg(`❌ ${e.message}`, 'error'); }
+}
+
+// ── LOAD PERSONS TABLE — Fixed photo URLs ─────────────────
+async function loadPersons() {
+    try {
+        const res  = await fetch(`${API}/api/v1/people/list`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        document.getElementById('cnt-total').innerText = data.total    ?? 0;
+        document.getElementById('cnt-known').innerText = data.known    ?? 0;
+        document.getElementById('cnt-crim').innerText  = data.criminal ?? 0;
+
+        const tbody = document.getElementById('persons-tbody');
+        if (!data.persons || data.persons.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="5"><div class="empty-state">
+              <div class="icon">👤</div><div>No persons registered yet</div>
+            </div></td></tr>`;
+            return;
+        }
+
+        tbody.innerHTML = data.persons.map(p => `
+          <tr>
+            <td>
+              ${p.has_photo
+                  ? `<img class="photo-thumb" src="${API}/api/v1/people/photo/${p.id}?t=${Date.now()}"
+                       loading="lazy" alt="${p.name}"
+                       onerror="this.outerHTML='<div class=no-photo>👤</div>'">`
+                  : `<div class="no-photo">👤</div>`}
+            </td>
+            <td style="font-weight:bold">${p.name}</td>
+            <td><span class="badge ${p.status}">${p.status}</span></td>
+            <td style="color:#444;font-size:10px;">${(p.added_on||'').split('T')[0]||'—'}</td>
+            <td>
+              <button class="del-btn" onclick="deletePerson(${p.id},'${p.name.replace(/'/g,"\\'")}')">
+                🗑 Delete
+              </button>
+            </td>
+          </tr>`).join('');
+    } catch(e) { console.error('loadPersons:', e); }
+}
+
+async function deletePerson(id, name) {
+    if (!confirm(`"${name}" ko delete karo?`)) return;
+    await fetch(`${API}/api/v1/people/${id}`, { method:'DELETE' });
+    loadPersons();
+}
+
+// ── CAMERA SWITCH ─────────────────────────────────────────
+async function switchCam(src) {
+    const msg = document.getElementById('sw-msg');
+    msg.style.color = '#888'; msg.innerText = `Switching to "${src}"…`;
+    try {
+        const res  = await fetch(`${API}/api/v1/detection/switch-camera`,
+            { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({source:src}) });
+        const data = await res.json();
+        msg.style.color = data.status==='ok' ? '#00ff88' : '#ff0055';
+        msg.innerText   = data.status==='ok' ? `✓ Switched to: ${data.source}` : `✗ ${data.message}`;
+    } catch(e) { msg.style.color='#ff0055'; msg.innerText=`✗ ${e.message}`; }
+}
+function switchCamFromInput() {
+    const v = document.getElementById('sw-url').value.trim();
+    if (v) switchCam(v);
+    else document.getElementById('sw-msg').innerText = 'URL daalo pehle';
+}
+
+// ── HELPERS ───────────────────────────────────────────────
+function showMsg(txt, type) {
+    const el = document.getElementById('status-msg');
+    el.innerText = txt; el.className = `status-msg ${type}`; el.style.display = 'block';
+}
+
+async function checkConn() {
+    const el = document.getElementById('conn-badge');
+    try {
+        await fetch(`${API}/`);
+        el.innerText = '✅ Backend Connected'; el.className = 'ok';
+        startFeed();
+        loadPersons();
+    } catch {
+        el.innerText = '❌ Backend Offline'; el.className = 'err';
+        setTimeout(checkConn, 3000);
+    }
+}
+
+// ── INIT ──────────────────────────────────────────────────
+checkConn();
+setInterval(loadPersons, 10000);
+</script>
+
+<script>
+(function(){
+  const t=localStorage.getItem("xg_token"),r=localStorage.getItem("xg_role"),u=localStorage.getItem("xg_user");
+  const nav=document.querySelector("nav");
+  if(!nav) return;
+  if(t){
+    const link=document.createElement("a");
+    link.textContent="MY PANEL";link.href=r==="admin"?"admin.html":"user-panel.html";
+    link.className="nav-btn";link.style.marginLeft="auto";
+    const lo=document.createElement("button");lo.textContent="SIGN OUT";lo.className="nav-btn";
+    lo.style.cssText="border-color:rgba(255,68,85,0.5);color:#ff4455;";
+    lo.onclick=function(){localStorage.clear();window.location.href="login.html";};
+    nav.appendChild(link);nav.appendChild(lo);
+  } else {
+    const link=document.createElement("a");link.textContent="SIGN IN";link.href="login.html";
+    link.className="nav-btn";link.style.marginLeft="auto";
+    nav.appendChild(link);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-Guardian — Database Design & Management</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+    --navy:#1E2761;--ice:#CADCFC;--white:#FFFFFF;--dark:#0D1B2A;
+    --green:#22C55E;--red:#EF4444;--orange:#F97316;--purple:#A855F7;
+    --teal:#14B8A6;--grey:#6B7280;--blue:#3B82F6;--light-bg:#F2F4FA;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#080c18;overflow:hidden;font-family:'Calibri','Segoe UI',Arial,sans-serif;}
+.viewport{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;position:relative;}
+.slide{width:1280px;height:720px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(var(--s,1));opacity:0;pointer-events:none;transition:opacity .45s ease,transform .45s ease;overflow:hidden;border-radius:6px;box-shadow:0 0 60px rgba(30,39,97,.35);}
+.slide.active{opacity:1;pointer-events:auto;}
+.slide-dark{background:var(--navy);}
+.slide-light{background:var(--white);}
+.slide-title-big{font-size:38px;font-weight:700;color:var(--white);text-align:center;line-height:1.25;}
+.slide-title{font-size:32px;font-weight:700;color:var(--navy);padding:32px 48px 0;}
+.slide-title-light{font-size:32px;font-weight:700;color:var(--white);padding:32px 48px 0;}
+.slide-num{position:absolute;bottom:14px;right:28px;font-size:11px;color:var(--grey);font-family:'Consolas','Monaco',monospace;}
+.slide-num-light{color:rgba(255,255,255,.35);}
+.footer-note{position:absolute;bottom:14px;left:48px;right:80px;font-size:11px;color:var(--grey);font-style:italic;}
+.footer-note-light{color:rgba(255,255,255,.45);}
+/* Two-column */
+.two-col{display:flex;gap:32px;padding:20px 48px 0;height:calc(100% - 70px);}
+.two-col>.col{flex:1;min-width:0;}
+.two-col-dark{color:var(--ice);}
+.two-col-dark .col-title{font-size:15px;font-weight:700;color:var(--white);margin-bottom:10px;}
+.two-col-dark p,.two-col-dark li{font-size:13.5px;line-height:1.6;color:var(--ice);}
+/* Code block */
+.code-block{background:var(--dark);border-radius:10px;padding:16px 20px;font-family:'Consolas','Monaco','Courier New',monospace;font-size:12.5px;color:var(--white);line-height:1.65;overflow-x:auto;white-space:pre;margin-top:10px;}
+.code-block .kw{color:#c792ea;}.code-block .fn{color:#82aaff;}.code-block .str{color:#c3e88d;}.code-block .cm{color:#546e7a;}.code-block .num{color:#f78c6c;}.code-block .type{color:#ffcb6b;}
+/* Stat cards */
+.stat-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;}
+.stat-card{background:rgba(202,220,252,.08);border:1px solid rgba(202,220,252,.18);border-radius:12px;padding:20px 16px;text-align:center;}
+.stat-card .num{font-size:42px;font-weight:700;color:var(--white);line-height:1;}
+.stat-card .label{font-size:13px;color:var(--ice);margin-top:6px;}
+/* Icon rows */
+.icon-rows{display:flex;flex-direction:column;gap:18px;padding:20px 48px 0;}
+.icon-row{display:flex;align-items:flex-start;gap:18px;}
+.icon-circle{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:20px;color:var(--white);}
+.icon-row-text h3{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:3px;}
+.icon-row-text p{font-size:13.5px;color:#444;line-height:1.55;}
+/* Card grid */
+.card-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;padding:20px 48px 0;}
+.info-card{border-radius:12px;padding:18px 16px;position:relative;overflow:hidden;}
+.info-card h4{font-size:14px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px;}
+.info-card p{font-size:12px;line-height:1.55;}
+.info-card .card-icon{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;}
+/* ER diagram */
+.er-container{position:relative;width:100%;height:100%;padding:10px 48px;}
+.er-box{position:absolute;border-radius:8px;padding:10px 18px;font-size:13px;font-weight:700;color:var(--white);text-align:center;white-space:nowrap;box-shadow:0 2px 12px rgba(0,0,0,.25);z-index:2;}
+.er-box::after{content:'';position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;}
+/* Tab cards */
+.tab-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;}
+.tab-card{border-radius:10px;padding:16px 14px;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700;color:var(--white);}
+.tab-card i{font-size:20px;opacity:.85;}
+/* Terminal */
+.terminal{background:#0a0e14;border-radius:10px;padding:18px 22px;font-family:'Consolas','Monaco',monospace;font-size:11.5px;color:#a0d8b0;line-height:1.7;overflow:hidden;white-space:pre;margin-top:10px;border:1px solid #1a2a1a;}
+.terminal .hl{color:#5ef5a0;}.terminal .warn{color:#f5c842;}.terminal .dim{color:#4a6a4a;}
+/* Achievement cards (conclusion) */
+.achieve-cards{display:flex;gap:24px;padding:0 60px;margin-top:30px;}
+.achieve-card{flex:1;background:rgba(202,220,252,.07);border:1px solid rgba(202,220,252,.15);border-radius:14px;padding:24px 20px;text-align:center;}
+.achieve-card h3{font-size:16px;font-weight:700;color:var(--white);margin-bottom:12px;}
+.achieve-card p{font-size:12.5px;color:var(--ice);line-height:1.65;text-align:left;}
+/* Bullet list */
+.bullet-list{list-style:none;padding:0;}
+.bullet-list li{font-size:13.5px;line-height:1.7;padding-left:18px;position:relative;color:var(--ice);}
+.bullet-list li::before{content:'\25CF';position:absolute;left:0;color:var(--ice);font-size:8px;top:4px;}
+.bullet-list-dark li{color:#444;}
+.bullet-list-dark li::before{color:var(--navy);}
+/* Col tags */
+.tag{display:inline-block;padding:2px 10px;border-radius:20px;font-size:11px;font-weight:700;}
+/* Index cards */
+.idx-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px;}
+.idx-card{display:flex;align-items:flex-start;gap:12px;background:var(--light-bg);border-radius:10px;padding:14px 16px;border-left:4px solid var(--navy);}
+.idx-card .idx-name{font-family:'Consolas',monospace;font-size:12px;font-weight:700;color:var(--navy);margin-bottom:3px;}
+.idx-card .idx-detail{font-size:11.5px;color:#555;line-height:1.5;}
+.idx-card .idx-why{font-size:11px;color:var(--navy);font-style:italic;margin-top:3px;}
+/* Nav controls */
+.nav-bar{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:16px;background:rgba(13,27,42,.92);backdrop-filter:blur(10px);padding:10px 24px;border-radius:40px;z-index:100;border:1px solid rgba(202,220,252,.12);}
+.nav-btn{width:36px;height:36px;border-radius:50%;border:1px solid rgba(202,220,252,.2);background:transparent;color:var(--ice);font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;}
+.nav-btn:hover{background:rgba(202,220,252,.12);}
+.nav-counter{font-size:13px;color:var(--ice);font-family:'Consolas',monospace;min-width:60px;text-align:center;}
+.nav-notes-btn{font-size:11px;padding:6px 14px;border-radius:20px;border:1px solid rgba(202,220,252,.2);background:transparent;color:var(--ice);cursor:pointer;font-family:'Calibri',sans-serif;transition:all .2s;}
+.nav-notes-btn:hover{background:rgba(202,220,252,.12);}
+.nav-fs{font-size:13px;}
+/* Notes panel */
+.notes-panel{position:fixed;bottom:76px;left:50%;transform:translateX(-50%);width:700px;max-height:160px;background:rgba(13,27,42,.95);backdrop-filter:blur(12px);border:1px solid rgba(202,220,252,.12);border-radius:14px;padding:18px 24px;z-index:99;overflow-y:auto;display:none;color:var(--ice);font-size:13px;line-height:1.65;}
+.notes-panel.show{display:block;}
+.notes-panel .notes-label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(202,220,252,.4);margin-bottom:8px;}
+/* Slide-specific */
+.shield-icon{display:inline-block;}
+.sub-pair{display:flex;gap:32px;justify-content:center;margin-top:18px;}
+.sub-item{text-align:center;}
+.sub-item .sub-label{font-size:11px;color:rgba(202,220,252,.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;}
+.sub-item .sub-value{font-size:14px;color:var(--ice);}
+.col-section-title{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.col-section-title .dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+.col-body{font-size:13px;line-height:1.6;color:#444;}
+.col-body strong{color:var(--navy);}
+.field-list{list-style:none;padding:0;}
+.field-list li{font-size:12.5px;line-height:1.65;padding-left:14px;position:relative;color:#444;}
+.field-list li::before{content:'\25B8';position:absolute;left:0;color:var(--navy);font-size:10px;top:3px;}
+.field-list li code{font-family:'Consolas',monospace;font-size:11.5px;background:var(--light-bg);padding:1px 6px;border-radius:4px;color:var(--navy);}
+.green-text{color:var(--green)!important;}
+.red-text{color:var(--red)!important;}
+.orange-text{color:var(--orange)!important;}
+.tagline{font-size:20px;font-weight:400;font-style:italic;color:var(--white);text-align:center;margin-top:28px;opacity:.85;}
+.thank-you{font-size:15px;color:rgba(202,220,252,.6);text-align:center;margin-top:20px;}
+.view-list{list-style:none;padding:0;counter-reset:viewlist;}
+.view-list li{font-size:13px;line-height:1.7;padding-left:28px;position:relative;color:var(--ice);counter-increment:viewlist;}
+.view-list li::before{content:counter(viewlist);position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:rgba(202,220,252,.12);color:var(--ice);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;}
+.view-list li code{font-family:'Consolas',monospace;font-size:12px;color:#82aaff;background:rgba(130,170,255,.1);padding:1px 5px;border-radius:3px;}
+.pattern-list{list-style:none;padding:0;}
+.pattern-list li{font-size:12.5px;line-height:1.7;padding-left:18px;position:relative;color:var(--ice);}
+.pattern-list li::before{content:'\2713';position:absolute;left:0;color:var(--green);font-weight:700;font-size:13px;top:1px;}
+.pattern-list li strong{color:var(--white);}
+.intro-text{font-size:13.5px;line-height:1.65;color:var(--ice);margin-bottom:14px;}
+.intro-text-dark{color:#444;}
+/* Slide 8, 10, 13 dark text style overrides in light slides */
+.slide-light .view-list li { color: #444; }
+.slide-light .view-list li strong { color: var(--navy); }
+.slide-light .view-list li::before { background: rgba(30,39,97,.12); color: var(--navy); }
+.slide-light .view-list li code { color: var(--navy); background: rgba(30,39,97,.08); }
+.slide-light .pattern-list li { color: #444; }
+.slide-light .pattern-list li strong { color: var(--navy); }
+.step-list{list-style:none;padding:0;counter-reset:steps;}
+.step-list li{font-size:12.5px;line-height:1.65;padding-left:26px;position:relative;color:#444;counter-increment:steps;}
+.step-list li::before{content:counter(steps);position:absolute;left:0;width:18px;height:18px;border-radius:50%;background:var(--navy);color:var(--white);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;}
+.usage-block{background:var(--light-bg);border-radius:8px;padding:10px 16px;font-family:'Consolas',monospace;font-size:12px;color:var(--navy);margin-top:10px;display:inline-block;}
+/* ER SVG */
+.er-svg{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none;}
+.er-svg line{stroke:rgba(202,220,252,.3);stroke-width:2;}
+.er-svg line.dotted{stroke-dasharray:6 4;stroke:rgba(202,220,252,.15);}
+.er-svg polygon{fill:rgba(202,220,252,.3);}
+/* Animations */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+.slide.active .anim{animation:fadeInUp .5s ease both;}
+.slide.active .anim-d1{animation-delay:.1s;}.slide.active .anim-d2{animation-delay:.2s;}.slide.active .anim-d3{animation-delay:.3s;}.slide.active .anim-d4{animation-delay:.4s;}.slide.active .anim-d5{animation-delay:.5s;}.slide.active .anim-d6{animation-delay:.6s;}.slide.active .anim-d7{animation-delay:.7s;}
+@media print{.nav-bar,.notes-panel{display:none!important;}.slide{position:static!important;transform:none!important;opacity:1!important;pointer-events:auto!important;break-after:page;margin:0 auto;}}
+</style>
+</head>
+<body>
+<div class="viewport">
+
+<!-- ==================== SLIDE 1: TITLE ==================== -->
+<div class="slide slide-dark active" data-notes="Welcome everyone. I'm Divyansh Bharadwaj and today I'll be presenting the database design and management layer of X-Guardian, our AI-powered security surveillance system. My partner Akshat handled the frontend and backend, while I owned everything related to data.">
+<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center;">
+<!-- Shield + DB icons -->
+<div class="anim" style="display:flex;gap:20px;margin-bottom:28px;">
+<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#CADCFC" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4" stroke-width="2"/></svg>
+<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#CADCFC" stroke-width="1.5"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.657 3.582 3 8 3s8-1.343 8-3V6"/><path d="M4 12v6c0 1.657 3.582 3 8 3s8-1.343 8-3v-6"/></svg>
+</div>
+<div class="slide-title-big anim anim-d1">Database Design & Management</div>
+<div class="anim anim-d2" style="font-size:18px;color:var(--ice);margin-top:12px;font-weight:400;">X-Guardian — AI Security Surveillance System</div>
+<div class="sub-pair anim anim-d3">
+<div class="sub-item"><div class="sub-label">Presented by</div><div class="sub-value">Divyansh Bharadwaj | BCA Semester 6</div></div>
+<div class="sub-item"><div class="sub-label">Project Partner</div><div class="sub-value">Akshat Gupta (Frontend & Backend)</div></div>
+</div>
+<div class="anim anim-d4" style="font-size:13px;color:rgba(202,220,252,.4);margin-top:24px;">Dezyne Ecole College | 2025–26</div>
+</div>
+</div>
+
+<!-- ==================== SLIDE 2: MY CONTRIBUTION ==================== -->
+<div class="slide slide-light" data-notes="Let me clarify my exact contribution. I designed the entire database layer from scratch — every table, every query, every migration. The 8 tables, 4 views, 6 indexes, and 25+ CRUD functions you see here were all my work.">
+<div class="slide-title">My Contribution</div>
+<div class="two-col" style="padding-top:16px;">
+<div class="col">
+<div class="col-section-title"><span class="dot" style="background:var(--navy);"></span>What I Built</div>
+<ul class="bullet-list bullet-list-dark">
+<li>Designed the full 8-table relational schema from scratch</li>
+<li>Wrote all SQL (DDL + DML) in <code style="font-family:Consolas;font-size:12px;background:var(--light-bg);padding:1px 5px;border-radius:3px;color:var(--navy);">schema.sql</code></li>
+<li>Built the entire Python CRUD layer (<code style="font-family:Consolas;font-size:12px;background:var(--light-bg);padding:1px 5px;border-radius:3px;color:var(--navy);">database.py</code>) — 25+ functions</li>
+<li>Created 4 SQL Views for instant dashboard analytics</li>
+<li>Designed 6 performance indexes</li>
+<li>Implemented auto-migration for schema upgrades without data loss</li>
+<li>Built a standalone <code style="font-family:Consolas;font-size:12px;background:var(--light-bg);padding:1px 5px;border-radius:3px;color:var(--navy);">init_db.py</code> script for fresh deployments</li>
+<li>Set up WAL (Write-Ahead Logging) for concurrent read/write support</li>
+</ul>
+</div>
+<div class="col">
+<div class="col-section-title"><span class="dot" style="background:var(--ice);"></span>By the Numbers</div>
+<div class="stat-cards" style="background:var(--navy);border-radius:14px;padding:20px;">
+<div class="stat-card anim anim-d2"><div class="num">8</div><div class="label">Tables</div></div>
+<div class="stat-card anim anim-d3"><div class="num">4</div><div class="label">SQL Views</div></div>
+<div class="stat-card anim anim-d4"><div class="num">6</div><div class="label">Indexes</div></div>
+<div class="stat-card anim anim-d5"><div class="num">25+</div><div class="label">CRUD Functions</div></div>
+</div>
+</div>
+</div>
+<div class="slide-num">2 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 3: WHY SQLITE3 ==================== -->
+<div class="slide slide-light" data-notes="You might wonder why we chose SQLite over MySQL or PostgreSQL. For a local single-machine AI surveillance system, SQLite with WAL mode is actually the optimal choice — no server overhead, no network latency, and full ACID compliance.">
+<div class="slide-title">Technology Choice — SQLite3</div>
+<div class="icon-rows" style="padding-top:24px;">
+<div class="icon-row anim anim-d1">
+<div class="icon-circle" style="background:var(--navy);"><i class="fas fa-database"></i></div>
+<div class="icon-row-text"><h3>Zero Configuration</h3><p>No server process, no installation — just a single <code style="font-family:Consolas;font-size:12px;background:var(--light-bg);padding:1px 5px;border-radius:3px;">.db</code> file on disk.</p></div>
+</div>
+<div class="icon-row anim anim-d2">
+<div class="icon-circle" style="background:var(--orange);"><i class="fas fa-bolt"></i></div>
+<div class="icon-row-text"><h3>WAL Mode Enabled</h3><p>Write-Ahead Logging allows simultaneous reads and writes — critical for live AI detection streaming.</p></div>
+</div>
+<div class="icon-row anim anim-d3">
+<div class="icon-circle" style="background:var(--green);"><i class="fas fa-lock"></i></div>
+<div class="icon-row-text"><h3>Full Constraint Support</h3><p>Foreign keys, CHECK constraints, NOT NULL, UNIQUE — full RDBMS feature set enforced at the database level.</p></div>
+</div>
+<div class="icon-row anim anim-d4">
+<div class="icon-circle" style="background:var(--blue);"><i class="fab fa-python"></i></div>
+<div class="icon-row-text"><h3>Native Python Integration</h3><p>Built into Python's standard library — no extra <code style="font-family:Consolas;font-size:12px;background:var(--light-bg);padding:1px 5px;border-radius:3px;">pip install</code> needed.</p></div>
+</div>
+</div>
+<div style="position:absolute;bottom:48px;left:48px;right:48px;background:var(--light-bg);border-radius:10px;padding:14px 20px;border-left:4px solid var(--navy);" class="anim anim-d5">
+<p style="font-size:13px;color:#444;line-height:1.5;"><strong style="color:var(--navy);">Verdict:</strong> For a local single-machine deployment with real-time AI workloads, SQLite3 with WAL mode outperforms a networked database server.</p>
+</div>
+<div class="slide-num">3 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 4: ER DIAGRAM ==================== -->
+<div class="slide slide-light" data-notes="This ER diagram shows how our 8 tables relate to each other. The incidents table is the central hub — it connects to the person registry, detections log, and alerts. The other tables serve supporting roles for configuration, auditing, and user management.">
+<div class="slide-title">Schema Architecture — 8 Tables at a Glance</div>
+<div class="er-container" style="height:calc(100% - 60px);">
+<!-- SVG connections -->
+<svg class="er-svg" viewBox="0 0 1184 580" preserveAspectRatio="xMidYMid meet">
+<!-- registry → incidents -->
+<line x1="280" y1="230" x2="460" y2="230" />
+<polygon points="460,225 460,235 472,230" />
+<!-- incidents → detections -->
+<line x1="560" y1="260" x2="560" y2="370" />
+<polygon points="555,370 565,370 560,382" />
+<!-- incidents → alerts_sent -->
+<line x1="660" y1="230" x2="820" y2="230" />
+<polygon points="820,225 820,235 832,230" />
+<!-- camera_sessions → incidents -->
+<line x1="440" y1="130" x2="530" y2="200" />
+<polygon points="525,198 535,198 530,210" />
+<!-- system_config dotted -->
+<line x1="780" y1="130" x2="660" y2="200" class="dotted" />
+<!-- standalone indicators -->
+<line x1="220" y1="380" x2="220" y2="420" class="dotted" />
+<line x1="920" y1="380" x2="920" y2="420" class="dotted" />
+</svg>
+<!-- ER Boxes -->
+<div class="er-box" style="left:140px;top:205px;background:var(--green);">registry</div>
+<div class="er-box" style="left:460px;top:205px;background:var(--red);width:200px;">incidents <span style="font-size:10px;opacity:.7;">(central)</span></div>
+<div class="er-box" style="left:480px;top:385px;background:var(--orange);">detections</div>
+<div class="er-box" style="left:830px;top:205px;background:var(--purple);">alerts_sent</div>
+<div class="er-box" style="left:310px;top:85px;background:var(--teal);">camera_sessions</div>
+<div class="er-box" style="left:700px;top:85px;background:var(--grey);">system_config</div>
+<div class="er-box" style="left:130px;top:420px;background:var(--blue);">access_log</div>
+<div class="er-box" style="left:840px;top:420px;background:var(--navy);">users</div>
+<!-- FK labels -->
+<div style="position:absolute;left:340px;top:216px;font-size:10px;color:var(--grey);z-index:3;">person_id FK</div>
+<div style="position:absolute;left:710px;top:216px;font-size:10px;color:var(--grey);z-index:3;">incident_id FK</div>
+<div style="position:absolute;left:570px;top:320px;font-size:10px;color:var(--grey);z-index:3;">incident_id FK</div>
+<div style="position:absolute;left:440px;top:150px;font-size:10px;color:var(--grey);z-index:3;">camera_source</div>
+<!-- Legend -->
+<div style="position:absolute;bottom:10px;left:48px;right:48px;display:flex;gap:20px;flex-wrap:wrap;z-index:3;">
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--green);display:inline-block;"></span>registry</span>
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--red);display:inline-block;"></span>incidents</span>
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--orange);display:inline-block;"></span>detections</span>
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--purple);display:inline-block;"></span>alerts_sent</span>
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--teal);display:inline-block;"></span>camera_sessions</span>
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--grey);display:inline-block;"></span>system_config</span>
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--blue);display:inline-block;"></span>access_log</span>
+<span style="font-size:10px;color:var(--grey);display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--navy);display:inline-block;"></span>users</span>
+</div>
+</div>
+<div class="slide-num">4 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 5: REGISTRY TABLE ==================== -->
+<div class="slide slide-light" data-notes="The registry table is the face recognition database. Every person the AI needs to identify is stored here. Notice the CHECK constraints — they enforce data integrity at the database level, not just in application code. The soft delete pattern means we never lose audit history.">
+<div class="slide-title">Table 1 — <code style="font-family:Consolas;font-size:24px;color:var(--green);">registry</code> <span style="font-size:18px;font-weight:400;color:var(--grey);">(Face Recognition Database)</span></div>
+<div class="two-col" style="padding-top:12px;">
+<div class="col">
+<div class="intro-text intro-text-dark">Stores every person registered for face recognition. The AI engine queries this table in real time to identify detected faces and determine their threat level.</div>
+<div class="col-section-title" style="margin-top:8px;"><span class="dot" style="background:var(--green);"></span>Key Columns</div>
+<ul class="field-list">
+<li><code>name</code> — Person's display name</li>
+<li><code>status</code> — KNOWN / CRIMINAL / UNKNOWN (CHECK constraint)</li>
+<li><code>threat_level</code> — Float 0.0–1.0 (CHECK BETWEEN)</li>
+<li><code>photo_path</code> — Path to face image for LBPH training</li>
+<li><code>is_active</code> — Soft delete flag (1 = active, 0 = deleted)</li>
+<li><code>last_seen</code> — Auto-updated on every AI recognition</li>
+</ul>
+<div style="margin-top:12px;background:var(--light-bg);border-radius:8px;padding:10px 14px;border-left:3px solid var(--green);">
+<p style="font-size:11.5px;color:#555;line-height:1.5;"><strong style="color:var(--green);">Design note:</strong> Soft delete pattern — <code style="font-family:Consolas;font-size:11px;">is_active=0</code> instead of DELETE preserves audit trail.</p>
+</div>
+</div>
+<div class="col">
+<div class="code-block"><span class="kw">CREATE TABLE</span> <span class="type">registry</span> (
+    id           <span class="type">INTEGER</span> <span class="kw">PRIMARY KEY</span> <span class="fn">AUTOINCREMENT</span>,
+    name         <span class="type">TEXT</span>    <span class="kw">NOT NULL</span>,
+    status       <span class="type">TEXT</span>    <span class="kw">NOT NULL DEFAULT</span> <span class="str">'KNOWN'</span>
+                 <span class="kw">CHECK</span>(status <span class="kw">IN</span> (<span class="str">'KNOWN'</span>,<span class="str">'CRIMINAL'</span>,<span class="str">'UNKNOWN'</span>)),
+    threat_level <span class="type">REAL</span>    <span class="kw">NOT NULL DEFAULT</span> <span class="num">0.0</span>
+                 <span class="kw">CHECK</span>(threat_level <span class="kw">BETWEEN</span> <span class="num">0.0</span> <span class="kw">AND</span> <span class="num">1.0</span>),
+    photo_path   <span class="type">TEXT</span>,
+    is_active    <span class="type">INTEGER</span> <span class="kw">NOT NULL DEFAULT</span> <span class="num">1</span>,
+    last_seen    <span class="type">TIMESTAMP</span>
+);</div>
+</div>
+</div>
+<div class="slide-num">5 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 6: INCIDENTS + DETECTIONS ==================== -->
+<div class="slide slide-light" data-notes="Incidents and detections are the two core logging tables. Incidents record security alerts triggered by the AI, while detections log every single object the YOLO model sees frame by frame. Detections are auto-cleaned after 30 days to prevent unbounded database growth.">
+<div class="slide-title">Tables 2 & 3 — <code style="font-family:Consolas;font-size:24px;color:var(--red);">incidents</code> & <code style="font-family:Consolas;font-size:24px;color:var(--orange);">detections</code></div>
+<div class="two-col" style="padding-top:10px;gap:28px;">
+<div class="col" style="border-top:4px solid var(--red);padding-top:14px;">
+<div class="col-section-title"><span class="dot" style="background:var(--red);"></span>incidents — Security Alert Log</div>
+<p class="col-body" style="margin-bottom:10px;">Every security alert triggered by the AI engine.</p>
+<ul class="field-list">
+<li><code>event_type</code> — INTRUSION, CRIMINAL_DETECTED, etc.</li>
+<li><code>severity</code> — LOW / MEDIUM / HIGH / CRITICAL</li>
+<li><code>confidence</code> — AI confidence score (0.0–1.0)</li>
+<li><code>person_id</code> — FK to registry (ON DELETE SET NULL)</li>
+<li><code>camera_source</code> — Which camera triggered the alert</li>
+<li><code>is_resolved</code> — Operator resolved flag</li>
+<li><code>snapshot_path</code> — Saved frame image path</li>
+<li><code>is_night_mode</code> — Night mode active at alert time</li>
+</ul>
+</div>
+<div class="col" style="border-top:4px solid var(--orange);padding-top:14px;">
+<div class="col-section-title"><span class="dot" style="background:var(--orange);"></span>detections — Raw YOLO Log</div>
+<p class="col-body" style="margin-bottom:10px;">Frame-by-frame object detection log — every object seen by the AI.</p>
+<ul class="field-list">
+<li><code>label</code> — Object class (person, car, knife, etc.)</li>
+<li><code>confidence</code> — YOLO confidence score</li>
+<li><code>box_x1, y1, x2, y2</code> — Bounding box coordinates</li>
+<li><code>camera_source</code> — Camera that captured the frame</li>
+<li><code>person_id</code> — FK to registry</li>
+<li><code>incident_id</code> — FK to incidents</li>
+</ul>
+<div style="margin-top:14px;background:#FFF5F5;border-radius:8px;padding:10px 14px;border-left:3px solid var(--orange);">
+<p style="font-size:11px;color:#9B2C2C;line-height:1.5;"><strong>Auto-cleanup:</strong> Detections older than 30 days are purged via <code style="font-family:Consolas;font-size:10px;">cleanup_old_detections()</code> to prevent unbounded DB growth.</p>
+</div>
+</div>
+</div>
+<div class="footer-note">Detections are auto-cleaned after 30 days via <code style="font-family:Consolas;font-size:10px;">cleanup_old_detections()</code> to prevent unbounded DB growth.</div>
+<div class="slide-num">6 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 7: SUPPORTING TABLES ==================== -->
+<div class="slide slide-light" data-notes="These five supporting tables handle camera session tracking, runtime configuration, access logging, notification delivery, and user management. Together with the three core tables, they form a complete normalized schema with zero plain-text passwords.">
+<div class="slide-title">Supporting Tables — Sessions · Config · Logs · Alerts · Users</div>
+<div class="card-grid" style="padding-top:14px;">
+<div class="info-card anim anim-d1" style="background:#F0FDFA;border:1px solid var(--teal);">
+<h4><span class="card-icon" style="background:var(--teal);color:#fff;"><i class="fas fa-video"></i></span><span style="color:var(--teal);">camera_sessions</span></h4>
+<p style="color:#444;">Tracks every camera start, switch, and stop. Records: source type (WEBCAM/USB/RTSP/MOBILE/HTTP), total frames, incidents triggered, average latency.</p>
+</div>
+<div class="info-card anim anim-d2" style="background:#F9FAFB;border:1px solid var(--grey);">
+<h4><span class="card-icon" style="background:var(--grey);color:#fff;"><i class="fas fa-cog"></i></span><span style="color:var(--grey);">system_config</span></h4>
+<p style="color:#444;">Key-value store for runtime settings. Stores: confidence threshold, night mode hours, cooldown periods, access key, notification toggle. Updated live without restart.</p>
+</div>
+<div class="info-card anim anim-d3" style="background:#EFF6FF;border:1px solid var(--blue);">
+<h4><span class="card-icon" style="background:var(--blue);color:#fff;"><i class="fas fa-clipboard-list"></i></span><span style="color:var(--blue);">access_log</span></h4>
+<p style="color:#444;">Every dashboard login attempt — authorized or not. Records: IP address, key used, user-agent string. Complete security audit trail.</p>
+</div>
+<div class="info-card anim anim-d4" style="background:#FAF5FF;border:1px solid var(--purple);">
+<h4><span class="card-icon" style="background:var(--purple);color:#fff;"><i class="fas fa-bell"></i></span><span style="color:var(--purple);">alerts_sent</span></h4>
+<p style="color:#444;">Notification delivery log. Tracks: channel (EMAIL/SMS/WEBHOOK/DISCORD), recipient, delivery status, error details. Links to incidents via FK.</p>
+</div>
+<div class="info-card anim anim-d5" style="background:#EEF2FF;border:1px solid var(--navy);">
+<h4><span class="card-icon" style="background:var(--navy);color:#fff;"><i class="fas fa-user-shield"></i></span><span style="color:var(--navy);">users</span></h4>
+<p style="color:#444;">Dashboard user accounts. Stores: username, email, hashed password (SHA-256 + salt), role (admin/user), last login. No plain-text passwords ever.</p>
+</div>
+<div class="info-card anim anim-d6" style="background:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+<div style="font-size:28px;font-weight:700;color:var(--white);line-height:1.3;">8 tables<br>0 plain-text passwords<br>100% normalized</div>
+</div>
+</div>
+<div class="slide-num">7 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 8: SQL VIEWS ==================== -->
+<div class="slide slide-light" data-notes="Instead of writing complex JOINs in Python every time the dashboard loads, I created four SQL views. This keeps analytics logic in the database layer where it belongs — the backend just queries a view like a regular table.">
+<div class="slide-title">4 SQL Views — Instant Dashboard Analytics</div>
+<div class="two-col" style="padding-top:12px;">
+<div class="col">
+<div class="intro-text intro-text-dark">Instead of writing complex JOINs in Python code every time the dashboard loads, I created 4 pre-defined SQL views that the backend queries directly. Business logic stays in the database layer.</div>
+<div class="col-section-title" style="margin-top:6px;"><span class="dot" style="background:var(--navy);"></span>The 4 Views</div>
+<ol class="view-list">
+<li><code>v_today_summary</code> — Today's incidents grouped by severity</li>
+<li><code>v_top_detections</code> — Most frequent object labels with avg confidence</li>
+<li><code>v_recent_alerts</code> — Last 100 HIGH/CRITICAL incidents with person name</li>
+<li><code>v_registry_stats</code> — All persons with their total detection count</li>
+</ol>
+</div>
+<div class="col">
+<div class="code-block"><span class="kw">CREATE VIEW</span> <span class="fn">v_recent_alerts</span> <span class="kw">AS</span>
+<span class="kw">SELECT</span>
+    i.id,
+    i.event_type,
+    i.severity,
+    i.label,
+    i.confidence,
+    r.name        <span class="kw">AS</span> person_name,
+    r.status      <span class="kw">AS</span> person_status,
+    i.camera_source,
+    i.created_at
+<span class="kw">FROM</span> incidents i
+<span class="kw">LEFT JOIN</span> registry r
+    <span class="kw">ON</span> i.person_id = r.id
+<span class="kw">WHERE</span> i.severity <span class="kw">IN</span> (<span class="str">'HIGH'</span>,<span class="str">'CRITICAL'</span>)
+<span class="kw">ORDER BY</span> i.created_at <span class="kw">DESC</span>
+<span class="kw">LIMIT</span> <span class="num">100</span>;</div>
+</div>
+</div>
+<div class="slide-num">8 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 9: INDEXES ==================== -->
+<div class="slide slide-light" data-notes="Without indexes, every dashboard query does a full table scan. I created six strategic indexes on the most frequently queried columns, bringing common queries from O(n) to O(log n). All use IF NOT EXISTS for safe re-runs.">
+<div class="slide-title">Performance Optimization — 6 Strategic Indexes</div>
+<div style="padding:12px 48px 0;">
+<div style="background:var(--light-bg);border-radius:10px;padding:12px 18px;margin-bottom:14px;border-left:4px solid var(--navy);">
+<p style="font-size:13px;color:#444;line-height:1.5;">Without indexes, every dashboard query does a <strong>full table scan</strong>. With indexes, common queries run in <strong style="color:var(--navy);">O(log n)</strong> instead of O(n).</p>
+</div>
+<div class="idx-grid">
+<div class="idx-card anim anim-d1">
+<div>
+<div class="idx-name">idx_incidents_severity</div>
+<div class="idx-detail">Table: <span class="tag" style="background:#FEE2E2;color:var(--red);">incidents</span> → Column: <code style="font-family:Consolas;font-size:11px;">severity</code></div>
+<div class="idx-why">Dashboard filters alerts by severity constantly</div>
+</div>
+</div>
+<div class="idx-card anim anim-d2">
+<div>
+<div class="idx-name">idx_incidents_created_at</div>
+<div class="idx-detail">Table: <span class="tag" style="background:#FEE2E2;color:var(--red);">incidents</span> → Column: <code style="font-family:Consolas;font-size:11px;">created_at</code></div>
+<div class="idx-why">Date-range queries for reports and today's summary</div>
+</div>
+</div>
+<div class="idx-card anim anim-d3">
+<div>
+<div class="idx-name">idx_detections_label</div>
+<div class="idx-detail">Table: <span class="tag" style="background:#FFF7ED;color:var(--orange);">detections</span> → Column: <code style="font-family:Consolas;font-size:11px;">label</code></div>
+<div class="idx-why">Top-detections view groups by label</div>
+</div>
+</div>
+<div class="idx-card anim anim-d4">
+<div>
+<div class="idx-name">idx_detections_detected_at</div>
+<div class="idx-detail">Table: <span class="tag" style="background:#FFF7ED;color:var(--orange);">detections</span> → Column: <code style="font-family:Consolas;font-size:11px;">detected_at</code></div>
+<div class="idx-why">Cleanup query targets old records by date</div>
+</div>
+</div>
+<div class="idx-card anim anim-d5">
+<div>
+<div class="idx-name">idx_registry_status</div>
+<div class="idx-detail">Table: <span class="tag" style="background:#F0FDF4;color:var(--green);">registry</span> → Column: <code style="font-family:Consolas;font-size:11px;">status</code></div>
+<div class="idx-why">AI engine filters CRIMINAL vs KNOWN on every frame</div>
+</div>
+</div>
+<div class="idx-card anim anim-d6">
+<div>
+<div class="idx-name">idx_registry_name</div>
+<div class="idx-detail">Table: <span class="tag" style="background:#F0FDF4;color:var(--green);">registry</span> → Column: <code style="font-family:Consolas;font-size:11px;">name</code></div>
+<div class="idx-why">Face recognition lookup by name on every detection</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-note">All indexes use <code style="font-family:Consolas;font-size:10px;">CREATE INDEX IF NOT EXISTS</code> — safe to run on an existing database.</div>
+<div class="slide-num">9 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 10: CRUD LAYER ==================== -->
+<div class="slide slide-light" data-notes="Every database operation in the entire system goes through database.py. No raw SQL anywhere in API routes or AI code. I used a context manager for automatic commit/rollback and the Row factory for dictionary-style access.">
+<div class="slide-title">Python CRUD Layer — <code style="font-family:Consolas;font-size:22px;color:var(--navy);">database.py</code></div>
+<div class="two-col" style="padding-top:10px;">
+<div class="col">
+<div class="intro-text intro-text-dark">Every database operation in the entire system goes through <code style="font-family:Consolas;font-size:12px;background:var(--light-bg);padding:1px 5px;border-radius:3px;color:var(--navy);">database.py</code>. No raw SQL in API routes or AI code.</div>
+<div class="col-section-title" style="margin-top:4px;"><span class="dot" style="background:var(--navy);"></span>Design Patterns</div>
+<ul class="pattern-list">
+<li><strong>Context manager</strong> — auto-commit on success, auto-rollback on error, auto-close</li>
+<li><strong>sqlite3.Row factory</strong> — dict-style access (<code style="font-family:Consolas;font-size:11px;color:var(--navy);">row["name"]</code> not <code style="font-family:Consolas;font-size:11px;color:var(--navy);">row[0]</code>)</li>
+<li><strong>PRAGMA foreign_keys = ON</strong> — enforced on every connection</li>
+<li><strong>Soft deletes</strong> — <code style="font-family:Consolas;font-size:11px;color:var(--navy);">is_active=0</code> instead of DELETE</li>
+<li><strong>Upsert pattern</strong> — INSERT OR IGNORE / ON CONFLICT for config keys</li>
+</ul>
+</div>
+<div class="col">
+<div class="code-block"><span class="kw">@contextmanager</span>
+<span class="kw">def</span> <span class="fn">get_conn</span>():
+    conn = sqlite3.<span class="fn">connect</span>(DB_PATH)
+    conn.row_factory = sqlite3.Row
+    conn.<span class="fn">execute</span>(
+        <span class="str">"PRAGMA foreign_keys = ON"</span>
+    )
+    <span class="kw">try</span>:
+        <span class="kw">yield</span> conn
+        conn.<span class="fn">commit</span>()
+    <span class="kw">except</span> Exception:
+        conn.<span class="fn">rollback</span>()
+        <span class="kw">raise</span>
+    <span class="kw">finally</span>:
+        conn.<span class="fn">close</span>()</div>
+</div>
+</div>
+<div class="footer-note">25+ functions covering all 8 tables — add_person, log_incident, log_detection, get_dashboard_stats, set_config, log_alert_sent, and more.</div>
+<div class="slide-num">10 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 11: AUTO-MIGRATION ==================== -->
+<div class="slide slide-light" data-notes="During development, the schema evolved multiple times. Instead of telling users to delete their database, I built an auto-migration system that safely adds new columns on every server start. If a column already exists, the error is caught silently.">
+<div class="slide-title">Zero-Downtime Schema Upgrades — Auto-Migration</div>
+<div class="two-col" style="padding-top:10px;">
+<div class="col">
+<div style="background:#FEF2F2;border-radius:10px;padding:14px 16px;border-left:4px solid var(--red);margin-bottom:16px;">
+<div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:6px;">The Problem</div>
+<p style="font-size:12.5px;color:#7F1D1D;line-height:1.55;">During development, the schema changed multiple times (new columns, new tables). Without <code style="font-family:Consolas;font-size:11px;">_migrate()</code>, running a new server version on an old database would crash with "no such column" errors.</p>
+</div>
+<div style="background:#F0FDF4;border-radius:10px;padding:14px 16px;border-left:4px solid var(--green);">
+<div style="font-size:13px;font-weight:700;color:var(--green);margin-bottom:6px;">The Solution</div>
+<p style="font-size:12.5px;color:#14532D;line-height:1.55;">A <code style="font-family:Consolas;font-size:11px;">_migrate()</code> function runs automatically on every server start. It uses <code style="font-family:Consolas;font-size:11px;">ALTER TABLE ... ADD COLUMN</code> inside try/except. If the column exists, the error is caught silently.</p>
+</div>
+</div>
+<div class="col">
+<div class="code-block"><span class="kw">def</span> <span class="fn">_migrate</span>(conn):
+    migrations = [
+        (<span class="str">"registry"</span>,  <span class="str">"is_active"</span>,
+         <span class="str">"INTEGER NOT NULL DEFAULT 1"</span>),
+        (<span class="str">"registry"</span>,  <span class="str">"age"</span>,
+         <span class="str">"INTEGER"</span>),
+        (<span class="str">"registry"</span>,  <span class="str">"description"</span>,
+         <span class="str">"TEXT"</span>),
+        (<span class="str">"incidents"</span>, <span class="str">"snapshot_path"</span>,
+         <span class="str">"TEXT"</span>),
+        (<span class="str">"incidents"</span>, <span class="str">"is_night_mode"</span>,
+         <span class="str">"INTEGER DEFAULT 0"</span>),
+        (<span class="str">"incidents"</span>, <span class="str">"is_resolved"</span>,
+         <span class="str">"INTEGER DEFAULT 0"</span>),
+        (<span class="str">"incidents"</span>, <span class="str">"resolved_at"</span>,
+         <span class="str">"TIMESTAMP"</span>),
+    ]
+    <span class="kw">for</span> table, column, col_def <span class="kw">in</span> migrations:
+        <span class="kw">try</span>:
+            conn.<span class="fn">execute</span>(
+                <span class="str">f"ALTER TABLE {table} "</span>
+                <span class="str">f"ADD COLUMN {column} {col_def}"</span>
+            )
+        <span class="kw">except</span> Exception:
+            <span class="kw">pass</span>  <span class="cm"># Already exists</span></div>
+</div>
+</div>
+<div class="footer-note">The database can be upgraded from any previous version to the latest schema without data loss and without manually running SQL scripts.</div>
+<div class="slide-num">11 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 12: INIT_DB.PY ==================== -->
+<div class="slide slide-light" data-notes="For easy deployment, I created a standalone init_db.py script. Anyone can run it to set up a fresh database with one command — it creates directories, runs the schema, applies migrations, and sets up the default admin account with a hashed password.">
+<div class="slide-title"><code style="font-family:Consolas;font-size:24px;color:var(--navy);">init_db.py</code> <span style="font-size:18px;font-weight:400;color:var(--grey);">— One-Command Database Setup</span></div>
+<div class="two-col" style="padding-top:10px;">
+<div class="col">
+<div class="intro-text intro-text-dark">A completely standalone script that creates a fresh database from scratch — no server startup required.</div>
+<div class="col-section-title" style="margin-top:4px;"><span class="dot" style="background:var(--navy);"></span>Steps Performed</div>
+<ol class="step-list">
+<li>Resolves correct <code style="font-family:Consolas;font-size:11px;">backend/logs/</code> path automatically</li>
+<li>Creates <code style="font-family:Consolas;font-size:11px;">logs/</code> and <code style="font-family:Consolas;font-size:11px;">data/faces/</code> directories</li>
+<li>Safety check before overwriting existing DB</li>
+<li>Runs the full <code style="font-family:Consolas;font-size:11px;">schema.sql</code></li>
+<li>Applies all auto-migrations</li>
+<li>Creates default admin account (SHA-256 hashed)</li>
+<li>Prints confirmation with DB size</li>
+</ol>
+<div class="usage-block">cd backend && python init_db.py</div>
+</div>
+<div class="col">
+<div class="terminal"><span class="dim">=====================================================</span>
+  <span class="hl">X-Guardian — Database Initialiser</span>
+<span class="dim">=====================================================</span>
+<span class="hl">[OK]</span>  Directories ready.
+      DB    → backend/logs/x_guardian.db
+      Faces → backend/data/faces/
+
+<span class="hl">[OK]</span>  Database created successfully (<span class="hl">84 KB</span>).
+
+  Tables created:
+    registry · incidents · detections · camera_sessions
+    system_config · access_log · alerts_sent · users
+
+  Default admin account:
+    Username : <span class="hl">admin</span>
+    Password : <span class="hl">admin123</span>
+
+  <span class="warn">⚠  Change the admin password after first login!</span>
+
+<span class="dim">=====================================================</span>
+  You can now start the server:  <span class="hl">python run.py</span>
+<span class="dim">=====================================================</span></div>
+</div>
+</div>
+<div class="slide-num">12 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 13: DATABASE VIEWER ==================== -->
+<div class="slide slide-light" data-notes="I also built a full web UI for browsing the database at frontend/database.html. Non-technical security operators can inspect all tables through six tabs without using the command line. All data is fetched live from the API.">
+<div class="slide-title">Live Database Viewer — 6-Tab Dashboard</div>
+<div class="two-col" style="padding-top:10px;">
+<div class="col">
+<div class="intro-text intro-text-dark">Accessible at <code style="font-family:Consolas;font-size:12px;background:var(--light-bg);padding:1px 5px;border-radius:3px;color:var(--navy);">frontend/database.html</code>, the database viewer is a full web UI for browsing every table — built so non-technical operators can inspect data without the command line.</div>
+<div class="col-section-title" style="margin-top:6px;"><span class="dot" style="background:var(--navy);"></span>6 Tabs</div>
+<ol class="view-list" style="counter-reset:viewlist2;">
+<li style="counter-increment:viewlist2;"><span style="position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:rgba(34,197,94,.12);color:var(--green);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;">1</span><strong>Registry</strong> — Persons with photo, status, threat level</li>
+<li style="counter-increment:viewlist2;padding-left:28px;position:relative;"><span style="position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:rgba(239,68,68,.12);color:var(--red);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;">2</span><strong>Incidents</strong> — Security alerts with severity badges</li>
+<li style="counter-increment:viewlist2;padding-left:28px;position:relative;"><span style="position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:rgba(249,115,22,.12);color:var(--orange);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;">3</span><strong>Detections</strong> — Raw YOLO log with confidence scores</li>
+<li style="counter-increment:viewlist2;padding-left:28px;position:relative;"><span style="position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:rgba(20,184,166,.12);color:var(--teal);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;">4</span><strong>Camera Sessions</strong> — Session history and latency stats</li>
+<li style="counter-increment:viewlist2;padding-left:28px;position:relative;"><span style="position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:rgba(107,114,128,.12);color:var(--grey);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;">5</span><strong>Config</strong> — Live system configuration key-values</li>
+<li style="counter-increment:viewlist2;padding-left:28px;position:relative;"><span style="position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:rgba(30,39,97,.12);color:var(--navy);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;top:2px;">6</span><strong>Users</strong> — Admin account management</li>
+</ol>
+</div>
+<div class="col">
+<div class="tab-grid">
+<div class="tab-card anim anim-d1" style="background:var(--green);"><i class="fas fa-user"></i> Registry</div>
+<div class="tab-card anim anim-d2" style="background:var(--red);"><i class="fas fa-exclamation-triangle"></i> Incidents</div>
+<div class="tab-card anim anim-d3" style="background:var(--orange);"><i class="fas fa-eye"></i> Detections</div>
+<div class="tab-card anim anim-d4" style="background:var(--teal);"><i class="fas fa-camera"></i> Camera Sessions</div>
+<div class="tab-card anim anim-d5" style="background:var(--grey);"><i class="fas fa-sliders-h"></i> Config</div>
+<div class="tab-card anim anim-d6" style="background:var(--navy);"><i class="fas fa-key"></i> Users</div>
+</div>
+<div style="margin-top:20px;background:var(--light-bg);border-radius:10px;padding:16px 18px;text-align:center;">
+<i class="fas fa-sync-alt" style="font-size:24px;color:var(--navy);margin-bottom:8px;display:block;"></i>
+<p style="font-size:13px;color:#444;line-height:1.5;">All data is fetched <strong style="color:var(--navy);">live from the API</strong> — no page refresh needed.</p>
+</div>
+</div>
+</div>
+<div class="slide-num">13 / 14</div>
+</div>
+
+<!-- ==================== SLIDE 14: CONCLUSION ==================== -->
+<div class="slide slide-dark" data-notes="To summarize — I delivered a complete database layer: normalized 8-table schema with full constraints, 25+ CRUD functions with context manager pattern, 4 analytics views, 6 performance indexes, auto-migration for zero-downtime upgrades, and one-command deployment. A surveillance system is only as reliable as the data it stores.">
+<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;padding:0 60px;">
+<div class="slide-title-big anim" style="font-size:34px;">What I Delivered</div>
+<div class="achieve-cards">
+<div class="achieve-card anim anim-d1">
+<h3><i class="fas fa-sitemap" style="margin-right:8px;opacity:.7;"></i>Schema Design</h3>
+<p>Designed and wrote a fully normalized 8-table SQLite3 schema with foreign keys, CHECK constraints, NOT NULL enforcement, and WAL mode. No redundancy. No plain-text passwords.</p>
+</div>
+<div class="achieve-card anim anim-d2">
+<h3><i class="fas fa-code" style="margin-right:8px;opacity:.7;"></i>Data Access Layer</h3>
+<p>Built 25+ CRUD functions in database.py using a context manager pattern with auto-commit, auto-rollback, and row-factory for clean dict-style access. All SQL lives in one place.</p>
+</div>
+<div class="achieve-card anim anim-d3">
+<h3><i class="fas fa-tools" style="margin-right:8px;opacity:.7;"></i>Operational Tools</h3>
+<p>Created 4 SQL views for instant analytics, 6 performance indexes, an auto-migration system for zero-downtime schema upgrades, and a standalone init_db.py for one-command deployment.</p>
+</div>
+</div>
+<div class="tagline anim anim-d4">"A surveillance system is only as reliable as the data it stores."</div>
+<div class="thank-you anim anim-d5">Thank You<br><span style="font-size:13px;opacity:.7;">Divyansh Bharadwaj | BCA Semester 6 | X-Guardian Project</span></div>
+</div>
+</div>
+
+</div><!-- /viewport -->
+
+<!-- Navigation Bar -->
+<div class="nav-bar">
+<button class="nav-btn" id="btnPrev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+<div class="nav-counter" id="navCounter">1 / 14</div>
+<button class="nav-btn" id="btnNext" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+<button class="nav-notes-btn" id="btnNotes">Notes</button>
+<button class="nav-btn nav-fs" id="btnFs" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+</div>
+
+<!-- Speaker Notes Panel -->
+<div class="notes-panel" id="notesPanel">
+<div class="notes-label">Speaker Notes</div>
+<div id="notesContent"></div>
+</div>
+
+<script>
+/* ===== Presentation Engine ===== */
+const slides = document.querySelectorAll('.slide');
+const total = slides.length;
+let current = 0;
+
+const counter = document.getElementById('navCounter');
+const notesPanel = document.getElementById('notesPanel');
+const notesContent = document.getElementById('notesContent');
+
+function showSlide(index) {
+    if (index < 0 || index >= total) return;
+    slides[current].classList.remove('active');
+    current = index;
+    slides[current].classList.add('active');
+    counter.textContent = (current + 1) + ' / ' + total;
+    /* Update speaker notes */
+    const note = slides[current].getAttribute('data-notes') || 'No notes for this slide.';
+    notesContent.textContent = note;
+}
+
+document.getElementById('btnPrev').addEventListener('click', () => showSlide(current - 1));
+document.getElementById('btnNext').addEventListener('click', () => showSlide(current + 1));
+
+document.getElementById('btnNotes').addEventListener('click', () => {
+    notesPanel.classList.toggle('show');
+});
+
+document.getElementById('btnFs').addEventListener('click', () => {
+    if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+    } else {
+        document.exitFullscreen();
+    }
+});
+
+/* Keyboard navigation */
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') {
+        e.preventDefault();
+        showSlide(current + 1);
+    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        showSlide(current - 1);
+    } else if (e.key === 'Home') {
+        e.preventDefault();
+        showSlide(0);
+    } else if (e.key === 'End') {
+        e.preventDefault();
+        showSlide(total - 1);
+    } else if (e.key === 'n' || e.key === 'N') {
+        notesPanel.classList.toggle('show');
+    } else if (e.key === 'f' || e.key === 'F') {
+        document.getElementById('btnFs').click();
+    }
+});
+
+/* Touch/swipe support */
+let touchStartX = 0;
+let touchStartY = 0;
+document.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+    touchStartY = e.changedTouches[0].screenY;
+}, { passive: true });
+document.addEventListener('touchend', (e) => {
+    const dx = e.changedTouches[0].screenX - touchStartX;
+    const dy = e.changedTouches[0].screenY - touchStartY;
+    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 50) {
+        if (dx < 0) showSlide(current + 1);
+        else showSlide(current - 1);
+    }
+}, { passive: true });
+
+/* Scale slides to fit viewport */
+function scaleSlides() {
+    const vw = window.innerWidth;
+    const vh = window.innerHeight - 70; /* account for nav bar */
+    const scaleX = vw / 1280;
+    const scaleY = vh / 720;
+    const scale = Math.min(scaleX, scaleY) * 0.94;
+    document.documentElement.style.setProperty('--s', scale);
+    slides.forEach(s => {
+        s.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
+    });
+}
+window.addEventListener('resize', scaleSlides);
+scaleSlides();
+
+/* Initialize first slide notes */
+showSlide(0);
+</script>
+</body>
+</html>

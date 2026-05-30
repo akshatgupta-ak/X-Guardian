@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>X-Guardian — Database Viewer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#0a0a0f;color:#e0e0e0;font-family:'Courier New',monospace;min-height:100vh;}
+
+/* TOP NAV */
+nav{background:#0d0d1a;border-bottom:1px solid #1a1a2e;padding:12px 24px;
+    display:flex;align-items:center;gap:16px;position:sticky;top:0;z-index:100;}
+nav .logo{color:#00ff88;font-size:15px;font-weight:bold;letter-spacing:3px;flex:1;}
+.nav-btn{padding:6px 14px;border:1px solid #2a2a3e;border-radius:6px;background:transparent;
+  color:#aaa;font-family:monospace;font-size:11px;cursor:pointer;text-decoration:none;transition:all 0.2s;}
+.nav-btn:hover,.nav-btn.active{border-color:#00ff88;color:#00ff88;background:rgba(0,255,136,0.08);}
+#conn-badge{font-size:11px;padding:4px 12px;border-radius:20px;border:1px solid #333;color:#555;margin-left:auto;}
+#conn-badge.ok{border-color:#00ff88;color:#00ff88;}
+#conn-badge.err{border-color:#ff0055;color:#ff0055;}
+
+/* LAYOUT */
+.page{display:none;padding:24px;max-width:1200px;margin:0 auto;}
+.page.active{display:block;}
+
+/* STAT CARDS */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px;}
+.stat-card{background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;padding:16px;text-align:center;}
+.stat-card .num{font-size:32px;font-weight:bold;margin-bottom:4px;}
+.stat-card .lbl{font-size:10px;color:#555;letter-spacing:2px;}
+.stat-card.green .num{color:#00ff88;}
+.stat-card.red   .num{color:#ff0055;}
+.stat-card.blue  .num{color:#00aaff;}
+.stat-card.yellow .num{color:#ffaa00;}
+
+/* TABLES */
+.card{background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;padding:20px;margin-bottom:20px;}
+.card-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;
+  border-bottom:1px solid #1a1a2e;padding-bottom:12px;}
+.card-header h2{font-size:13px;letter-spacing:2px;}
+.card-header h2.green{color:#00ff88;}
+.card-header h2.blue {color:#00aaff;}
+.card-header h2.red  {color:#ff0055;}
+.card-header h2.yellow{color:#ffaa00;}
+.card-header h2.purple{color:#aa55ff;}
+
+.refresh-btn{padding:4px 12px;border:1px solid #2a2a3e;border-radius:6px;background:transparent;
+  color:#555;font-family:monospace;font-size:10px;cursor:pointer;}
+.refresh-btn:hover{border-color:#00ff88;color:#00ff88;}
+
+.tbl-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:12px;}
+th{text-align:left;color:#444;font-size:10px;letter-spacing:1px;padding:8px 10px;
+  border-bottom:1px solid #1a1a2e;white-space:nowrap;}
+td{padding:9px 10px;border-bottom:1px solid #0d0d18;vertical-align:middle;}
+tr:hover td{background:#111;}
+.empty{text-align:center;padding:32px;color:#333;font-size:13px;}
+
+/* BADGES */
+.badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:10px;font-weight:bold;letter-spacing:1px;}
+.badge.KNOWN,.badge.LOW   {background:rgba(0,255,136,0.1);color:#00ff88;border:1px solid #00ff88;}
+.badge.CRIMINAL,.badge.CRITICAL{background:rgba(255,0,85,0.1);color:#ff0055;border:1px solid #ff0055;}
+.badge.HIGH{background:rgba(255,100,0,0.1);color:#ff6400;border:1px solid #ff6400;}
+.badge.MEDIUM{background:rgba(255,170,0,0.1);color:#ffaa00;border:1px solid #ffaa00;}
+.badge.UNKNOWN{background:rgba(100,100,100,0.1);color:#888;border:1px solid #555;}
+.badge.ACTIVE{background:rgba(0,255,136,0.1);color:#00ff88;border:1px solid #00ff88;}
+.badge.ENDED{background:rgba(100,100,100,0.1);color:#555;border:1px solid #333;}
+.badge.EMAIL,.badge.SMS,.badge.WEBHOOK,.badge.DISCORD,.badge.WHATSAPP{
+  background:rgba(0,170,255,0.1);color:#00aaff;border:1px solid #00aaff;}
+
+/* CONFIG TABLE */
+.config-val{background:#111;border:1px solid #2a2a3e;border-radius:4px;
+  padding:4px 8px;color:#00ff88;font-family:monospace;font-size:11px;width:140px;}
+
+/* SCHEMA SECTION */
+pre{background:#050508;border:1px solid #1a1a2e;border-radius:8px;padding:16px;
+  font-size:11px;line-height:1.7;overflow-x:auto;color:#888;}
+pre .kw{color:#ff79c6;}
+pre .tb{color:#00ff88;}
+pre .cm{color:#444;}
+pre .vl{color:#f1fa8c;}
+
+/* ACTION BTNS */
+.act-btn{padding:3px 10px;border-radius:4px;border:1px solid;background:transparent;
+  font-family:monospace;font-size:10px;cursor:pointer;}
+.act-btn.resolve{border-color:#00ff88;color:#00ff88;}
+.act-btn.resolve:hover{background:rgba(0,255,136,0.1);}
+.act-btn.danger{border-color:#ff0055;color:#ff0055;}
+.act-btn.danger:hover{background:rgba(255,0,85,0.1);}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="logo">⚡ X-GUARDIAN DB</span>
+  <a href="index.html"    class="nav-btn">🏠 Dashboard</a>
+  <a href="register.html" class="nav-btn">👤 Registry</a>
+  <button class="nav-btn active" onclick="showPage('overview')">📊 Overview</button>
+  <button class="nav-btn" onclick="showPage('incidents')">🚨 Incidents</button>
+  <button class="nav-btn" onclick="showPage('detections')">🔍 Detections</button>
+  <button class="nav-btn" onclick="showPage('sessions')">📷 Sessions</button>
+  <button class="nav-btn" onclick="showPage('config')">⚙️ Config</button>
+  <button class="nav-btn" onclick="showPage('schema')">🗄️ Schema</button>
+  <span id="conn-badge">⏳</span>
+</nav>
+
+<!-- PAGE: OVERVIEW -->
+<div id="page-overview" class="page active">
+  <div class="stat-grid" id="stat-grid">
+    <div class="stat-card green"><div class="num" id="s-persons">—</div><div class="lbl">PERSONS</div></div>
+    <div class="stat-card green"><div class="num" id="s-known">—</div><div class="lbl">KNOWN</div></div>
+    <div class="stat-card red">  <div class="num" id="s-criminal">—</div><div class="lbl">CRIMINAL</div></div>
+    <div class="stat-card blue"> <div class="num" id="s-incidents">—</div><div class="lbl">TOTAL INCIDENTS</div></div>
+    <div class="stat-card yellow"><div class="num" id="s-today">—</div><div class="lbl">TODAY</div></div>
+    <div class="stat-card red">  <div class="num" id="s-high">—</div><div class="lbl">HIGH ALERTS</div></div>
+    <div class="stat-card blue"> <div class="num" id="s-top">—</div><div class="lbl">TOP DETECTED</div></div>
+  </div>
+
+  <!-- Today's breakdown -->
+  <div class="card">
+    <div class="card-header"><h2 class="green">📅 TODAY'S INCIDENT BREAKDOWN</h2></div>
+    <div class="stat-grid" id="today-grid">
+      <div class="stat-card red">   <div class="num" id="t-critical">—</div><div class="lbl">CRITICAL</div></div>
+      <div class="stat-card yellow"><div class="num" id="t-high">—</div><div class="lbl">HIGH</div></div>
+      <div class="stat-card blue">  <div class="num" id="t-medium">—</div><div class="lbl">MEDIUM</div></div>
+      <div class="stat-card green"> <div class="num" id="t-low">—</div><div class="lbl">LOW</div></div>
+    </div>
+  </div>
+
+  <!-- Person registry preview -->
+  <div class="card">
+    <div class="card-header"><h2 class="green">👥 REGISTRY OVERVIEW</h2>
+      <button class="refresh-btn" onclick="loadOverview()">↻ Refresh</button>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>#</th><th>NAME</th><th>STATUS</th><th>THREAT LEVEL</th><th>ADDED ON</th><th>LAST SEEN</th></tr></thead>
+      <tbody id="tbl-registry"><tr><td colspan="6" class="empty">Loading…</td></tr></tbody>
+    </table></div>
+  </div>
+</div>
+
+<!-- PAGE: INCIDENTS -->
+<div id="page-incidents" class="page">
+  <div class="card">
+    <div class="card-header">
+      <h2 class="red">🚨 INCIDENTS TABLE</h2>
+      <button class="refresh-btn" onclick="loadIncidents()">↻ Refresh</button>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>ID</th><th>EVENT</th><th>SEVERITY</th><th>LABEL</th><th>CONFIDENCE</th>
+        <th>PERSON</th><th>CAMERA</th><th>NIGHT?</th><th>RESOLVED</th><th>CREATED AT</th><th>ACTION</th></tr></thead>
+      <tbody id="tbl-incidents"><tr><td colspan="11" class="empty">Loading…</td></tr></tbody>
+    </table></div>
+  </div>
+</div>
+
+<!-- PAGE: DETECTIONS -->
+<div id="page-detections" class="page">
+  <div class="card">
+    <div class="card-header"><h2 class="blue">🔍 TOP DETECTIONS</h2>
+      <button class="refresh-btn" onclick="loadDetections()">↻ Refresh</button>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>LABEL</th><th>TOTAL COUNT</th><th>AVG CONFIDENCE</th><th>LAST SEEN</th></tr></thead>
+      <tbody id="tbl-detections"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody>
+    </table></div>
+  </div>
+</div>
+
+<!-- PAGE: SESSIONS -->
+<div id="page-sessions" class="page">
+  <div class="card">
+    <div class="card-header"><h2 class="yellow">📷 CAMERA SESSIONS</h2>
+      <button class="refresh-btn" onclick="loadSessions()">↻ Refresh</button>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>ID</th><th>SOURCE</th><th>TYPE</th><th>STATUS</th>
+        <th>FRAMES</th><th>INCIDENTS</th><th>AVG LATENCY</th><th>STARTED AT</th><th>ENDED AT</th></tr></thead>
+      <tbody id="tbl-sessions"><tr><td colspan="9" class="empty">Loading…</td></tr></tbody>
+    </table></div>
+  </div>
+</div>
+
+<!-- PAGE: CONFIG -->
+<div id="page-config" class="page">
+  <div class="card">
+    <div class="card-header"><h2 class="purple">⚙️ SYSTEM CONFIGURATION</h2>
+      <button class="refresh-btn" onclick="loadConfig()">↻ Refresh</button>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>KEY</th><th>VALUE</th><th>DESCRIPTION</th><th>LAST UPDATED</th><th>SAVE</th></tr></thead>
+      <tbody id="tbl-config"><tr><td colspan="5" class="empty">Loading…</td></tr></tbody>
+    </table></div>
+  </div>
+</div>
+
+<!-- PAGE: SCHEMA -->
+<div id="page-schema" class="page">
+  <div class="card">
+    <div class="card-header"><h2 class="blue">🗄️ DATABASE SCHEMA — All 7 Tables</h2></div>
+    <pre id="schema-view">Loading schema…</pre>
+  </div>
+</div>
+
+<script>
+const HOST = window.location.hostname || "localhost";
+const API  = `http://${HOST}:8000`;
+
+// ── NAV ──────────────────────────────────────────────────────
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(`page-${name}`).classList.add('active');
+  event.target.classList.add('active');
+  const loaders = {
+    overview: loadOverview, incidents: loadIncidents,
+    detections: loadDetections, sessions: loadSessions,
+    config: loadConfig, schema: loadSchema
+  };
+  if (loaders[name]) loaders[name]();
+}
+
+// ── FETCH HELPER ─────────────────────────────────────────────
+async function api(path) {
+  const r = await fetch(`${API}${path}`);
+  return r.json();
+}
+
+// ── CONNECTION ────────────────────────────────────────────────
+async function checkConn() {
+  const el = document.getElementById('conn-badge');
+  try {
+    await fetch(`${API}/`);
+    el.innerText = "✅ Connected"; el.className = "ok";
+    loadOverview();
+  } catch {
+    el.innerText = "❌ Offline"; el.className = "err";
+    setTimeout(checkConn, 3000);
+  }
+}
+
+// ── OVERVIEW ─────────────────────────────────────────────────
+async function loadOverview() {
+  const [stats, today, persons] = await Promise.all([
+    api('/api/v1/db/stats'),
+    api('/api/v1/db/today'),
+    api('/api/v1/people/list')
+  ]);
+
+  document.getElementById('s-persons').innerText  = stats.total_persons  ?? '—';
+  document.getElementById('s-known').innerText    = stats.known_persons   ?? '—';
+  document.getElementById('s-criminal').innerText = stats.criminals       ?? '—';
+  document.getElementById('s-incidents').innerText= stats.total_incidents ?? '—';
+  document.getElementById('s-today').innerText    = stats.today_incidents ?? '—';
+  document.getElementById('s-high').innerText     = stats.high_alerts     ?? '—';
+  document.getElementById('s-top').innerText      = stats.top_detected    ?? '—';
+
+  document.getElementById('t-critical').innerText = today.critical_count ?? 0;
+  document.getElementById('t-high').innerText     = today.high_count     ?? 0;
+  document.getElementById('t-medium').innerText   = today.medium_count   ?? 0;
+  document.getElementById('t-low').innerText      = today.low_count      ?? 0;
+
+  const tbody = document.getElementById('tbl-registry');
+  if (!persons.persons || persons.persons.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="6" class="empty">No persons registered</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = persons.persons.map((p,i) => `
+    <tr>
+      <td style="color:#444">${i+1}</td>
+      <td style="font-weight:bold">${p.name}</td>
+      <td><span class="badge ${p.status}">${p.status}</span></td>
+      <td>
+        <div style="background:#111;border-radius:4px;height:6px;width:100px;display:inline-block;vertical-align:middle;margin-right:6px;">
+          <div style="background:${p.threat_level>0.5?'#ff0055':'#00ff88'};height:6px;border-radius:4px;width:${p.threat_level*100}%"></div>
+        </div>
+        ${(p.threat_level*100).toFixed(0)}%
+      </td>
+      <td style="color:#444;font-size:11px;">${(p.added_on||'').split('T')[0]||'—'}</td>
+      <td style="color:#555;font-size:11px;">—</td>
+    </tr>`).join('');
+}
+
+// ── INCIDENTS ─────────────────────────────────────────────────
+async function loadIncidents() {
+  const data = await api('/api/v1/db/incidents?limit=100');
+  const tbody = document.getElementById('tbl-incidents');
+  if (!data.incidents || data.incidents.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="11" class="empty">No incidents logged yet</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = data.incidents.map(r => `
+    <tr>
+      <td style="color:#444">${r.id}</td>
+      <td>${r.event_type||'—'}</td>
+      <td><span class="badge ${r.severity}">${r.severity}</span></td>
+      <td>${r.label||'—'}</td>
+      <td>${r.confidence ? (r.confidence*100).toFixed(1)+'%' : '—'}</td>
+      <td style="color:#00aaff">${r.person_name||'Unknown'}</td>
+      <td style="font-size:10px;color:#555">${r.camera_source||'—'}</td>
+      <td style="text-align:center">${r.is_night_mode?'🌙':'☀️'}</td>
+      <td style="text-align:center">${r.is_resolved?'✅':'⏳'}</td>
+      <td style="font-size:10px;color:#444">${(r.created_at||'').replace('T',' ').slice(0,19)}</td>
+      <td>
+        ${!r.is_resolved
+          ? `<button class="act-btn resolve" onclick="resolveInc(${r.id}, this)">✓ Resolve</button>`
+          : '<span style="color:#444;font-size:10px;">done</span>'}
+      </td>
+    </tr>`).join('');
+}
+
+async function resolveInc(id, btn) {
+  await fetch(`${API}/api/v1/db/incidents/${id}/resolve`, { method: 'POST' });
+  btn.outerHTML = '<span style="color:#444;font-size:10px;">done</span>';
+}
+
+// ── DETECTIONS ─────────────────────────────────────────────────
+async function loadDetections() {
+  const data = await api('/api/v1/db/detections/top');
+  const tbody = document.getElementById('tbl-detections');
+  if (!data.detections || data.detections.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="4" class="empty">No detections logged yet</td></tr>`;
+    return;
+  }
+  const max = data.detections[0].count || 1;
+  tbody.innerHTML = data.detections.map(r => `
+    <tr>
+      <td style="font-weight:bold;color:#00ff88">${r.label}</td>
+      <td>
+        <div style="background:#111;border-radius:4px;height:8px;width:200px;display:inline-block;vertical-align:middle;margin-right:8px">
+          <div style="background:#00aaff;height:8px;border-radius:4px;width:${(r.count/max*100)}%"></div>
+        </div>
+        ${r.count}
+      </td>
+      <td>${(r.avg_confidence*100).toFixed(1)}%</td>
+      <td style="color:#444;font-size:11px">${(r.last_seen||'').replace('T',' ').slice(0,19)}</td>
+    </tr>`).join('');
+}
+
+// ── SESSIONS ──────────────────────────────────────────────────
+async function loadSessions() {
+  const data = await api('/api/v1/db/sessions');
+  const tbody = document.getElementById('tbl-sessions');
+  if (!data.sessions || data.sessions.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="9" class="empty">No sessions logged yet</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = data.sessions.map(r => `
+    <tr>
+      <td style="color:#444">${r.id}</td>
+      <td style="color:#00ff88;font-size:11px">${r.source}</td>
+      <td><span class="badge">${r.source_type}</span></td>
+      <td><span class="badge ${r.status}">${r.status}</span></td>
+      <td>${r.total_frames||0}</td>
+      <td>${r.total_incidents||0}</td>
+      <td>${r.avg_latency_ms ? r.avg_latency_ms.toFixed(1)+'ms' : '—'}</td>
+      <td style="color:#444;font-size:11px">${(r.started_at||'').replace('T',' ').slice(0,19)}</td>
+      <td style="color:#444;font-size:11px">${r.ended_at ? r.ended_at.replace('T',' ').slice(0,19) : 'Running…'}</td>
+    </tr>`).join('');
+}
+
+// ── CONFIG ────────────────────────────────────────────────────
+async function loadConfig() {
+  const data = await api('/api/v1/db/config');
+  const tbody = document.getElementById('tbl-config');
+  if (!data.config || data.config.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="5" class="empty">No config</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = data.config.map(r => `
+    <tr>
+      <td style="color:#aa55ff;font-size:11px">${r.key}</td>
+      <td><input class="config-val" id="cfg-${r.key}" value="${r.value}"/></td>
+      <td style="color:#444;font-size:11px">${r.description||'—'}</td>
+      <td style="color:#333;font-size:10px">${(r.updated_at||'').replace('T',' ').slice(0,16)}</td>
+      <td>
+        <button class="act-btn resolve" onclick="saveConfig('${r.key}')">💾 Save</button>
+      </td>
+    </tr>`).join('');
+}
+
+async function saveConfig(key) {
+  const val = document.getElementById(`cfg-${key}`).value;
+  await fetch(`${API}/api/v1/db/config/${key}?value=${encodeURIComponent(val)}`, { method: 'POST' });
+  alert(`✅ "${key}" updated to "${val}"`);
+}
+
+// ── SCHEMA ────────────────────────────────────────────────────
+async function loadSchema() {
+  const schemaText = `
+-- ╔══════════════════════════════════════════════════════╗
+-- ║     X-GUARDIAN DATABASE SCHEMA — 7 TABLES           ║
+-- ╚══════════════════════════════════════════════════════╝
+
+TABLE 1: registry
+  ├─ id            INTEGER  PRIMARY KEY AUTOINCREMENT
+  ├─ name          TEXT     NOT NULL
+  ├─ status        TEXT     CHECK(KNOWN | CRIMINAL | UNKNOWN)
+  ├─ threat_level  REAL     0.0 → 1.0
+  ├─ photo_path    TEXT     (path to face image)
+  ├─ age           INTEGER
+  ├─ description   TEXT
+  ├─ added_on      TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+  ├─ last_seen     TIMESTAMP
+  └─ is_active     INTEGER  1=active, 0=soft-deleted
+
+TABLE 2: incidents
+  ├─ id            INTEGER  PRIMARY KEY AUTOINCREMENT
+  ├─ event_type    TEXT     (PERSON_DETECTED, OBJECT_DETECTED…)
+  ├─ severity      TEXT     CHECK(LOW|MEDIUM|HIGH|CRITICAL)
+  ├─ details       TEXT
+  ├─ label         TEXT     (what YOLO detected)
+  ├─ confidence    REAL     (AI confidence 0.0-1.0)
+  ├─ person_id     INTEGER  FK → registry(id)
+  ├─ camera_source TEXT
+  ├─ is_night_mode INTEGER
+  ├─ is_resolved   INTEGER
+  ├─ resolved_at   TIMESTAMP
+  ├─ snapshot_path TEXT
+  └─ created_at    TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+TABLE 3: detections
+  ├─ id            INTEGER  PRIMARY KEY AUTOINCREMENT
+  ├─ label         TEXT     (person, car, phone…)
+  ├─ confidence    REAL
+  ├─ box_x1/y1/x2/y2  REAL (bounding box coords)
+  ├─ camera_source TEXT
+  ├─ person_id     INTEGER  FK → registry(id)
+  ├─ incident_id   INTEGER  FK → incidents(id)
+  └─ detected_at   TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+TABLE 4: camera_sessions
+  ├─ id            INTEGER  PRIMARY KEY AUTOINCREMENT
+  ├─ source        TEXT     ('0','1','rtsp://…')
+  ├─ source_type   TEXT     CHECK(WEBCAM|USB|RTSP|HTTP|MOBILE)
+  ├─ started_at    TIMESTAMP
+  ├─ ended_at      TIMESTAMP
+  ├─ total_frames  INTEGER
+  ├─ total_incidents INTEGER
+  ├─ avg_latency_ms REAL
+  └─ status        TEXT     CHECK(ACTIVE|ENDED|ERROR)
+
+TABLE 5: system_config
+  ├─ key           TEXT     PRIMARY KEY
+  ├─ value         TEXT
+  ├─ description   TEXT
+  └─ updated_at    TIMESTAMP
+
+TABLE 6: access_log
+  ├─ id            INTEGER  PRIMARY KEY AUTOINCREMENT
+  ├─ ip_address    TEXT
+  ├─ access_key_used TEXT
+  ├─ is_authorized INTEGER
+  ├─ user_agent    TEXT
+  └─ accessed_at   TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+TABLE 7: alerts_sent
+  ├─ id            INTEGER  PRIMARY KEY AUTOINCREMENT
+  ├─ incident_id   INTEGER  FK → incidents(id)
+  ├─ channel       TEXT     CHECK(EMAIL|SMS|WHATSAPP|WEBHOOK|DISCORD)
+  ├─ recipient     TEXT
+  ├─ is_delivered  INTEGER
+  ├─ error_message TEXT
+  └─ sent_at       TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+VIEWS:
+  ├─ v_today_summary    → Today's incident counts by severity
+  ├─ v_top_detections   → Most detected labels + avg confidence
+  ├─ v_recent_alerts    → HIGH/CRITICAL incidents + person name
+  └─ v_registry_stats   → Person list + detection counts
+
+INDEXES:
+  ├─ idx_incidents_severity
+  ├─ idx_incidents_created_at
+  ├─ idx_detections_label
+  ├─ idx_detections_detected
+  ├─ idx_registry_status
+  └─ idx_registry_name
+`;
+  document.getElementById('schema-view').innerText = schemaText.trim();
+}
+
+// ── INIT ──────────────────────────────────────────────────────
+checkConn();
+setInterval(() => {
+  if (document.getElementById('page-overview').classList.contains('active')) loadOverview();
+  if (document.getElementById('page-incidents').classList.contains('active')) loadIncidents();
+}, 15000);
+</script>
+
+<script>
+(function(){
+  const t=localStorage.getItem("xg_token"),r=localStorage.getItem("xg_role"),u=localStorage.getItem("xg_user");
+  const nav=document.querySelector("nav");
+  if(!nav) return;
+  if(t){
+    const link=document.createElement("a");
+    link.textContent="MY PANEL";link.href=r==="admin"?"admin.html":"user-panel.html";
+    link.className="nav-btn";link.style.marginLeft="auto";
+    const lo=document.createElement("button");lo.textContent="SIGN OUT";lo.className="nav-btn";
+    lo.style.cssText="border-color:rgba(255,68,85,0.5);color:#ff4455;";
+    lo.onclick=function(){localStorage.clear();window.location.href="login.html";};
+    nav.appendChild(link);nav.appendChild(lo);
+  } else {
+    const link=document.createElement("a");link.textContent="SIGN IN";link.href="login.html";
+    link.className="nav-btn";link.style.marginLeft="auto";
+    nav.appendChild(link);
+  }
+})();
+</script>
+</body>
+</html>

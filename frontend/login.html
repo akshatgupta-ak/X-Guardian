@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>X-Guardian — Access Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  background:#07070F;color:#e0e0e0;font-family:'Courier New',monospace;
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+}
+
+/* ── ANIMATED BG ── */
+.bg-grid{
+  position:fixed;inset:0;
+  background-image:
+    linear-gradient(rgba(0,255,136,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,136,0.03) 1px, transparent 1px);
+  background-size:40px 40px;
+  animation:gridMove 20s linear infinite;
+  pointer-events:none;
+}
+@keyframes gridMove{0%{transform:translate(0,0);}100%{transform:translate(40px,40px);}}
+.bg-glow{
+  position:fixed;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 60% 50% at 50% 50%, rgba(0,255,136,0.04) 0%, transparent 70%);
+}
+.scan-line{
+  position:fixed;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,rgba(0,255,136,0.4),transparent);
+  animation:scanDown 4s linear infinite;pointer-events:none;z-index:0;
+}
+@keyframes scanDown{0%{top:-2px;}100%{top:100vh;}}
+
+/* ── CARD ── */
+.portal{
+  position:relative;z-index:1;
+  width:420px;
+  background:#0d0d1a;
+  border:1px solid rgba(0,255,136,0.2);
+  border-radius:14px;
+  padding:0;
+  overflow:hidden;
+  box-shadow:0 0 60px rgba(0,255,136,0.07), 0 20px 60px rgba(0,0,0,0.6);
+}
+
+.portal-header{
+  padding:24px 28px 20px;
+  border-bottom:1px solid #1a1a2e;
+  text-align:center;
+}
+.logo{
+  font-size:22px;font-weight:900;letter-spacing:5px;
+  background:linear-gradient(90deg,#00ff88,#00aaff);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 10px rgba(0,255,136,0.3));
+  margin-bottom:4px;
+}
+.logo-sub{font-size:9px;color:#444;letter-spacing:3px;}
+
+/* ── TABS ── */
+.tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #1a1a2e;}
+.tab{
+  padding:12px;text-align:center;font-size:10px;letter-spacing:2px;
+  color:#555;cursor:pointer;border-bottom:2px solid transparent;
+  transition:all 0.2s;background:transparent;border-top:none;border-left:none;border-right:none;
+}
+.tab:hover{color:#888;}
+.tab.active{color:#00ff88;border-bottom-color:#00ff88;}
+
+/* ── FORMS ── */
+.form-wrap{padding:24px 28px;}
+.form-section{display:none;}
+.form-section.active{display:block;}
+
+.field{margin-bottom:14px;}
+label{display:block;font-size:9px;color:#666;letter-spacing:2px;margin-bottom:5px;}
+.inp{
+  width:100%;padding:10px 12px;background:#111;
+  border:1px solid #1e1e30;border-radius:6px;
+  color:#e0e0e0;font-family:monospace;font-size:12px;outline:none;
+  transition:border-color 0.2s;
+}
+.inp:focus{border-color:#00ff88;box-shadow:0 0 0 2px rgba(0,255,136,0.06);}
+.inp::placeholder{color:#333;}
+
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+
+.submit-btn{
+  width:100%;margin-top:6px;padding:11px;
+  background:#00ff88;color:#000;font-weight:bold;
+  font-family:monospace;font-size:12px;letter-spacing:2px;
+  border:none;border-radius:6px;cursor:pointer;
+  transition:background 0.2s,box-shadow 0.2s;
+}
+.submit-btn:hover{background:#00cc70;box-shadow:0 0 20px rgba(0,255,136,0.3);}
+.submit-btn:disabled{background:#1a3327;color:#2a6644;cursor:not-allowed;}
+
+/* ── MESSAGE ── */
+.msg{
+  margin-top:12px;padding:9px 12px;border-radius:6px;
+  font-size:10px;text-align:center;display:none;
+}
+.msg.ok{background:rgba(0,255,136,0.07);border:1px solid rgba(0,255,136,0.3);color:#00ff88;}
+.msg.err{background:rgba(255,0,85,0.07);border:1px solid rgba(255,0,85,0.3);color:#ff4477;}
+.msg.info{background:rgba(0,136,255,0.07);border:1px solid rgba(0,136,255,0.3);color:#66aaff;}
+
+/* ── DIVIDER ── */
+.divider{margin:14px 0;text-align:center;position:relative;}
+.divider::before,.divider::after{
+  content:'';position:absolute;top:50%;width:38%;height:1px;background:#1a1a2e;
+}
+.divider::before{left:0;} .divider::after{right:0;}
+.divider span{font-size:9px;color:#333;letter-spacing:2px;}
+
+/* ── FOOTER ── */
+.portal-footer{
+  padding:12px 28px;border-top:1px solid #1a1a2e;
+  font-size:9px;color:#333;text-align:center;letter-spacing:1px;
+}
+.portal-footer span{color:#00ff88;}
+
+/* ── PASSWORD TOGGLE ── */
+.pw-wrap{position:relative;}
+.pw-wrap .inp{padding-right:38px;}
+.pw-eye{
+  position:absolute;right:10px;top:50%;transform:translateY(-50%);
+  background:none;border:none;color:#444;cursor:pointer;font-size:14px;
+  padding:2px 4px;
+}
+.pw-eye:hover{color:#00ff88;}
+
+/* ── LOADER ── */
+@keyframes spin{to{transform:rotate(360deg);}}
+.spinner{
+  display:inline-block;width:10px;height:10px;
+  border:2px solid rgba(0,255,136,0.3);border-top-color:#00ff88;
+  border-radius:50%;animation:spin 0.7s linear infinite;vertical-align:middle;
+  margin-right:6px;
+}
+</style>
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-glow"></div>
+<div class="scan-line"></div>
+
+<div class="portal">
+  <div class="portal-header">
+    <div class="logo">X-GUARDIAN</div>
+    <div class="logo-sub">AI SECURITY SYSTEM — ACCESS PORTAL</div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" id="tab-login" onclick="switchTab('login')">SIGN IN</button>
+    <button class="tab" id="tab-signup" onclick="switchTab('signup')">SIGN UP</button>
+  </div>
+
+  <div class="form-wrap">
+
+    <!-- SIGN IN -->
+    <div class="form-section active" id="section-login">
+      <div class="field">
+        <label>USERNAME</label>
+        <input class="inp" id="login-user" type="text" placeholder="Enter username" autocomplete="username"/>
+      </div>
+      <div class="field">
+        <label>PASSWORD</label>
+        <div class="pw-wrap">
+          <input class="inp" id="login-pass" type="password" placeholder="Enter password" autocomplete="current-password"/>
+          <button class="pw-eye" onclick="togglePw('login-pass',this)">👁</button>
+        </div>
+      </div>
+      <button class="submit-btn" id="login-btn" onclick="doLogin()">AUTHENTICATE</button>
+      <div class="msg" id="login-msg"></div>
+      <div class="divider"><span>DEFAULT CREDENTIALS</span></div>
+      <div style="text-align:center;font-size:9px;color:#444;letter-spacing:1px;line-height:1.8;">
+        Admin: <span style="color:#555">admin</span> / <span style="color:#555">admin123</span>
+      </div>
+    </div>
+
+    <!-- SIGN UP -->
+    <div class="form-section" id="section-signup">
+      <div class="field-row">
+        <div class="field">
+          <label>USERNAME</label>
+          <input class="inp" id="su-user" type="text" placeholder="Choose username"/>
+        </div>
+        <div class="field">
+          <label>FULL NAME</label>
+          <input class="inp" id="su-name" type="text" placeholder="Your name"/>
+        </div>
+      </div>
+      <div class="field">
+        <label>EMAIL ADDRESS</label>
+        <input class="inp" id="su-email" type="email" placeholder="your@email.com"/>
+      </div>
+      <div class="field">
+        <label>PASSWORD</label>
+        <div class="pw-wrap">
+          <input class="inp" id="su-pass" type="password" placeholder="Min 6 characters"/>
+          <button class="pw-eye" onclick="togglePw('su-pass',this)">👁</button>
+        </div>
+      </div>
+      <div class="field">
+        <label>CONFIRM PASSWORD</label>
+        <div class="pw-wrap">
+          <input class="inp" id="su-pass2" type="password" placeholder="Repeat password"/>
+          <button class="pw-eye" onclick="togglePw('su-pass2',this)">👁</button>
+        </div>
+      </div>
+      <button class="submit-btn" id="signup-btn" onclick="doSignup()">CREATE ACCOUNT</button>
+      <div class="msg" id="signup-msg"></div>
+    </div>
+
+  </div>
+
+  <div class="portal-footer">
+    X-Guardian v1.0 — <span>Secured AI Surveillance</span>
+  </div>
+</div>
+
+<script>
+const HOST = window.location.hostname || 'localhost';
+const API  = `http://${HOST}:8000`;
+
+function switchTab(tab) {
+  ['login','signup'].forEach(t => {
+    document.getElementById(`tab-${t}`).classList.toggle('active', t===tab);
+    document.getElementById(`section-${t}`).classList.toggle('active', t===tab);
+  });
+}
+
+function togglePw(id, btn) {
+  const inp = document.getElementById(id);
+  inp.type = inp.type === 'password' ? 'text' : 'password';
+  btn.textContent = inp.type === 'password' ? '👁' : '🙈';
+}
+
+function showMsg(id, text, type) {
+  const el = document.getElementById(id);
+  el.className = `msg ${type}`;
+  el.innerHTML = text;
+  el.style.display = 'block';
+}
+
+function setLoading(btnId, loading) {
+  const btn = document.getElementById(btnId);
+  btn.disabled = loading;
+  btn.innerHTML = loading
+    ? '<span class="spinner"></span>AUTHENTICATING...'
+    : (btnId === 'login-btn' ? 'AUTHENTICATE' : 'CREATE ACCOUNT');
+}
+
+async function doLogin() {
+  const username = document.getElementById('login-user').value.trim();
+  const password = document.getElementById('login-pass').value;
+  if (!username || !password) { showMsg('login-msg','Fill in all fields','err'); return; }
+  setLoading('login-btn', true);
+  try {
+    const res = await fetch(`${API}/api/v1/auth/login`, {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ username, password })
+    });
+    const data = await res.json();
+    if (!res.ok) { showMsg('login-msg', data.detail || 'Login failed', 'err'); return; }
+    localStorage.setItem('xg_token', data.token);
+    localStorage.setItem('xg_role',  data.role);
+    localStorage.setItem('xg_user',  data.username);
+    showMsg('login-msg', '✓ Access granted — redirecting...', 'ok');
+    setTimeout(() => {
+      window.location.href = data.role === 'admin' ? 'admin.html' : 'user-panel.html';
+    }, 800);
+  } catch(e) {
+    showMsg('login-msg', 'Cannot connect to server', 'err');
+  } finally {
+    setLoading('login-btn', false);
+  }
+}
+
+async function doSignup() {
+  const username  = document.getElementById('su-user').value.trim();
+  const full_name = document.getElementById('su-name').value.trim();
+  const email     = document.getElementById('su-email').value.trim();
+  const password  = document.getElementById('su-pass').value;
+  const pass2     = document.getElementById('su-pass2').value;
+  if (!username || !email || !password) { showMsg('signup-msg','Fill in all required fields','err'); return; }
+  if (password !== pass2) { showMsg('signup-msg','Passwords do not match','err'); return; }
+  if (password.length < 6) { showMsg('signup-msg','Password must be at least 6 characters','err'); return; }
+  setLoading('signup-btn', true);
+  try {
+    const res = await fetch(`${API}/api/v1/auth/signup`, {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ username, email, password, full_name })
+    });
+    const data = await res.json();
+    if (!res.ok) { showMsg('signup-msg', data.detail || 'Signup failed', 'err'); return; }
+    localStorage.setItem('xg_token', data.token);
+    localStorage.setItem('xg_role',  data.role);
+    localStorage.setItem('xg_user',  data.username);
+    showMsg('signup-msg', '✓ Account created — redirecting...', 'ok');
+    setTimeout(() => {
+      window.location.href = data.role === 'admin' ? 'admin.html' : 'user-panel.html';
+    }, 800);
+  } catch(e) {
+    showMsg('signup-msg', 'Cannot connect to server', 'err');
+  } finally {
+    setLoading('signup-btn', false);
+  }
+}
+
+// Enter key support
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Enter') return;
+  if (document.getElementById('section-login').classList.contains('active')) doLogin();
+  else doSignup();
+});
+
+// Redirect if already logged in
+if (localStorage.getItem('xg_token')) {
+  const role = localStorage.getItem('xg_role');
+  window.location.href = role === 'admin' ? 'admin.html' : 'user-panel.html';
+}
+</script>
+</body>
+</html>

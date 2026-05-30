@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>X-Guardian — Admin Panel</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#07070F;color:#e0e0e0;font-family:'Courier New',monospace;min-height:100vh;}
+
+/* ── NAV ── */
+nav{
+  background:#0d0d1a;border-bottom:1px solid #1a1a2e;
+  padding:10px 20px;display:flex;align-items:center;gap:12px;
+  position:sticky;top:0;z-index:100;
+}
+.logo{color:#00ff88;font-size:14px;font-weight:bold;letter-spacing:3px;margin-right:4px;}
+.logo-badge{
+  font-size:8px;padding:2px 8px;background:rgba(255,0,85,0.15);
+  border:1px solid rgba(255,0,85,0.4);border-radius:20px;color:#ff4455;
+  letter-spacing:2px;margin-right:8px;
+}
+.nav-btn{
+  padding:5px 14px;border:1px solid #333;border-radius:6px;background:transparent;
+  color:#888;font-family:monospace;font-size:10px;cursor:pointer;text-decoration:none;
+  transition:all 0.2s;display:inline-block;
+}
+.nav-btn:hover,.nav-btn.active{border-color:#00ff88;color:#00ff88;}
+.nav-btn.danger:hover{border-color:#ff4455;color:#ff4455;}
+#user-badge{
+  margin-left:auto;font-size:10px;color:#555;letter-spacing:1px;
+  display:flex;align-items:center;gap:8px;
+}
+#user-badge span{color:#00ff88;}
+
+/* ── LAYOUT ── */
+.container{max-width:1400px;margin:0 auto;padding:20px;}
+.page-hdr{padding:0 0 18px;border-bottom:1px solid #1a1a2e;margin-bottom:20px;}
+.page-hdr h1{font-size:18px;color:#00ff88;letter-spacing:3px;}
+.page-hdr p{color:#444;font-size:10px;margin-top:3px;letter-spacing:1px;}
+
+/* ── STAT CARDS ── */
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px;}
+.stat-card{
+  background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;
+  padding:16px 18px;position:relative;overflow:hidden;
+}
+.stat-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+}
+.stat-card.green::before{background:#00ff88;}
+.stat-card.blue::before{background:#00aaff;}
+.stat-card.red::before{background:#ff4455;}
+.stat-card.yellow::before{background:#ffaa00;}
+.stat-label{font-size:8px;color:#555;letter-spacing:2px;margin-bottom:6px;}
+.stat-value{font-size:26px;font-weight:bold;color:#e0e0e0;line-height:1;}
+.stat-value.green{color:#00ff88;}
+.stat-value.blue{color:#00aaff;}
+.stat-value.red{color:#ff4455;}
+.stat-value.yellow{color:#ffaa00;}
+.stat-sub{font-size:9px;color:#444;margin-top:5px;}
+
+/* ── TABS ── */
+.section-tabs{display:flex;gap:0;border-bottom:1px solid #1a1a2e;margin-bottom:20px;}
+.s-tab{
+  padding:9px 18px;font-size:10px;letter-spacing:2px;color:#555;
+  cursor:pointer;border-bottom:2px solid transparent;transition:all 0.2s;
+  background:transparent;border-top:none;border-left:none;border-right:none;
+}
+.s-tab:hover{color:#888;}
+.s-tab.active{color:#00ff88;border-bottom-color:#00ff88;}
+
+/* ── PANELS ── */
+.panel{display:none;}
+.panel.active{display:block;}
+
+/* ── CARD ── */
+.card{background:#0f0f1a;border:1px solid #1a1a2e;border-radius:10px;overflow:hidden;margin-bottom:16px;}
+.card-head{
+  padding:10px 16px;border-bottom:1px solid #1a1a2e;
+  font-size:9px;letter-spacing:2px;display:flex;align-items:center;justify-content:space-between;
+}
+.card-head.green{color:#00ff88;}
+.card-head.blue{color:#00aaff;}
+.card-head.red{color:#ff4455;}
+.card-body{padding:14px 16px;}
+
+/* ── TABLE ── */
+.tbl{width:100%;border-collapse:collapse;font-size:11px;}
+.tbl th{
+  text-align:left;padding:8px 10px;font-size:8px;letter-spacing:2px;
+  color:#555;border-bottom:1px solid #1a1a2e;font-weight:normal;
+}
+.tbl td{padding:9px 10px;border-bottom:1px solid #111;color:#aaa;vertical-align:middle;}
+.tbl tr:last-child td{border-bottom:none;}
+.tbl tr:hover td{background:rgba(255,255,255,0.02);}
+
+/* ── BADGES ── */
+.badge{
+  display:inline-block;padding:2px 8px;border-radius:20px;font-size:8px;letter-spacing:1px;
+}
+.badge.admin{background:rgba(255,0,85,0.12);border:1px solid rgba(255,0,85,0.3);color:#ff4455;}
+.badge.user{background:rgba(0,136,255,0.1);border:1px solid rgba(0,136,255,0.25);color:#66aaff;}
+.badge.active{background:rgba(0,255,136,0.08);border:1px solid rgba(0,255,136,0.25);color:#00ff88;}
+.badge.inactive{background:rgba(100,100,100,0.1);border:1px solid #333;color:#555;}
+.badge.HIGH{background:rgba(255,68,85,0.1);border:1px solid rgba(255,68,85,0.3);color:#ff4455;}
+.badge.CRITICAL{background:rgba(255,0,0,0.15);border:1px solid rgba(255,0,0,0.4);color:#ff2222;}
+.badge.MEDIUM{background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.3);color:#ffaa00;}
+.badge.LOW{background:rgba(0,255,136,0.08);border:1px solid rgba(0,255,136,0.2);color:#00cc66;}
+
+/* ── BUTTONS ── */
+.btn{
+  padding:5px 12px;border-radius:5px;font-family:monospace;font-size:9px;
+  cursor:pointer;letter-spacing:1px;transition:all 0.2s;border:1px solid;
+}
+.btn.green{border-color:#00ff88;color:#00ff88;background:transparent;}
+.btn.green:hover{background:rgba(0,255,136,0.1);}
+.btn.red{border-color:#ff4455;color:#ff4455;background:transparent;}
+.btn.red:hover{background:rgba(255,68,85,0.1);}
+.btn.blue{border-color:#00aaff;color:#00aaff;background:transparent;}
+.btn.blue:hover{background:rgba(0,170,255,0.1);}
+.btn.dim{border-color:#333;color:#555;background:transparent;cursor:default;}
+
+/* ── FORM ── */
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+.field{margin-bottom:12px;}
+label{display:block;font-size:9px;color:#555;letter-spacing:1px;margin-bottom:4px;}
+.inp{
+  width:100%;padding:8px 10px;background:#111;border:1px solid #1e1e30;
+  border-radius:5px;color:#e0e0e0;font-family:monospace;font-size:11px;outline:none;
+}
+.inp:focus{border-color:#00ff88;}
+select.inp{cursor:pointer;}
+
+.action-btn{
+  padding:9px 20px;background:#00ff88;color:#000;font-weight:bold;
+  font-family:monospace;font-size:10px;letter-spacing:2px;border:none;
+  border-radius:5px;cursor:pointer;transition:all 0.2s;
+}
+.action-btn:hover{background:#00cc70;}
+
+/* ── CONFIG GRID ── */
+.cfg-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.cfg-item{background:#0d0d18;border:1px solid #1a1a2e;border-radius:8px;padding:12px 14px;}
+.cfg-key{font-size:9px;color:#555;letter-spacing:1px;margin-bottom:6px;}
+.cfg-val{font-size:13px;color:#00ff88;font-weight:bold;}
+.cfg-desc{font-size:9px;color:#333;margin-top:3px;}
+
+/* ── LOG ENTRIES ── */
+.log-entry{
+  padding:8px 12px;border-bottom:1px solid #111;font-size:10px;
+  display:flex;align-items:center;gap:10px;
+}
+.log-entry:last-child{border-bottom:none;}
+.log-time{color:#333;font-size:9px;min-width:140px;}
+.log-text{color:#888;flex:1;}
+
+/* ── MODAL ── */
+.modal-overlay{
+  display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);
+  z-index:200;align-items:center;justify-content:center;
+}
+.modal-overlay.open{display:flex;}
+.modal{
+  background:#0d0d1a;border:1px solid rgba(0,255,136,0.2);
+  border-radius:12px;padding:24px;width:400px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.6);
+}
+.modal h3{color:#00ff88;font-size:12px;letter-spacing:2px;margin-bottom:16px;}
+.modal-btns{display:flex;gap:10px;margin-top:16px;justify-content:flex-end;}
+
+/* ── EMPTY ── */
+.empty{text-align:center;padding:40px;color:#333;font-size:11px;letter-spacing:1px;}
+
+/* ── LOADER ── */
+@keyframes spin{to{transform:rotate(360deg);}}
+.loader{
+  display:inline-block;width:12px;height:12px;
+  border:2px solid rgba(0,255,136,0.2);border-top-color:#00ff88;
+  border-radius:50%;animation:spin 0.7s linear infinite;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">X-GUARDIAN</div>
+  <div class="logo-badge">ADMIN</div>
+  <a class="nav-btn active" href="admin.html">DASHBOARD</a>
+  <a class="nav-btn" href="index.html">LIVE FEED</a>
+  <a class="nav-btn" href="register.html">FACE REGISTRY</a>
+  <a class="nav-btn" href="database.html">DATABASE</a>
+  <div id="user-badge">
+    LOGGED IN AS <span id="nav-username">—</span>
+    <button class="nav-btn danger" onclick="logout()">SIGN OUT</button>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="page-hdr">
+    <h1>ADMIN PANEL</h1>
+    <p>SYSTEM MANAGEMENT · USER CONTROL · SECURITY OVERSIGHT</p>
+  </div>
+
+  <!-- STAT CARDS -->
+  <div class="stats-row">
+    <div class="stat-card green">
+      <div class="stat-label">TOTAL USERS</div>
+      <div class="stat-value green" id="stat-users">—</div>
+      <div class="stat-sub">Registered accounts</div>
+    </div>
+    <div class="stat-card red">
+      <div class="stat-label">TODAY'S INCIDENTS</div>
+      <div class="stat-value red" id="stat-incidents">—</div>
+      <div class="stat-sub">HIGH + CRITICAL alerts</div>
+    </div>
+    <div class="stat-card blue">
+      <div class="stat-label">FACE REGISTRY</div>
+      <div class="stat-value blue" id="stat-faces">—</div>
+      <div class="stat-sub">Registered identities</div>
+    </div>
+    <div class="stat-card yellow">
+      <div class="stat-label">SYSTEM STATUS</div>
+      <div class="stat-value yellow" id="stat-status">—</div>
+      <div class="stat-sub">AI Engine state</div>
+    </div>
+  </div>
+
+  <!-- SECTION TABS -->
+  <div class="section-tabs">
+    <button class="s-tab active" onclick="switchSection('users')">USER MANAGEMENT</button>
+    <button class="s-tab" onclick="switchSection('incidents')">INCIDENTS</button>
+    <button class="s-tab" onclick="switchSection('config')">SYSTEM CONFIG</button>
+    <button class="s-tab" onclick="switchSection('logs')">ACCESS LOGS</button>
+  </div>
+
+  <!-- PANEL: USER MANAGEMENT -->
+  <div class="panel active" id="panel-users">
+    <div class="card">
+      <div class="card-head green">
+        USER ACCOUNTS
+        <button class="btn green" onclick="openAddUser()">+ ADD USER</button>
+      </div>
+      <div class="card-body" style="padding:0;">
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th>ID</th><th>USERNAME</th><th>FULL NAME</th><th>EMAIL</th>
+              <th>ROLE</th><th>STATUS</th><th>LAST LOGIN</th><th>CREATED</th><th>ACTIONS</th>
+            </tr>
+          </thead>
+          <tbody id="users-tbody">
+            <tr><td colspan="9" class="empty"><span class="loader"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANEL: INCIDENTS -->
+  <div class="panel" id="panel-incidents">
+    <div class="card">
+      <div class="card-head red">
+        RECENT INCIDENTS
+        <div style="display:flex;gap:8px;">
+          <select class="inp" id="sev-filter" onchange="loadIncidents()" style="width:120px;font-size:9px;padding:4px 8px;">
+            <option value="">ALL SEVERITIES</option>
+            <option value="CRITICAL">CRITICAL</option>
+            <option value="HIGH">HIGH</option>
+            <option value="MEDIUM">MEDIUM</option>
+            <option value="LOW">LOW</option>
+          </select>
+        </div>
+      </div>
+      <div class="card-body" style="padding:0;">
+        <table class="tbl">
+          <thead>
+            <tr><th>ID</th><th>TYPE</th><th>SEVERITY</th><th>LABEL</th><th>CONFIDENCE</th><th>CAMERA</th><th>DETAILS</th><th>TIME</th></tr>
+          </thead>
+          <tbody id="incidents-tbody">
+            <tr><td colspan="8" class="empty"><span class="loader"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANEL: SYSTEM CONFIG -->
+  <div class="panel" id="panel-config">
+    <div class="card">
+      <div class="card-head blue">SYSTEM CONFIGURATION</div>
+      <div class="card-body">
+        <div class="cfg-grid" id="cfg-grid">
+          <div class="empty" style="grid-column:span 2;"><span class="loader"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANEL: ACCESS LOGS -->
+  <div class="panel" id="panel-logs">
+    <div class="card">
+      <div class="card-head green">ACCESS LOG</div>
+      <div class="card-body" style="padding:0;">
+        <table class="tbl">
+          <thead>
+            <tr><th>TIME</th><th>IP ADDRESS</th><th>ACCESS KEY</th><th>AUTHORIZED</th><th>USER AGENT</th></tr>
+          </thead>
+          <tbody id="logs-tbody">
+            <tr><td colspan="5" class="empty"><span class="loader"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADD USER MODAL -->
+<div class="modal-overlay" id="add-user-modal">
+  <div class="modal">
+    <h3>ADD NEW USER</h3>
+    <div class="field-row">
+      <div class="field">
+        <label>USERNAME</label>
+        <input class="inp" id="mu-user" type="text" placeholder="Username"/>
+      </div>
+      <div class="field">
+        <label>FULL NAME</label>
+        <input class="inp" id="mu-name" type="text" placeholder="Full name"/>
+      </div>
+    </div>
+    <div class="field">
+      <label>EMAIL</label>
+      <input class="inp" id="mu-email" type="email" placeholder="Email address"/>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>PASSWORD</label>
+        <input class="inp" id="mu-pass" type="password" placeholder="Password"/>
+      </div>
+      <div class="field">
+        <label>ROLE</label>
+        <select class="inp" id="mu-role">
+          <option value="user">USER</option>
+          <option value="admin">ADMIN</option>
+        </select>
+      </div>
+    </div>
+    <div id="mu-msg" style="font-size:10px;color:#ff4455;margin-top:4px;display:none;"></div>
+    <div class="modal-btns">
+      <button class="btn red" onclick="closeModal()">CANCEL</button>
+      <button class="action-btn" onclick="createUser()">CREATE USER</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const HOST  = window.location.hostname || 'localhost';
+const API   = `http://${HOST}:8000`;
+const token = localStorage.getItem('xg_token');
+const role  = localStorage.getItem('xg_role');
+
+// ── AUTH GUARD ──
+if (!token || role !== 'admin') {
+  window.location.href = 'login.html';
+}
+
+document.getElementById('nav-username').textContent = localStorage.getItem('xg_user') || '—';
+
+const authHeaders = {
+  'Content-Type': 'application/json',
+  'Authorization': `Bearer ${token}`
+};
+
+function logout() {
+  localStorage.clear();
+  window.location.href = 'login.html';
+}
+
+// ── SECTION SWITCH ──
+let currentSection = 'users';
+function switchSection(name) {
+  document.querySelectorAll('.s-tab').forEach((t,i) => {
+    t.classList.toggle('active', ['users','incidents','config','logs'][i] === name);
+  });
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.getElementById(`panel-${name}`).classList.add('active');
+  currentSection = name;
+  if (name === 'users')     loadUsers();
+  if (name === 'incidents') loadIncidents();
+  if (name === 'config')    loadConfig();
+  if (name === 'logs')      loadLogs();
+}
+
+// ── LOAD STATS ──
+async function loadStats() {
+  try {
+    // Users count
+    const ur = await fetch(`${API}/api/v1/auth/users`, { headers: authHeaders });
+    if (ur.ok) {
+      const users = await ur.json();
+      document.getElementById('stat-users').textContent = users.filter(u => u.is_active).length;
+    }
+    // Incidents
+    const ir = await fetch(`${API}/api/v1/alerts/recent?limit=200`, { headers: authHeaders });
+    if (ir.ok) {
+      const inc = await ir.json();
+      const today = new Date().toISOString().slice(0,10);
+      const todayHigh = (inc.incidents || inc).filter(i =>
+        (i.severity === 'HIGH' || i.severity === 'CRITICAL') && i.created_at?.startsWith(today)
+      ).length;
+      document.getElementById('stat-incidents').textContent = todayHigh;
+    }
+    // People
+    const pr = await fetch(`${API}/api/v1/people/`, { headers: authHeaders });
+    if (pr.ok) {
+      const ppl = await pr.json();
+      document.getElementById('stat-faces').textContent = (ppl.people || ppl).length;
+    }
+    // System
+    const sr = await fetch(`${API}/api/v1/system/status`, { headers: authHeaders });
+    if (sr.ok) {
+      const sys = await sr.json();
+      document.getElementById('stat-status').textContent = sys.status || 'ONLINE';
+    } else {
+      document.getElementById('stat-status').textContent = 'ONLINE';
+    }
+  } catch(e) {
+    document.getElementById('stat-status').textContent = 'OFFLINE';
+  }
+}
+
+// ── USERS ──
+async function loadUsers() {
+  const tbody = document.getElementById('users-tbody');
+  tbody.innerHTML = '<tr><td colspan="9" class="empty"><span class="loader"></span></td></tr>';
+  try {
+    const res = await fetch(`${API}/api/v1/auth/users`, { headers: authHeaders });
+    if (!res.ok) throw new Error();
+    const users = await res.json();
+    if (!users.length) { tbody.innerHTML = '<tr><td colspan="9" class="empty">No users found</td></tr>'; return; }
+    tbody.innerHTML = users.map(u => `
+      <tr>
+        <td style="color:#444">#${u.id}</td>
+        <td style="color:#e0e0e0;font-weight:bold">${u.username}</td>
+        <td>${u.full_name || '—'}</td>
+        <td style="color:#555">${u.email}</td>
+        <td><span class="badge ${u.role}">${u.role.toUpperCase()}</span></td>
+        <td><span class="badge ${u.is_active ? 'active':'inactive'}">${u.is_active ? 'ACTIVE':'INACTIVE'}</span></td>
+        <td style="color:#444;font-size:10px">${u.last_login ? u.last_login.slice(0,16).replace('T',' ') : 'Never'}</td>
+        <td style="color:#444;font-size:10px">${u.created_at ? u.created_at.slice(0,10) : '—'}</td>
+        <td>
+          <div style="display:flex;gap:6px;">
+            ${u.username !== 'admin' ? `
+              <button class="btn ${u.role==='admin'?'blue':'red'}" onclick="toggleRole(${u.id},'${u.role}')">
+                ${u.role==='admin'?'→ USER':'→ ADMIN'}
+              </button>
+              <button class="btn red" onclick="deleteUser(${u.id},'${u.username}')">DELETE</button>
+            ` : '<span class="btn dim">PROTECTED</span>'}
+          </div>
+        </td>
+      </tr>
+    `).join('');
+  } catch(e) {
+    tbody.innerHTML = '<tr><td colspan="9" class="empty" style="color:#ff4455">Failed to load users</td></tr>';
+  }
+}
+
+async function toggleRole(id, currentRole) {
+  const newRole = currentRole === 'admin' ? 'user' : 'admin';
+  if (!confirm(`Change role to ${newRole.toUpperCase()}?`)) return;
+  await fetch(`${API}/api/v1/auth/users/${id}/role?role=${newRole}`, { method:'PATCH', headers: authHeaders });
+  loadUsers(); loadStats();
+}
+
+async function deleteUser(id, username) {
+  if (!confirm(`Delete user "${username}"? This cannot be undone.`)) return;
+  await fetch(`${API}/api/v1/auth/users/${id}`, { method:'DELETE', headers: authHeaders });
+  loadUsers(); loadStats();
+}
+
+function openAddUser() { document.getElementById('add-user-modal').classList.add('open'); }
+function closeModal()  { document.getElementById('add-user-modal').classList.remove('open'); }
+
+async function createUser() {
+  const username  = document.getElementById('mu-user').value.trim();
+  const full_name = document.getElementById('mu-name').value.trim();
+  const email     = document.getElementById('mu-email').value.trim();
+  const password  = document.getElementById('mu-pass').value;
+  const role      = document.getElementById('mu-role').value;
+  const msg       = document.getElementById('mu-msg');
+  if (!username || !email || !password) { msg.textContent='Fill all required fields'; msg.style.display='block'; return; }
+  const res = await fetch(`${API}/api/v1/auth/signup`, {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({ username, email, password, full_name })
+  });
+  const data = await res.json();
+  if (!res.ok) { msg.textContent = data.detail || 'Error'; msg.style.display='block'; return; }
+  // If admin role requested, update role
+  if (role === 'admin') {
+    const newUser = (await (await fetch(`${API}/api/v1/auth/users`, {headers:authHeaders})).json())
+      .find(u => u.username === username);
+    if (newUser) await fetch(`${API}/api/v1/auth/users/${newUser.id}/role?role=admin`, {method:'PATCH', headers:authHeaders});
+  }
+  closeModal();
+  loadUsers(); loadStats();
+}
+
+// ── INCIDENTS ──
+async function loadIncidents() {
+  const tbody = document.getElementById('incidents-tbody');
+  const sev   = document.getElementById('sev-filter').value;
+  tbody.innerHTML = '<tr><td colspan="8" class="empty"><span class="loader"></span></td></tr>';
+  try {
+    let url = `${API}/api/v1/alerts/recent?limit=100`;
+    if (sev) url += `&severity=${sev}`;
+    const res = await fetch(url, { headers: authHeaders });
+    const data = await res.json();
+    const inc = data.incidents || data;
+    if (!inc.length) { tbody.innerHTML = '<tr><td colspan="8" class="empty">No incidents found</td></tr>'; return; }
+    tbody.innerHTML = inc.map(i => `
+      <tr>
+        <td style="color:#444">#${i.id}</td>
+        <td style="color:#e0e0e0">${i.event_type}</td>
+        <td><span class="badge ${i.severity}">${i.severity}</span></td>
+        <td style="color:#888">${i.label || '—'}</td>
+        <td style="color:#555">${i.confidence ? (i.confidence*100).toFixed(0)+'%' : '—'}</td>
+        <td style="color:#555">${i.camera_source || '—'}</td>
+        <td style="color:#555;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${i.details || '—'}</td>
+        <td style="color:#444;font-size:10px">${i.created_at?.slice(0,16).replace('T',' ') || '—'}</td>
+      </tr>
+    `).join('');
+  } catch(e) {
+    tbody.innerHTML = '<tr><td colspan="8" class="empty" style="color:#ff4455">Failed to load</td></tr>';
+  }
+}
+
+// ── CONFIG ──
+async function loadConfig() {
+  const grid = document.getElementById('cfg-grid');
+  grid.innerHTML = '<div class="empty" style="grid-column:span 2;"><span class="loader"></span></div>';
+  try {
+    const res = await fetch(`${API}/api/v1/db/config`, { headers: authHeaders });
+    const data = await res.json();
+    const rows = data.rows || [];
+    if (!rows.length) { grid.innerHTML = '<div class="empty" style="grid-column:span 2;">No config found</div>'; return; }
+    grid.innerHTML = rows.map(r => `
+      <div class="cfg-item">
+        <div class="cfg-key">${(r.key || '').toUpperCase().replace(/_/g,' ')}</div>
+        <div class="cfg-val">${r.value}</div>
+        ${r.description ? `<div class="cfg-desc">${r.description}</div>` : ''}
+      </div>
+    `).join('');
+  } catch(e) {
+    grid.innerHTML = '<div class="empty" style="grid-column:span 2;color:#ff4455;">Failed to load config</div>';
+  }
+}
+
+// ── ACCESS LOGS ──
+async function loadLogs() {
+  const tbody = document.getElementById('logs-tbody');
+  tbody.innerHTML = '<tr><td colspan="5" class="empty"><span class="loader"></span></td></tr>';
+  try {
+    const res = await fetch(`${API}/api/v1/db/access_log`, { headers: authHeaders });
+    const data = await res.json();
+    const logs = data.rows || [];
+    if (!logs.length) { tbody.innerHTML = '<tr><td colspan="5" class="empty">No access logs</td></tr>'; return; }
+    tbody.innerHTML = logs.slice(0,50).map(l => `
+      <tr>
+        <td style="color:#444;font-size:10px">${l.accessed_at?.slice(0,16).replace('T',' ') || '—'}</td>
+        <td style="color:#888">${l.ip_address || '—'}</td>
+        <td style="color:#555">${l.access_key_used ? l.access_key_used.slice(0,20)+'...' : '—'}</td>
+        <td><span class="badge ${l.is_authorized ? 'active':'inactive'}">${l.is_authorized ? 'YES':'NO'}</span></td>
+        <td style="color:#444;font-size:9px;max-width:200px;overflow:hidden;text-overflow:ellipsis;">${l.user_agent || '—'}</td>
+      </tr>
+    `).join('');
+  } catch(e) {
+    tbody.innerHTML = '<tr><td colspan="5" class="empty" style="color:#ff4455;">Failed to load</td></tr>';
+  }
+}
+
+// ── INIT ──
+loadStats();
+loadUsers();
+</script>
+</body>
+</html>
